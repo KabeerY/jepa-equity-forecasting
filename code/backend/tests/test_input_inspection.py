@@ -88,6 +88,27 @@ def test_future_rows_cannot_change_the_receipt_input_view(inspection_fixture):
     assert after['future_information_included'] is False
 
 
+@pytest.mark.parametrize('invalid_version', [False, True])
+def test_inspection_releases_mappings_even_after_rejection(inspection_fixture, monkeypatch, invalid_version):
+    mappings = []
+
+    def snapshot_class(_):
+        def open_snapshot(*args):
+            snapshot = InputSnapshot(*args)
+            mappings.extend(value._mmap for value in snapshot.arrays.values())
+            return snapshot
+        return open_snapshot
+
+    monkeypatch.setattr(input_inspection, '_snapshot_class', snapshot_class)
+    if invalid_version:
+        inspection_fixture[0]['source_version'] = 'wrong-version'
+        with pytest.raises(ValueError, match='version'):
+            read_fixture(inspection_fixture)
+    else:
+        read_fixture(inspection_fixture)
+    assert mappings and all(mapping.closed for mapping in mappings)
+
+
 def test_inspection_rejects_version_mismatch_and_untrusted_paths(inspection_fixture, tmp_path):
     receipt, release, runtime, _, _ = inspection_fixture
     receipt['source_version'] = 'another_version'

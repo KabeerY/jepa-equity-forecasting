@@ -106,6 +106,20 @@ def inspect_saved_inputs(receipt, ticker, *, release=RELEASE, runtime=RUNTIME):
         raise ValueError("Input source is outside the permitted serving snapshots")
     normal = json.loads((folder / "normalization.json").read_text())
     snapshot = _snapshot_class(folder)(source, normal)
+    try:
+        return _inspect_snapshot(snapshot, receipt, ticker, record)
+    finally:
+        # This request owns these mappings, including those in sealed snapshots.
+        # The response contains plain JSON values, so no mapped views escape.
+        for values in snapshot.arrays.values():
+            mapping = getattr(values, "_mmap", None)
+            if mapping is not None and not mapping.closed:
+                mapping.close()
+        # NormalizedArray retains its parent; release that reference cycle too.
+        snapshot.cache.clear()
+
+
+def _inspect_snapshot(snapshot, receipt, ticker, record):
     if snapshot.meta["source_version"] != receipt["source_version"]:
         raise ValueError("Input snapshot version does not match this receipt")
     if snapshot.meta.get("contains_training_targets"):

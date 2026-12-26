@@ -1,4 +1,6 @@
 import json
+import os
+import subprocess
 import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
@@ -28,7 +30,15 @@ def test_export_label_cannot_escape_or_follow_redirected_directory(tmp_path):
     assert (tmp_path / result["relative_path"]).resolve().is_relative_to(tmp_path / "exports")
     outside = tmp_path / "outside"
     outside.mkdir()
-    (tmp_path / "exports" / "inputs").symlink_to(outside, target_is_directory=True)
+    link = tmp_path / "exports" / "inputs"
+    if os.name == "nt":
+        # Junctions exercise directory redirection without symlink privileges.
+        subprocess.run(
+            [os.environ.get("COMSPEC", "cmd.exe"), "/d", "/c", "mklink", "/J", str(link), str(outside)],
+            check=True, capture_output=True,
+        )
+    else:
+        link.symlink_to(outside, target_is_directory=True)
     with pytest.raises(ValueError, match="outside"):
         save_project_export(settings_for(tmp_path), ExportRequest(kind="inputs", payload={"receipt_id": "x", "ticker": "AAPL", "model_input_tensors": {}}))
     assert list(outside.iterdir()) == []

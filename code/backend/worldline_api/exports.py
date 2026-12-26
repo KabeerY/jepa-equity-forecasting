@@ -50,7 +50,7 @@ def save_project_export(settings: Settings, request: ExportRequest) -> dict:
     directory.mkdir(parents=True, exist_ok=True)
     write_bytes_atomic(path, content)
     return {
-        "relative_path": str(path.relative_to(settings.project_root)),
+        "relative_path": path.relative_to(settings.project_root).as_posix(),
         "saved_at": now.isoformat(),
         "bytes": len(content),
         "sha256": hashlib.sha256(content).hexdigest(),

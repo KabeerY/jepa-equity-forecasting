@@ -46,7 +46,7 @@ The reference snapshot contains **486 supported companies from 503 candidates**,
 
 ## Run locally
 
-Requirements: **Python 3.12+**, **Node.js 22.13+** and Git.
+Requirements: **Python 3.12**, **Node.js 22.13+** and Git. Python 3.12 is the tested dependency environment; use it for a fresh installation.
 
 ```bash
 python3.12 -m venv .venv
@@ -56,6 +56,8 @@ make dashboard
 ```
 
 Open **http://localhost:3000/**. Stop the services with `make stop`.
+
+Windows PowerShell commands, including setup without Make, are in [getting started](docs/guides/GETTING_STARTED.md#windows-powershell).
 
 Trained weights and financial datasets are separate assets. A source checkout does not download them automatically or substitute synthetic forecasts. Follow [getting started](docs/guides/GETTING_STARTED.md) for the required assets and [reproduction limits](experiments/RETENTION.md) for historical work.
 

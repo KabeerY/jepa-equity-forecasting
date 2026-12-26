@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
-import resource
 import tempfile
 import time
 from pathlib import Path
 
 import numpy as np
 import torch
+
+from worldline_models.runtime_resources import peak_rss_bytes
 
 from ..company_features_v3 import at_issue
 from .forecast import issue
@@ -77,7 +78,7 @@ def profile(data, output, device):
         "checkpoint_save_seconds": save,
         "checkpoint_load_seconds": load,
         "checkpoint_bytes": size,
-        "process_max_rss_bytes": int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss),
+        "process_max_rss_bytes": peak_rss_bytes(),
         "last_loss": float(loss.detach().cpu()),
         "finite_forecast": bool(np.isfinite(prediction["terminal"]).all()),
         "scope": "disposable integrated timing run; no selected forecasting checkpoint",

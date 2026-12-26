@@ -15,7 +15,7 @@ The runner manages only services it owns. Logs/PIDs are in `data/runtime/demo/`;
 
 ## Fresh source checkout
 
-Install Python 3.12+ and Node.js 22.13+ using their normal supported installers, then:
+Install Python 3.12 and Node.js 22.13+ using their normal supported installers, then:
 
 ```bash
 python3.12 -m venv .venv
@@ -25,6 +25,23 @@ make test-backend
 ```
 
 `make setup` installs the package requirements and `npm ci` from the committed lockfile. It does not copy `.env`, download market archives or train weights. If needed, create a local `.env` from `.env.example`; never commit actual credentials or an identifying contact address. Public macro/price routes do not require a paid-data key. SEC collection needs an identifying user agent.
+
+## Windows PowerShell
+
+Use Python 3.12 for the declared dependency versions. Newer Python versions can lack matching binary wheels, including the pinned PyArrow dependency; this is separate from application runtime support.
+
+```powershell
+py -3.12 -m venv .venv
+$env:PYTHONUTF8 = "1"
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+npm --prefix code/frontend ci
+.\.venv\Scripts\python.exe tools/doctor.py
+.\.venv\Scripts\python.exe code/run_dashboard.py
+# Stop the services:
+.\.venv\Scripts\python.exe code/run_dashboard.py --stop
+```
+
+Make is optional. The launcher uses the Python interpreter running it and handles Windows command scripts and service shutdown. The usual model/data asset requirements below also apply on Windows.
 
 ## Required assets for the existing forecasts
 
