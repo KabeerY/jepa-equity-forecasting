@@ -1,0 +1,8 @@
+{
+  "status": "exploratory post-parent-fit output-family diagnostic",
+  "trigger": "Code review found the original diagonal response-basis variance excludes covariance cross terms admitted by Bayesian regression. Partial primary parent scores had been inspected; this is not preregistered confirmation.",
+  "scope": "Freeze all 40 encoders; fit identical 12->32->9 Student-t(df=8) heads using full Cholesky response-basis covariance. Same training pairs, 600 steps, optimizer, learning rate and batch indices as original repair; head family gains 99 parameters. No generator labels.",
+  "comparison": "Full covariance head minus original repaired diagonal head, paired on all original evaluation episodes. Neither head represents a full arbitrary mixture law.",
+  "parent_protocol_sha256": "9c2299e4494010d9559496691e13260f9afda7c9a4c2ea16f6ea90dfdde3b6ab",
+  "source_sha256": "0bfec4cf2cdd816288907811e7240e013ebf39d2b19b6149e83be8256e18127b"
+}

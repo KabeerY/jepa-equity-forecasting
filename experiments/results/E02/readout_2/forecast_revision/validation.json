@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "checked_date": "2026-09-26",
+  "json_documents_parsed": 4,
+  "primary_reading_entries": 16,
+  "local_memo_links_checked": 5,
+  "protocol_parent_exists": true,
+  "python_syntax_valid": true,
+  "source_hash_matches_results": true,
+  "scientific_checks": {
+    "mc_gain_within_six_standard_errors": true,
+    "mc_log_gap_within_six_standard_errors": true,
+    "quadrature_orders_agree_at_1e_minus_7": true,
+    "log_gap_between_zero_and_log_two": true,
+    "primary_exact_current_mse_equal": true,
+    "primary_exact_posterior_mse": true,
+    "perfectly_observed_shock_leaves_outcome_noise": true
+  },
+  "figure_pixels": [
+    2214,
+    864
+  ],
+  "figure_visually_reviewed": true,
+  "neural_training": false,
+  "financial_forecasting_inference": false,
+  "operational_configuration_changed": false,
+  "file_sha256": {
+    "README.md": "56e049f878c95059a4c1cdf3f46a8f8a9588bdfbd6af4b1fddcb47b7f87572a2",
+    "experiment_protocol.json": "33edabc7f2fb2a369dc06a93e07810e844c09d7ac30a726331f71f779dd8f8c2",
+    "filing_observation.json": "360f58900a5fc4ee9808f62528361353951c59950db0be3fcb369ae2b6301e98",
+    "forecast_revision.png": "4e55edd5c5108c15dd8b5161bf8a27755b8538642e08f68c492f1230e20bca87",
+    "forecast_revision.svg": "6eedce579afde646ca7100ee34a9a0328842341bfafb97a2879e6099765a7eef",
+    "reading_record.json": "7b2d0742ba7a420819f2faba6096f6498d4bc664d8ded303c74651fbd47d46f4",
+    "results.json": "2169220569c8f1b098467021f4ecff2b788e178085b344b945e719316bf113b8",
+    "revision_diagnostic.py": "56477d4ec9a5df072d21599b08b36008f4eab143f154c2741278ea34831c1b26"
+  }
+}

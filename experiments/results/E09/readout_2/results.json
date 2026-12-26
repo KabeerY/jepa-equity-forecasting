@@ -1,0 +1,126 @@
+{
+  "scope": "synthetic identity-valued response coordinate",
+  "reference_seed": 2026111101,
+  "packet_seed": 2026111102,
+  "scalar": [
+    {
+      "market_sd": 1.0,
+      "true_response_at_anchor": 1.0,
+      "population_target": 0.5,
+      "quadrature_target": 0.4999999999999995,
+      "packet_target": 0.761594155955765,
+      "packet_effective_size": 12.6580222883408,
+      "nearest_distance": 0.0,
+      "n_complete": 20,
+      "local_linear_target": 0.9999999999999997
+    },
+    {
+      "market_sd": 2.0,
+      "true_response_at_anchor": 1.0,
+      "population_target": 0.8,
+      "quadrature_target": 0.8000000000000008,
+      "packet_target": 1.9280551601516334,
+      "packet_effective_size": 10.366189934736866,
+      "nearest_distance": 1.0,
+      "n_complete": 20,
+      "local_linear_target": 0.9999999999999993
+    }
+  ],
+  "n_reference": 1024,
+  "n_days": 20,
+  "reference_medoid_indices": [
+    224,
+    753,
+    1003,
+    968,
+    244,
+    760,
+    939,
+    696
+  ],
+  "bandwidth": 0.8395115768805408,
+  "usual_support": {
+    "n_packets": 4096,
+    "count_by_number_of_supported_anchors": [
+      0,
+      0,
+      25,
+      272,
+      840,
+      1478,
+      1083,
+      369,
+      29
+    ],
+    "packets_with_four_or_more": 3799,
+    "fraction_with_four_or_more": 0.927490234375,
+    "per_anchor_coverage": [
+      0.929931640625,
+      0.432373046875,
+      0.223388671875,
+      0.4326171875,
+      0.78515625,
+      0.8583984375,
+      0.775390625,
+      0.67236328125
+    ]
+  },
+  "volatility_shift_support": {
+    "n_packets": 4096,
+    "count_by_number_of_supported_anchors": [
+      59,
+      237,
+      602,
+      1104,
+      1177,
+      684,
+      212,
+      20,
+      1
+    ],
+    "packets_with_four_or_more": 2094,
+    "fraction_with_four_or_more": 0.51123046875,
+    "per_anchor_coverage": [
+      0.7333984375,
+      0.16748046875,
+      0.041748046875,
+      0.22412109375,
+      0.548095703125,
+      0.593017578125,
+      0.594482421875,
+      0.589111328125
+    ]
+  },
+  "common_support": {
+    "n_packets": 4096,
+    "count_by_number_of_supported_anchors": [
+      70,
+      309,
+      759,
+      1259,
+      1119,
+      469,
+      104,
+      7,
+      0
+    ],
+    "packets_with_four_or_more": 1699,
+    "fraction_with_four_or_more": 0.414794921875,
+    "per_anchor_coverage": [
+      0.732421875,
+      0.14111328125,
+      0.041748046875,
+      0.17041015625,
+      0.52587890625,
+      0.592529296875,
+      0.543212890625,
+      0.450439453125
+    ]
+  },
+  "paired_common_centered_rms_medians": {
+    "teacher_factor_volatility_change_only": 0.1854686505168121,
+    "teacher_planted_slope_change_only": 0.19565275293473955,
+    "true_response_factor_volatility_change_only": 0.0,
+    "true_response_planted_slope_change_only": 0.394249299228177
+  }
+}

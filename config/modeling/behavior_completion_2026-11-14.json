@@ -1,0 +1,92 @@
+{
+  "alpaca_admitted_rows": 0,
+  "atomic_checkpoint_interval": 1000,
+  "auxiliary_calibration_step": 20,
+  "cells": [
+    "SUP-C",
+    "JEPA-C",
+    "FIXED-C",
+    "SUP-R",
+    "JEPA-R",
+    "FIXED-R"
+  ],
+  "cloud_uploads": false,
+  "confirmation": false,
+  "contact_anyone": false,
+  "current_deployment": false,
+  "diagnostic_step": 2000,
+  "execution_authorized": true,
+  "fixed_projection_inputs": 80,
+  "future_channels": [
+    "capital_return",
+    "log_volume_to_fixed_past_mean"
+  ],
+  "future_sessions": 20,
+  "heads": 4,
+  "history_sessions": 126,
+  "identity_claim": false,
+  "lambda_initial_norm_ratio": 0.25,
+  "lambda_permanent_cap": false,
+  "layers": 2,
+  "learning_rate": 0.001,
+  "max_parallel_cpu_workers": 2,
+  "negative_score_policy": "Record all six cells; no retune or duration extension.",
+  "overall_active_budget_seconds": 21600,
+  "paid_sources": false,
+  "passes": 3,
+  "patch_sessions": 6,
+  "per_parent_active_budget_seconds": 3600,
+  "pool_max": 32,
+  "probabilistic_readout": {
+    "calibration": "One80%-central scale factor per horizon on2020fit issuers only",
+    "df_grid_fit_only": [
+      5,
+      7,
+      10,
+      20
+    ],
+    "family": "Student-t",
+    "location": "same frozen-state ridge repair for return1/5/20",
+    "scale": "total EWMA RMS offset and ridge on log absolute fit residual, with exact log-t expectation correction",
+    "scale_penalties_select_2019": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "reserved_years": [
+    2021
+  ],
+  "ridge_penalties": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "risk_in_representation_scores": "Frozen shared issue-only residual EWMA; adaptive probabilistic readout is a separate stage.",
+  "scored_max": 8,
+  "seeds": [
+    141141,
+    141142,
+    141143,
+    141144,
+    141145
+  ],
+  "selection": "Existing equal-date weighted-valid-channel observable loss, fit issuers2019, earliest complete-pass checkpoint on tie.",
+  "selection_passes": [
+    1,
+    2,
+    3
+  ],
+  "steps_per_parent": 42618,
+  "steps_per_pass": 14206,
+  "teacher_moments": "Consistent EMA first/second moments including between dates; condition reference is full-pool date mean; current condition is leave-whole-issuer-out.",
+  "training_weighting": "Average complete-pass batch losses equals the existing equal-date aggregate; fixed full-date masks/denominators.",
+  "use_agents": false,
+  "version": "behavior_completion_2026-11-14_v1",
+  "weight_decay": 0.01,
+  "width": 64
+}

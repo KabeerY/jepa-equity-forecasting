@@ -1,0 +1,55 @@
+{
+  "scope": "Roster exclusions and vendor-cache lookup only; no forecast features or price qualification",
+  "source_directory": "data/raw/response_v2/identity_sources",
+  "sources": {
+    "bny_ticker_announcement.html": "47f55692931580054a30001c9be16da8f61c6626b2745e51c4528b1ea4b381e8",
+    "globe_name_change.html": "8e3f96fc036d37d7779c5f68d18655b8651adebad11b60c09bd70af5d4078f16",
+    "cbi_2013_8k.html": "334597b31cf27e10f010ad61b3c4c71823de155c262a063e77cfff0eb9d74fab",
+    "cbi_2013_8k_index.html": "617419db0e5176d93df1eeaf90a25cee630b0b738eac87c1ec5bb646b9c28b81",
+    "suncor_2012_40f.html": "a3d09f870fa5ab4b025665a189b50a04ea87bae92c79be29637d6f1ec32f2213",
+    "suncor_2012_40f_index.html": "234d532b9ff2ddfeef29f4831a4e34291e0f71d5387fee5cd53b9bf19425c075"
+  },
+  "records": [
+    {
+      "security_id": "CUSIP:064058100",
+      "kind": "cache_alias",
+      "old_ticker": "BK",
+      "cache_ticker": "BNY",
+      "issuer_cik": "0001390777",
+      "document": "bny_ticker_announcement.html",
+      "published_date": "2026-05-11",
+      "announced_effective_date": "2026-05-21",
+      "effective_date_status": "expected in announcement; not independently verified here",
+      "finding": "Issuer announced BK to BNY ticker change with no change to CUSIPs, legal name, capital structure or holder rights. Current cache master has BNY under the same issuer CIK. Historical quote lineage remains pending."
+    },
+    {
+      "security_id": "CUSIP:891027104",
+      "kind": "cache_alias",
+      "old_ticker": "TMK",
+      "cache_ticker": "GL",
+      "issuer_cik": "0000320335",
+      "document": "globe_name_change.html",
+      "published_date": "2019-08-09",
+      "announced_effective_date": "2019-08-09",
+      "finding": "Issuer renamed Torchmark to Globe Life effective August 8, 2019 and announced TMK to GL for August 9. Current master CIK agrees. This is a cache lookup link, not an assertion of unchanged CUSIP or verified historical quotes."
+    },
+    {
+      "security_id": "CUSIP:167250109",
+      "kind": "foreign_domicile",
+      "issuer_cik": "0001027884",
+      "jurisdiction": "Netherlands",
+      "document": "cbi_2013_8k.html",
+      "filing_index": "cbi_2013_8k_index.html",
+      "finding": "Original preformation 8-K identifies Chicago Bridge & Iron Company N.V. as incorporated in the Netherlands. Excluded under the domestic-incorporation criterion; not excluded because of later exit."
+    },
+    {
+      "security_id": "CUSIP:867224107",
+      "kind": "foreign_domicile",
+      "issuer_cik": "0000311337",
+      "jurisdiction": "Canada",
+      "document": "suncor_2012_40f.html",
+      "filing_index": "suncor_2012_40f_index.html",
+      "finding": "Original preformation 40-F identifies Suncor Energy Inc. as incorporated in Canada and NYSE common shares. Excluded under the domestic-incorporation criterion despite US listing."
+    }
+  ]
+}

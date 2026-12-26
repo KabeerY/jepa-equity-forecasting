@@ -1,0 +1,73 @@
+{
+  "schema_version": "response_v2_stock_pilot_v1",
+  "scope": "Retrospective exploratory financial forecasting within eventual full-study development years",
+  "formation": "2013-11-15",
+  "warmup_start": "2013-05-01",
+  "end": "2018-03-27",
+  "fit_through": "2015-12-31",
+  "select": [
+    "2016-01-01",
+    "2016-06-30"
+  ],
+  "calibrate": [
+    "2016-07-01",
+    "2016-12-31"
+  ],
+  "score": [
+    "2017-01-01",
+    "2018-03-27"
+  ],
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "history": 126,
+  "minimum_past_returns": 63,
+  "features": "10 own price/action channels in the existing 12-channel patch interface; volume channels always masked",
+  "inputs": "Own stock history only; no ETFs, peer prices, identifiers, fundamentals or future data",
+  "availability": "Retrospective archive final vintage. Main assumes a completed bar usable at 18:00 New York; this is an assumption, not verified publication timing. Repeat all three arms at seed 61111 with one extra session of input lag",
+  "baselines": [
+    "NO_CHANGE",
+    "EWMA",
+    "RIDGE"
+  ],
+  "arms": [
+    "DIRECT",
+    "FIXED",
+    "JEPA"
+  ],
+  "seeds": [
+    61111,
+    61112,
+    61113,
+    61114,
+    61115
+  ],
+  "lag_sensitivity_seeds": [
+    61111
+  ],
+  "steps": 2000,
+  "warmup_steps": 200,
+  "batch_dates": 4,
+  "names_per_date": 8,
+  "optimizer": {
+    "kind": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0
+  },
+  "distribution": "Independent per-horizon Student t7 location/scale in fit-only response units, floor at minus one; 32 optimization and 512 evaluation draws. No joint basket or path claim",
+  "objective": "Mean fair CRPS across available asset/horizon observations, date weighted. FIXED and JEPA add matched 16-coordinate future-packet objectives; once-only shared-gradient calibration to 0.25 after warmup on eight fit-only batches, clip 0.001 to 100",
+  "auxiliary": "Own disjoint future 20 daily capital returns. Complete paths required only for this auxiliary. FIXED uses cumulative return, RMS return, drawdown and 10/50/90 daily quantiles plus 10 deterministic disjoint block summaries. JEPA uses a detached EMA encoder of the identical packet. No future factors",
+  "ema": 0.99,
+  "selection": "2016 H1 fit-issuer date-weighted normalized empirical CRPS averaged across horizons and seeds; delivery seed fixed 61111",
+  "evaluation": "All calendar origins; per-horizon maturity; identical scored support across arms and baselines; fit versus heldout separate; per-security and per-date denominators. 60-session paired circular blocks, 20/120 sensitivity, 10000 resamples; seeds averaged before date resampling",
+  "reserved_years": [
+    2021
+  ],
+  "free_sources_only": true,
+  "contact_anyone": false,
+  "paid_compute": false,
+  "full_study_contract_changed": false
+}

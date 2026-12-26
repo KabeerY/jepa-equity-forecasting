@@ -1,0 +1,357 @@
+{
+  "annual": [
+    {
+      "absolute_error": 2.0560242397493766e-10,
+      "fold": "annual_2024",
+      "score": 1.0085090758747997,
+      "study": "annual",
+      "variant": "JEPA_ORIGINAL"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2024",
+      "score": 1.0043457316662228,
+      "study": "annual",
+      "variant": "JEPA_COMBINED"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2024",
+      "score": 1.0116101458585591,
+      "study": "annual",
+      "variant": "PCA_SOURCE_ONLY"
+    },
+    {
+      "absolute_error": 1.2577938690583323e-10,
+      "fold": "annual_2025",
+      "score": 1.2545942265186447,
+      "study": "annual",
+      "variant": "JEPA_ORIGINAL"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2025",
+      "score": 1.1804908825393587,
+      "study": "annual",
+      "variant": "JEPA_COMBINED"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2025",
+      "score": 1.1853385421675438,
+      "study": "annual",
+      "variant": "PCA_SOURCE_ONLY"
+    },
+    {
+      "absolute_error": 1.0576250986105151e-10,
+      "fold": "annual_2026",
+      "score": 1.389729003928041,
+      "study": "annual",
+      "variant": "JEPA_ORIGINAL"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2026",
+      "score": 1.3629541558792628,
+      "study": "annual",
+      "variant": "JEPA_COMBINED"
+    },
+    {
+      "absolute_error": 0.0,
+      "fold": "annual_2026",
+      "score": 1.3567861231380647,
+      "study": "annual",
+      "variant": "PCA_SOURCE_ONLY"
+    }
+  ],
+  "annual_pooled_scores": {
+    "JEPA_COMBINED": 1.1577144247276385,
+    "JEPA_ORIGINAL": 1.1937616712376116,
+    "PCA_SOURCE_ONLY": 1.160813073620092
+  },
+  "matched": [
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2743663287228135,
+      "arm": "SUP",
+      "score": 1.2743663287228135,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.3064866711993632,
+      "arm": "SUP",
+      "score": 1.3064866711993635,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2668994393872275,
+      "arm": "FIXED",
+      "score": 1.2668994393872275,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.3000886569732188,
+      "arm": "FIXED",
+      "score": 1.300088656973219,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.254455774768977,
+      "arm": "MARKET_JEPA",
+      "score": 1.2544557747689769,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2939400520678483,
+      "arm": "MARKET_JEPA",
+      "score": 1.2939400520678483,
+      "seed": 161161,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.27192150115451,
+      "arm": "SUP",
+      "score": 1.2719215011545097,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2964730937378712,
+      "arm": "SUP",
+      "score": 1.2964730937378712,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.290131567357997,
+      "arm": "FIXED",
+      "score": 1.2901315673579974,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.3041447112889246,
+      "arm": "FIXED",
+      "score": 1.3041447112889248,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2632985220734565,
+      "arm": "MARKET_JEPA",
+      "score": 1.2632985220734565,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.295490047740823,
+      "arm": "MARKET_JEPA",
+      "score": 1.295490047740823,
+      "seed": 161162,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.2733813710289523,
+      "arm": "SUP",
+      "score": 1.2733813710289528,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.3538234617870337,
+      "arm": "SUP",
+      "score": 1.3538234617870337,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.2983557469334108,
+      "arm": "FIXED",
+      "score": 1.2983557469334108,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.3630394544928495,
+      "arm": "FIXED",
+      "score": 1.3630394544928495,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.2840568668037813,
+      "arm": "MARKET_JEPA",
+      "score": 1.284056866803781,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.3498864993505457,
+      "arm": "MARKET_JEPA",
+      "score": 1.3498864993505462,
+      "seed": 161163,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.2846636664304958,
+      "arm": "SUP",
+      "score": 1.284663666430496,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.317241419160192,
+      "arm": "SUP",
+      "score": 1.3172414191601918,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.2909890290605768,
+      "arm": "FIXED",
+      "score": 1.290989029060577,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.3283099454631184,
+      "arm": "FIXED",
+      "score": 1.3283099454631186,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.3450547710767864,
+      "arm": "MARKET_JEPA",
+      "score": 1.3450547710767864,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.412444192403588,
+      "arm": "MARKET_JEPA",
+      "score": 1.412444192403588,
+      "seed": 161164,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.2709762114118022,
+      "arm": "SUP",
+      "score": 1.2709762114118026,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.3471142662095044,
+      "arm": "SUP",
+      "score": 1.3471142662095044,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 2.220446049250313e-16,
+      "archived": 1.2814920333293693,
+      "arm": "FIXED",
+      "score": 1.2814920333293696,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 0.0,
+      "archived": 1.3625877900445011,
+      "arm": "FIXED",
+      "score": 1.3625877900445011,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "calibrated"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.2753480255041822,
+      "arm": "MARKET_JEPA",
+      "score": 1.2753480255041827,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "raw"
+    },
+    {
+      "absolute_error": 4.440892098500626e-16,
+      "archived": 1.3436082171852959,
+      "arm": "MARKET_JEPA",
+      "score": 1.3436082171852954,
+      "seed": 161165,
+      "study": "E21",
+      "variant": "calibrated"
+    }
+  ],
+  "matched_raw_mean_scores": {
+    "FIXED": 1.2855735632137164,
+    "MARKET_JEPA": 1.2844427920454369,
+    "SUP": 1.2750618157497149
+  },
+  "matched_raw_relative_gains": {
+    "FIXED": 0.0008795849577466382,
+    "SUP": -0.007357271765060372
+  },
+  "passed": true,
+  "precision": "raw archived weights; E21 legacy clip [1e-5,3] and float32 scale cast; float64 scoring",
+  "study": "historical reproduction",
+  "worst_absolute_error": 2.0560242397493766e-10
+}

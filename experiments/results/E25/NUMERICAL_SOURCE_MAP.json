@@ -1,0 +1,1052 @@
+{
+  "figure_sources": {
+    "annual_score_bridge.pdf": "locally redrawn from annual_attribution.json; sealed original unchanged",
+    "spread_shape_attribution.pdf": "locally redrawn from spread_shape_swaps.json at one-column size; sealed original unchanged"
+  },
+  "numbers": {
+    "AdaptiveCoverage": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "78.16",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive/coverage",
+      "value": 0.7815662526982011
+    },
+    "AdaptiveGamma": {
+      "decimals": 2,
+      "multiplier": 1,
+      "printed": "0.05",
+      "source": "adaptive_intervals.json/selected_gamma",
+      "value": 0.05
+    },
+    "AdaptiveScoreIncrease": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.84",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive interval score divided by static score minus one",
+      "value": 0.008431585826957244
+    },
+    "AdaptiveWidthIncrease": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "12.05",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive width divided by static width minus one",
+      "value": 0.12048971865209657
+    },
+    "FIXEDGain": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.63",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/point",
+      "value": -0.0063070834558434504
+    },
+    "FIXEDGainHi": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.76",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI97_5[1]",
+      "value": 0.007569306845102921
+    },
+    "FIXEDGainLo": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.77",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI97_5[0]",
+      "value": -0.017693229332585943
+    },
+    "FIXEDMeanOnly": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "1.22716",
+      "source": "matched_objectives.json/point_scores/FIXED__mean_only",
+      "value": 1.2271616999101305
+    },
+    "HybridCoverageTwentyFour": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "74.69",
+      "source": "horizon_metrics.json/folds/annual_2024/M_k1/20/coverage80",
+      "value": 0.7469077961019489
+    },
+    "HybridScore": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.157714",
+      "source": "annual_attribution.json/pooled_scores/M_k1",
+      "value": 1.157714424076232
+    },
+    "IntegrationError": {
+      "decimals": 16,
+      "multiplier": 1,
+      "printed": "0.0000000000000003",
+      "source": "verification.json/numerical/CRPS_independent_CDF_integration_max_error",
+      "value": 2.7755575615628914e-16
+    },
+    "JEPAMeanOnly": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "1.22705",
+      "source": "matched_objectives.json/point_scores/MARKET_JEPA__mean_only",
+      "value": 1.227052413957842
+    },
+    "KOneTwenty": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "1.089",
+      "source": "annual_attribution.json/folds/annual_2024/k1/2",
+      "value": 1.0891017569866703
+    },
+    "KZeroTwenty": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "1.338",
+      "source": "annual_attribution.json/folds/annual_2024/k0/2",
+      "value": 1.3378778561777571
+    },
+    "LocationPoints": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "3.123",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/1",
+      "value": 3.1231190873366312
+    },
+    "NetTwentyFour": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.00726",
+      "source": "annual_attribution.json/folds/annual_2024/shape_variance_2024/PCA_minus_hybrid",
+      "value": 0.0072644154175121045
+    },
+    "OriginalCoverageTwentyFour": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "82.71",
+      "source": "horizon_metrics.json/folds/annual_2024/JEPA_ORIGINAL/20/coverage80",
+      "value": 0.8271176911544227
+    },
+    "OriginalGain": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "3.02",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_original/relative_gain/point",
+      "value": 0.030196351098364584
+    },
+    "OriginalGainHi": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "4.15",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_original/relative_gain/CI95[1]",
+      "value": 0.04152992254234283
+    },
+    "OriginalGainLo": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.92",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_original/relative_gain/CI95[0]",
+      "value": 0.0091651784795941
+    },
+    "OriginalScore": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.193762",
+      "source": "annual_attribution.json/pooled_scores/JEPA_ORIGINAL",
+      "value": 1.1937616706097338
+    },
+    "PCAGain": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.27",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_PCA/relative_gain/point",
+      "value": 0.002669378571173789
+    },
+    "PCAGainHi": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "1.55",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_PCA/relative_gain/CI95[1]",
+      "value": 0.015492635326691814
+    },
+    "PCAGainLo": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.51",
+      "source": "annual_attribution.json/comparisons/63/combined_vs_PCA/relative_gain/CI95[0]",
+      "value": -0.005105170098442584
+    },
+    "PCAScore": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.160813",
+      "source": "annual_attribution.json/pooled_scores/PCA_SOURCE",
+      "value": 1.160813073620092
+    },
+    "SUPGain": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.28",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/point",
+      "value": -0.002829119357556614
+    },
+    "SUPGainHi": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.55",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI97_5[1]",
+      "value": 0.005524879969906616
+    },
+    "SUPGainLo": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.20",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI97_5[0]",
+      "value": -0.01202135044781278
+    },
+    "SUPMeanOnly": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "1.22673",
+      "source": "matched_objectives.json/point_scores/SUP__mean_only",
+      "value": 1.2267283192622906
+    },
+    "ScalePoints": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "-0.093",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/2",
+      "value": -0.09303883031551413
+    },
+    "ShapeCredit": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.00175",
+      "source": "spread_shape_swaps.json/comparisons/63/shape_credit/point",
+      "value": 0.0017493833848136742
+    },
+    "ShapePooledGain": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.08",
+      "source": "annual_attribution.json/comparisons/63/M_k1_mixture_vs_Gaussian/relative_gain/point",
+      "value": 0.000785284820664225
+    },
+    "ShapePooledGainHi": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.21",
+      "source": "annual_attribution.json/comparisons/63/M_k1_mixture_vs_Gaussian/relative_gain/CI95[1]",
+      "value": 0.0021245712645199563
+    },
+    "ShapePooledGainLo": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.19",
+      "source": "annual_attribution.json/comparisons/63/M_k1_mixture_vs_Gaussian/relative_gain/CI95[0]",
+      "value": -0.0018640405440519324
+    },
+    "ShapeTwentyFour": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "-0.00114",
+      "source": "annual_attribution.json/folds/annual_2024/shape_variance_2024/shape_credit",
+      "value": -0.0011357411864860723
+    },
+    "ShiftCoverageTwentyFour": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "83.37",
+      "source": "horizon_metrics.json/folds/annual_2024/M_k0/20/coverage80",
+      "value": 0.8337237631184408
+    },
+    "SourcePoints": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "-0.010",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/0",
+      "value": -0.01044514718465881
+    },
+    "SpreadCredit": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "-0.00554",
+      "source": "spread_shape_swaps.json/comparisons/63/spread_credit/point",
+      "value": -0.005540720647120301
+    },
+    "StaticCoverage": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "74.36",
+      "source": "adaptive_intervals.json/pooled_metrics/static/coverage",
+      "value": 0.7436035854637357
+    },
+    "VarianceTwentyFour": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.00840",
+      "source": "annual_attribution.json/folds/annual_2024/shape_variance_2024/variance_credit",
+      "value": 0.008400156603998177
+    },
+    "tabAnnualannual_2024M_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.004364",
+      "source": "annual_attribution.json/folds/annual_2024/scores/M_1",
+      "value": 1.0043636478624804
+    },
+    "tabAnnualannual_2024M_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.002243",
+      "source": "annual_attribution.json/folds/annual_2024/scores/M_k0",
+      "value": 1.002242785240065
+    },
+    "tabAnnualannual_2024M_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.004346",
+      "source": "annual_attribution.json/folds/annual_2024/scores/M_k1",
+      "value": 1.004345730441047
+    },
+    "tabAnnualannual_2024O_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.011175",
+      "source": "annual_attribution.json/folds/annual_2024/scores/O_1",
+      "value": 1.0111748073074045
+    },
+    "tabAnnualannual_2024O_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.008509",
+      "source": "annual_attribution.json/folds/annual_2024/scores/O_k0",
+      "value": 1.0085090753700985
+    },
+    "tabAnnualannual_2024O_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.011095",
+      "source": "annual_attribution.json/folds/annual_2024/scores/O_k1",
+      "value": 1.011095459493496
+    },
+    "tabAnnualannual_2025M_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.183532",
+      "source": "annual_attribution.json/folds/annual_2025/scores/M_1",
+      "value": 1.1835316406108032
+    },
+    "tabAnnualannual_2025M_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.180489",
+      "source": "annual_attribution.json/folds/annual_2025/scores/M_k0",
+      "value": 1.1804892428600806
+    },
+    "tabAnnualannual_2025M_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.180491",
+      "source": "annual_attribution.json/folds/annual_2025/scores/M_k1",
+      "value": 1.1804908827212215
+    },
+    "tabAnnualannual_2025O_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.263146",
+      "source": "annual_attribution.json/folds/annual_2025/scores/O_1",
+      "value": 1.263146417903732
+    },
+    "tabAnnualannual_2025O_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.254594",
+      "source": "annual_attribution.json/folds/annual_2025/scores/O_k0",
+      "value": 1.2545942260554375
+    },
+    "tabAnnualannual_2025O_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.255121",
+      "source": "annual_attribution.json/folds/annual_2025/scores/O_k1",
+      "value": 1.255120875081134
+    },
+    "tabAnnualannual_2026M_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.367073",
+      "source": "annual_attribution.json/folds/annual_2026/scores/M_1",
+      "value": 1.367072783875088
+    },
+    "tabAnnualannual_2026M_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.361655",
+      "source": "annual_attribution.json/folds/annual_2026/scores/M_k0",
+      "value": 1.36165486606468
+    },
+    "tabAnnualannual_2026M_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.362954",
+      "source": "annual_attribution.json/folds/annual_2026/scores/M_k1",
+      "value": 1.3629541548303763
+    },
+    "tabAnnualannual_2026O_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.397699",
+      "source": "annual_attribution.json/folds/annual_2026/scores/O_1",
+      "value": 1.3976994332916064
+    },
+    "tabAnnualannual_2026O_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.390237",
+      "source": "annual_attribution.json/folds/annual_2026/scores/O_k0",
+      "value": 1.3902369763599907
+    },
+    "tabAnnualannual_2026O_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.392405",
+      "source": "annual_attribution.json/folds/annual_2026/scores/O_k1",
+      "value": 1.3924048093157821
+    },
+    "tabBridge0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "-0.000125",
+      "source": "annual_attribution.json/comparisons/63/source_and_original_center_scale/point",
+      "value": -0.00012469016352922857
+    },
+    "tabBridge1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "0.037283",
+      "source": "annual_attribution.json/comparisons/63/mean_at_fixed_scale/point",
+      "value": 0.03728259859212124
+    },
+    "tabBridge2": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "-0.001111",
+      "source": "annual_attribution.json/comparisons/63/scale_after_mean/point",
+      "value": -0.001110661895090237
+    },
+    "tabBridgeCI00": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "-0.000125",
+      "source": "annual_attribution.json/comparisons/63/source_and_original_center_scale/CI95/0",
+      "value": -0.00012503517414820807
+    },
+    "tabBridgeCI01": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "0.000021",
+      "source": "annual_attribution.json/comparisons/63/source_and_original_center_scale/CI95/1",
+      "value": 2.1496630318601488e-05
+    },
+    "tabBridgeCI10": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "0.011265",
+      "source": "annual_attribution.json/comparisons/63/mean_at_fixed_scale/CI95/0",
+      "value": 0.01126491380828964
+    },
+    "tabBridgeCI11": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "0.054222",
+      "source": "annual_attribution.json/comparisons/63/mean_at_fixed_scale/CI95/1",
+      "value": 0.05422168009434649
+    },
+    "tabBridgeCI20": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "-0.002376",
+      "source": "annual_attribution.json/comparisons/63/scale_after_mean/CI95/0",
+      "value": -0.0023760097518558563
+    },
+    "tabBridgeCI21": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "0.000162",
+      "source": "annual_attribution.json/comparisons/63/scale_after_mean/CI95/1",
+      "value": 0.0001621894437521695
+    },
+    "tabBridgePP0": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "-0.010",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/0",
+      "value": -0.01044514718465881
+    },
+    "tabBridgePP1": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "3.123",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/1",
+      "value": 3.1231190873366312
+    },
+    "tabBridgePP2": {
+      "decimals": 3,
+      "multiplier": 1,
+      "printed": "-0.093",
+      "source": "annual_attribution.json/pooled_bridge_additive_percent_original_denominator/2",
+      "value": -0.09303883031551413
+    },
+    "tabGainJEPA_vs_FIXED": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.63",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/point",
+      "value": -0.0063070834558434504
+    },
+    "tabGainJEPA_vs_PCA": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-5.33",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_PCA/relative_gain/point",
+      "value": -0.05326067177718159
+    },
+    "tabGainJEPA_vs_SUP": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-0.28",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/point",
+      "value": -0.002829119357556614
+    },
+    "tabH1JEPA_ORIGINALCRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.01082",
+      "source": "horizon_metrics.json date-weighted annual 1/JEPA_ORIGINAL/CRPS",
+      "value": 0.010824620367362647
+    },
+    "tabH1JEPA_ORIGINALcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "76.04",
+      "source": "horizon_metrics.json date-weighted annual 1/JEPA_ORIGINAL/coverage80",
+      "value": 0.7604406634808417
+    },
+    "tabH1JEPA_ORIGINALwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.04184",
+      "source": "horizon_metrics.json date-weighted annual 1/JEPA_ORIGINAL/width80_log_return",
+      "value": 0.04183940622569601
+    },
+    "tabH1M_k1CRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.01075",
+      "source": "horizon_metrics.json date-weighted annual 1/M_k1/CRPS",
+      "value": 0.010746318761385518
+    },
+    "tabH1M_k1coverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "75.72",
+      "source": "horizon_metrics.json date-weighted annual 1/M_k1/coverage80",
+      "value": 0.757159997094821
+    },
+    "tabH1M_k1width80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.04145",
+      "source": "horizon_metrics.json date-weighted annual 1/M_k1/width80_log_return",
+      "value": 0.04144519599209614
+    },
+    "tabH1PCA_SOURCECRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.01078",
+      "source": "horizon_metrics.json date-weighted annual 1/PCA_SOURCE/CRPS",
+      "value": 0.010779311267260647
+    },
+    "tabH1PCA_SOURCEcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "85.35",
+      "source": "horizon_metrics.json date-weighted annual 1/PCA_SOURCE/coverage80",
+      "value": 0.8534744390078108
+    },
+    "tabH1PCA_SOURCEwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.05172",
+      "source": "horizon_metrics.json date-weighted annual 1/PCA_SOURCE/width80_log_return",
+      "value": 0.051721788250569764
+    },
+    "tabH20JEPA_ORIGINALCRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.05282",
+      "source": "horizon_metrics.json date-weighted annual 20/JEPA_ORIGINAL/CRPS",
+      "value": 0.052823463576956935
+    },
+    "tabH20JEPA_ORIGINALcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "77.39",
+      "source": "horizon_metrics.json date-weighted annual 20/JEPA_ORIGINAL/coverage80",
+      "value": 0.7738593108960264
+    },
+    "tabH20JEPA_ORIGINALwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.22076",
+      "source": "horizon_metrics.json date-weighted annual 20/JEPA_ORIGINAL/width80_log_return",
+      "value": 0.2207611300531991
+    },
+    "tabH20M_k1CRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.04990",
+      "source": "horizon_metrics.json date-weighted annual 20/M_k1/CRPS",
+      "value": 0.049895742262649125
+    },
+    "tabH20M_k1coverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "75.45",
+      "source": "horizon_metrics.json date-weighted annual 20/M_k1/coverage80",
+      "value": 0.7544789366734709
+    },
+    "tabH20M_k1width80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.20020",
+      "source": "horizon_metrics.json date-weighted annual 20/M_k1/width80_log_return",
+      "value": 0.20020352382640302
+    },
+    "tabH20PCA_SOURCECRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.05002",
+      "source": "horizon_metrics.json date-weighted annual 20/PCA_SOURCE/CRPS",
+      "value": 0.05002147931812751
+    },
+    "tabH20PCA_SOURCEcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "82.49",
+      "source": "horizon_metrics.json date-weighted annual 20/PCA_SOURCE/coverage80",
+      "value": 0.8248678479348636
+    },
+    "tabH20PCA_SOURCEwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.23407",
+      "source": "horizon_metrics.json date-weighted annual 20/PCA_SOURCE/width80_log_return",
+      "value": 0.23407221703304026
+    },
+    "tabH5JEPA_ORIGINALCRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.02536",
+      "source": "horizon_metrics.json date-weighted annual 5/JEPA_ORIGINAL/CRPS",
+      "value": 0.025362999806440224
+    },
+    "tabH5JEPA_ORIGINALcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "77.41",
+      "source": "horizon_metrics.json date-weighted annual 5/JEPA_ORIGINAL/coverage80",
+      "value": 0.7741355587010023
+    },
+    "tabH5JEPA_ORIGINALwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.10389",
+      "source": "horizon_metrics.json date-weighted annual 5/JEPA_ORIGINAL/width80_log_return",
+      "value": 0.1038935523172215
+    },
+    "tabH5M_k1CRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.02469",
+      "source": "horizon_metrics.json date-weighted annual 5/M_k1/CRPS",
+      "value": 0.024694130903043232
+    },
+    "tabH5M_k1coverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "76.67",
+      "source": "horizon_metrics.json date-weighted annual 5/M_k1/coverage80",
+      "value": 0.7667486062726527
+    },
+    "tabH5M_k1width80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.10023",
+      "source": "horizon_metrics.json date-weighted annual 5/M_k1/width80_log_return",
+      "value": 0.10022575499172821
+    },
+    "tabH5PCA_SOURCECRPS": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.02475",
+      "source": "horizon_metrics.json date-weighted annual 5/PCA_SOURCE/CRPS",
+      "value": 0.024752662095399534
+    },
+    "tabH5PCA_SOURCEcoverage80": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "84.54",
+      "source": "horizon_metrics.json date-weighted annual 5/PCA_SOURCE/coverage80",
+      "value": 0.8454287610171427
+    },
+    "tabH5PCA_SOURCEwidth80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.11835",
+      "source": "horizon_metrics.json date-weighted annual 5/PCA_SOURCE/width80_log_return",
+      "value": 0.11834672664427569
+    },
+    "tabIVadaptivecoverage": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "78.16",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive/coverage",
+      "value": 0.7815662526982011
+    },
+    "tabIVadaptiveinterval_score80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.32931",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive/interval_score80_log_return",
+      "value": 0.3293120023561521
+    },
+    "tabIVadaptivewidth_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.21898",
+      "source": "adaptive_intervals.json/pooled_metrics/adaptive/width_log_return",
+      "value": 0.21897590421300742
+    },
+    "tabIVcentralcoverage": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "75.45",
+      "source": "adaptive_intervals.json/pooled_metrics/central/coverage",
+      "value": 0.754478936673471
+    },
+    "tabIVcentralinterval_score80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.32533",
+      "source": "adaptive_intervals.json/pooled_metrics/central/interval_score80_log_return",
+      "value": 0.3253290453145909
+    },
+    "tabIVcentralwidth_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.20020",
+      "source": "adaptive_intervals.json/pooled_metrics/central/width_log_return",
+      "value": 0.200203523826403
+    },
+    "tabIVstaticcoverage": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "74.36",
+      "source": "adaptive_intervals.json/pooled_metrics/static/coverage",
+      "value": 0.7436035854637357
+    },
+    "tabIVstaticinterval_score80_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.32656",
+      "source": "adaptive_intervals.json/pooled_metrics/static/interval_score80_log_return",
+      "value": 0.3265585955304069
+    },
+    "tabIVstaticwidth_log_return": {
+      "decimals": 5,
+      "multiplier": 1,
+      "printed": "0.19543",
+      "source": "adaptive_intervals.json/pooled_metrics/static/width_log_return",
+      "value": 0.195428749204791
+    },
+    "tabLimitJEPA_vs_FIXED0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.77",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI97_5/0",
+      "value": -0.017693229332585943
+    },
+    "tabLimitJEPA_vs_FIXED1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.76",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI97_5/1",
+      "value": 0.007569306845102921
+    },
+    "tabLimitJEPA_vs_PCA0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-6.78",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_PCA/relative_gain/CI97_5/0",
+      "value": -0.06782533820289703
+    },
+    "tabLimitJEPA_vs_PCA1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-3.31",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_PCA/relative_gain/CI97_5/1",
+      "value": -0.033066700946948
+    },
+    "tabLimitJEPA_vs_SUP0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.20",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI97_5/0",
+      "value": -0.01202135044781278
+    },
+    "tabLimitJEPA_vs_SUP1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.55",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI97_5/1",
+      "value": 0.005524879969906616
+    },
+    "tabMatchedFIXEDboth": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.262629",
+      "source": "matched_objectives.json/point_scores/FIXED__both",
+      "value": 1.2626285655000842
+    },
+    "tabMatchedFIXEDmean_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.227162",
+      "source": "matched_objectives.json/point_scores/FIXED__mean_only",
+      "value": 1.2271616999101305
+    },
+    "tabMatchedFIXEDraw": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.285574",
+      "source": "matched_objectives.json/point_scores/FIXED__raw",
+      "value": 1.2855735615923223
+    },
+    "tabMatchedFIXEDscale_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.331634",
+      "source": "matched_objectives.json/point_scores/FIXED__scale_only",
+      "value": 1.3316342011858187
+    },
+    "tabMatchedMARKET_JEPAboth": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.268989",
+      "source": "matched_objectives.json/point_scores/MARKET_JEPA__both",
+      "value": 1.2689893110398422
+    },
+    "tabMatchedMARKET_JEPAmean_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.227052",
+      "source": "matched_objectives.json/point_scores/MARKET_JEPA__mean_only",
+      "value": 1.227052413957842
+    },
+    "tabMatchedMARKET_JEPAraw": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.284443",
+      "source": "matched_objectives.json/point_scores/MARKET_JEPA__raw",
+      "value": 1.2844427904057016
+    },
+    "tabMatchedMARKET_JEPAscale_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.339074",
+      "source": "matched_objectives.json/point_scores/MARKET_JEPA__scale_only",
+      "value": 1.3390740565938895
+    },
+    "tabMatchedSUPboth": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.265451",
+      "source": "matched_objectives.json/point_scores/SUP__both",
+      "value": 1.2654512545494905
+    },
+    "tabMatchedSUPmean_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.226728",
+      "source": "matched_objectives.json/point_scores/SUP__mean_only",
+      "value": 1.2267283192622906
+    },
+    "tabMatchedSUPraw": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.275062",
+      "source": "matched_objectives.json/point_scores/SUP__raw",
+      "value": 1.2750618143681123
+    },
+    "tabMatchedSUPscale_only": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.324228",
+      "source": "matched_objectives.json/point_scores/SUP__scale_only",
+      "value": 1.3242278457065175
+    },
+    "tabOrdinaryJEPA_vs_FIXED0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.66",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI95/0",
+      "value": -0.01663003956061142
+    },
+    "tabOrdinaryJEPA_vs_FIXED1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.58",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_FIXED/relative_gain/CI95/1",
+      "value": 0.005800297252437587
+    },
+    "tabOrdinaryJEPA_vs_PCA0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-6.54",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_PCA/relative_gain/CI95/0",
+      "value": -0.06543589190832336
+    },
+    "tabOrdinaryJEPA_vs_PCA1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-3.49",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_PCA/relative_gain/CI95/1",
+      "value": -0.0349246621342281
+    },
+    "tabOrdinaryJEPA_vs_SUP0": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "-1.04",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI95/0",
+      "value": -0.010431562550043613
+    },
+    "tabOrdinaryJEPA_vs_SUP1": {
+      "decimals": 2,
+      "multiplier": 100,
+      "printed": "0.46",
+      "source": "spread_shape_swaps.json/comparisons/63/JEPA_vs_SUP/relative_gain/CI95/1",
+      "value": 0.0046153465931507145
+    },
+    "tabPooledM_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.159876",
+      "source": "annual_attribution.json/pooled_scores/M_1",
+      "value": 1.1598764137279574
+    },
+    "tabPooledM_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.156604",
+      "source": "annual_attribution.json/pooled_scores/M_k0",
+      "value": 1.1566037621811418
+    },
+    "tabPooledM_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.157714",
+      "source": "annual_attribution.json/pooled_scores/M_k1",
+      "value": 1.157714424076232
+    },
+    "tabPooledO_1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.199941",
+      "source": "annual_attribution.json/pooled_scores/O_1",
+      "value": 1.199941494605271
+    },
+    "tabPooledO_k0": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.193886",
+      "source": "annual_attribution.json/pooled_scores/O_k0",
+      "value": 1.193886360773263
+    },
+    "tabPooledO_k1": {
+      "decimals": 6,
+      "multiplier": 1,
+      "printed": "1.195588",
+      "source": "annual_attribution.json/pooled_scores/O_k1",
+      "value": 1.1955881147169254
+    }
+  },
+  "pooled_horizon_metrics": {
+    "1": {
+      "JEPA_ORIGINAL": {
+        "CRPS": 0.010824620367362647,
+        "coverage80": 0.7604406634808417,
+        "width80_log_return": 0.04183940622569601
+      },
+      "M_k1": {
+        "CRPS": 0.010746318761385518,
+        "coverage80": 0.757159997094821,
+        "width80_log_return": 0.04144519599209614
+      },
+      "PCA_SOURCE": {
+        "CRPS": 0.010779311267260647,
+        "coverage80": 0.8534744390078108,
+        "width80_log_return": 0.051721788250569764
+      }
+    },
+    "20": {
+      "JEPA_ORIGINAL": {
+        "CRPS": 0.052823463576956935,
+        "coverage80": 0.7738593108960264,
+        "width80_log_return": 0.2207611300531991
+      },
+      "M_k1": {
+        "CRPS": 0.049895742262649125,
+        "coverage80": 0.7544789366734709,
+        "width80_log_return": 0.20020352382640302
+      },
+      "PCA_SOURCE": {
+        "CRPS": 0.05002147931812751,
+        "coverage80": 0.8248678479348636,
+        "width80_log_return": 0.23407221703304026
+      }
+    },
+    "5": {
+      "JEPA_ORIGINAL": {
+        "CRPS": 0.025362999806440224,
+        "coverage80": 0.7741355587010023,
+        "width80_log_return": 0.1038935523172215
+      },
+      "M_k1": {
+        "CRPS": 0.024694130903043232,
+        "coverage80": 0.7667486062726527,
+        "width80_log_return": 0.10022575499172821
+      },
+      "PCA_SOURCE": {
+        "CRPS": 0.024752662095399534,
+        "coverage80": 0.8454287610171427,
+        "width80_log_return": 0.11834672664427569
+      }
+    }
+  },
+  "sources": {
+    "adaptive_intervals.json": "c282ea35a2176d2433932e74a6892528da15eeb4cf22f0b1f65fda0d48747117",
+    "annual_attribution.json": "1ba65b141301161bdd5efa4433fd68fa30a8a319ee04a6723aaaad3175c59a1f",
+    "horizon_metrics.json": "b9d6ede2f629f07d75e434d2efb13f4b58de42ad290d50f6c216fe7143ef9411",
+    "interval_step_selection.json": "0cdc72e0c251fafe01abc40b6e8b0f42a480760b198bc43ebd717d0a612283d4",
+    "matched_objectives.json": "4d896ad4f010fcf0a7e4a89c79b3cf8c2bfd64d7110a1c0e10d9392ace23444a",
+    "reproduction.json": "451ebb8ac1654c29fe22fd5b503fb23e37e83b1c8fb85348083d8e71ecb9703b",
+    "spread_shape_swaps.json": "5b1dc0bdca8fb93fbb70de39e885e0d6819677f837a8395867ecc3d9283a9c43",
+    "verification.json": "b1648a58f0aaa41a2e6f97e895a23419da4d85163eac9fdd9d82a2013610f021"
+  },
+  "table_files": {
+    "table_bridge.tex": "4b02b118bb92950072de77fe67fe3f2b34b01336bc3fa366283669eaef172910",
+    "table_horizons.tex": "0a3aa1120bb0effd0d2eb84c20428fe19551f1b280ce48911976519d8aff43db",
+    "table_intervals.tex": "a0df3a8743ce86f100f56e229b5e2a092a5019061e54643e37b401da7aab505e",
+    "table_matched.tex": "fcb33ababc1bfe60376fd12db24aa6bf3bc4b49835e08fa77f91c2c9ccff473a",
+    "table_primary.tex": "fb988a1fe6c5bcf0d8f952850363f9f980938eeeda0718a479162ddbdcff61ae",
+    "table_sixcell.tex": "2a6d8bcb1c8b43ff242a5cc1f82a35da5e5162ec8e7fa92dfe563ccb6bc956ed"
+  }
+}

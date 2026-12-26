@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-09-26",
+  "status": "passed",
+  "new_script_hash_verified": true,
+  "old_artifact_hashes_verified": 7,
+  "local_links_verified": 43,
+  "python_syntax": "passed",
+  "rational_example_checks": {
+    "rational_score_decompositions": "passed",
+    "rational_distribution_projection_checks": "passed",
+    "both_forecasts_calibrated_given_issued_probability": true,
+    "only_discarded_state_forecast_calibrated_given_entire_state": true
+  },
+  "scope": "Saved artifact integrity, source syntax, local links and exact constructed probability arithmetic. No new empirical financial experiment or vendor-vintage validation.",
+  "files_sha256": {
+    "reading_record.json": "067c74b3f5046033764654a9df7e6261d63856b635cf1e2f51d6277a29a5fec2",
+    "README.md": "7d993f75cb57c49c3318a1d5f83c3b5d7c0cf5c19c0ce36eaca97fb1ecd58cf7",
+    "critic_visibility.json": "87c1fcd97cfb43e94f86b9104408b054c26d8d2acdf056b81b1db28dc8261a3a",
+    "critic_visibility.py": "2f8f6672235ecd2e7ee567c3501d47b8d1eb2a57c7cc8324329c432f9dba1974"
+  }
+}

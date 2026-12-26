@@ -1,0 +1,66 @@
+{
+  "name": "response_state_v2",
+  "status": "frozen before full fits; synthetic diagnostic only",
+  "question": "Does EMA future-packet learning add conditional response skill beyond the same observations, operator coordinates, proper distribution loss, capacity and repaired heads?",
+  "seeds": [20261012, 20261013, 20261014, 20261015, 20261016],
+  "train_episodes": 4096,
+  "test_episodes": 4096,
+  "history_length": 32,
+  "future_length": 8,
+  "widths": [4, 12],
+  "coordinates": ["moments", "operator"],
+  "objectives": ["direct", "ema", "fixed_response"],
+  "steps": 1200,
+  "repair_steps": 600,
+  "batch_size": 256,
+  "learning_rate": 0.002,
+  "auxiliary_weight": 0.1,
+  "variance_weight": 0.01,
+  "ema_decay": 0.99,
+  "threads": 1,
+  "generator": {
+    "sigma_squared": "InverseGamma(shape=4, scale=1)",
+    "intercept_slope_given_sigma": "Normal([0,0], sigma_squared * diag([0.5,2.0]))",
+    "nuisance": "N ~ Normal(0,1); observed as N + 0.1 noise; independent of response parameters and every future news law",
+    "history": "32 independent U ~ Normal(0,1), Y=A+B*U+sigma*epsilon, plus noisy N observations",
+    "future": "8 independent new U and Y, same response parameters; entire packet occurs after history cutoff",
+    "known_generator_bayes": "Exact normal-inverse-gamma posterior predictive under the stable mechanism. Known prior is a privileged benchmark, not learned from test episodes or a hidden-label input. In the drift environment this becomes a misspecified static benchmark."
+  },
+  "coordinates_definition": {
+    "moments": "[mean(U), mean(Y), log(var(U)), cov(U,Y), log(var(Y)), mean(N), log(var(N))]; concatenate full and last-eight-history summaries",
+    "operator": "[mean(U), fitted intercept, log(var(U)), fitted slope, log(residual variance), mean(N), log(var(N))]; same full and last-eight blocks",
+    "equivalence": "Invertible reparameterization of these sample moments whenever sample variances and residual variance are positive; verified numerically. Operator coordinates are available to matched direct controls, not a JEPA-only input. No hidden A, B, sigma, or N labels enter training.",
+    "normalization": "Training-history mean and standard deviation only, separately by coordinate system. Future packet uses those same transforms. No test fitting."
+  },
+  "inference": {
+    "state": "MLP 14->32->32->width applied to summaries of history only; no recurrent model or learned temporal token encoder is claimed",
+    "update": "A single realized U from the future packet; no other future U, Y or N enters its forecast",
+    "output": "Student-t(df=40), location=a(z)+b(z)*U, scale_squared=softplus(v0(z))+softplus(v2(z))*(U-c(z))^2",
+    "initial_forecast": "Not evaluated here: this is a conditional response-state diagnostic, not a complete initial-versus-revised forecasting study.",
+    "joint_output": "Only conditional marginal distributions. Dependence and complete path skill are not evaluated."
+  },
+  "training": {
+    "shared": "All methods use the same history and all eight future outcomes under a proper Student-t negative log score, plus the same weak state variance floor. Same initial online parameters and minibatch sequence within seed/width.",
+    "direct": "No auxiliary loss.",
+    "ema": "MLP predictor from history state to stop-gradient EMA copy of the same encoder applied to the completed future packet. Teacher is updated only after optimizer steps. Future teacher inputs never enter the deployed predictor. Auxiliary MSE weight 0.1.",
+    "fixed_response": "Same auxiliary head predicts standardized observable OLS intercept, slope and log residual variance of the completed future packet. Targets fitted/scaled on training packets only; no true generator labels. This tests a fixed response target rather than a learned teacher.",
+    "counting": "Teacher views add no response labels: direct training scores every future outcome. Future nuisance is present only in the synthetic views and is deliberately irrelevant. Extra training compute and auxiliary parameter counts will be reported.",
+    "head_repair": "Freeze every encoder and fit the same fresh width->32->5 conditional head for 600 steps on identical training data. No auxiliary loss or hidden generator parameters. Report native and repaired heads for every arm.",
+    "selection": "Fixed last-step checkpoints, no validation-driven selection, no altered weights, no dropped seeds. Numerical/implementation smoke tests precede full fits and are not used to optimize scores."
+  },
+  "evaluation_worlds": {
+    "iid": "Same law as training; independent episodes.",
+    "history_excitation": "Past U ~ Normal(0.7,1.8^2), future U unchanged; response law unchanged. This changes information quality as well as covariate distribution.",
+    "future_news_scale": "Past U unchanged, future U ~ Normal(0,1.8^2); conditional response law unchanged.",
+    "nuisance_shift": "N increased by 3 in history and future; all response distributions unchanged.",
+    "late_exposure_change": "First 24 history observations use slope -B, last 8 and all future observations use B. Unseen mechanism change, not ordinary covariate shift; static Bayes is not an oracle here."
+  },
+  "scores": ["mean negative log score", "mean squared error", "80 percent central interval coverage", "conditional mean squared error against latent true mean for diagnosis only"],
+  "controls": ["OLS full history with Student-t predictive uncertainty", "OLS recent eight observations", "known-generator static Bayesian posterior", "matching direct supervision for each coordinate system", "fixed observable response targets", "same repaired head", "wider state"],
+  "claims": {
+    "primary": "Paired EMA versus direct log-score difference within the same coordinate system and width, in IID and specified shifts; both native and repaired heads.",
+    "attribution": "A gain shared by direct and EMA after a coordinate change is not JEPA-specific. A gain erased by head repair is not evidence of uniquely preserved state information.",
+    "scope": "An intentionally favorable affine-Gaussian mechanism with a known sufficient-statistic family, plentiful independent episodes and a small model. No financial performance, causal identification, temporal architecture, novel theorem or general JEPA verdict follows.",
+    "uncertainty": "Show all five seed differences and descriptive seed mean/standard error. These are synthetic replication summaries, not independent market-event confidence intervals."
+  }
+}

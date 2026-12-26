@@ -1,0 +1,123 @@
+{
+  "checked_date": "2026-09-26",
+  "evidence_type": "exact_constructed_probability_example_not_financial_data",
+  "setup": "A pre-cutoff observed bit S is equally likely 0 or 1. P(Y=1|S=0)=0.1 and P(Y=1|S=1)=0.9. Both initial models predict probability 0.5.",
+  "retained_context_bad_head": {
+    "state_mapping": {
+      "0": 0,
+      "1": 1
+    },
+    "base_forecast_y1": {
+      "exact": "1/2",
+      "value": 0.5
+    },
+    "base_brier_risk": {
+      "exact": "1/4",
+      "value": 0.25
+    },
+    "best_state_only_brier_risk": {
+      "exact": "9/100",
+      "value": 0.09
+    },
+    "best_full_history_brier_risk": {
+      "exact": "9/100",
+      "value": 0.09
+    },
+    "decoder_error": {
+      "exact": "4/25",
+      "value": 0.16
+    },
+    "omitted_information_error": {
+      "exact": "0",
+      "value": 0.0
+    },
+    "real_vs_generated_tv_seen_by_state_critic": {
+      "exact": "2/5",
+      "value": 0.4
+    },
+    "real_vs_generated_tv_seen_by_history_critic": {
+      "exact": "2/5",
+      "value": 0.4
+    },
+    "tv_after_best_state_only_repair_seen_by_history_critic": {
+      "exact": "0",
+      "value": 0.0
+    },
+    "balanced_optimal_state_critic_accuracy": {
+      "exact": "7/10",
+      "value": 0.7
+    },
+    "balanced_optimal_history_critic_accuracy": {
+      "exact": "7/10",
+      "value": 0.7
+    }
+  },
+  "discarded_context_optimal_head": {
+    "state_mapping": {
+      "0": 0,
+      "1": 0
+    },
+    "base_forecast_y1": {
+      "exact": "1/2",
+      "value": 0.5
+    },
+    "base_brier_risk": {
+      "exact": "1/4",
+      "value": 0.25
+    },
+    "best_state_only_brier_risk": {
+      "exact": "1/4",
+      "value": 0.25
+    },
+    "best_full_history_brier_risk": {
+      "exact": "9/100",
+      "value": 0.09
+    },
+    "decoder_error": {
+      "exact": "0",
+      "value": 0.0
+    },
+    "omitted_information_error": {
+      "exact": "4/25",
+      "value": 0.16
+    },
+    "real_vs_generated_tv_seen_by_state_critic": {
+      "exact": "0",
+      "value": 0.0
+    },
+    "real_vs_generated_tv_seen_by_history_critic": {
+      "exact": "2/5",
+      "value": 0.4
+    },
+    "tv_after_best_state_only_repair_seen_by_history_critic": {
+      "exact": "2/5",
+      "value": 0.4
+    },
+    "balanced_optimal_state_critic_accuracy": {
+      "exact": "1/2",
+      "value": 0.5
+    },
+    "balanced_optimal_history_critic_accuracy": {
+      "exact": "7/10",
+      "value": 0.7
+    }
+  },
+  "log_score_check_nats": {
+    "base_risk": 0.6931471805599453,
+    "full_history_bayes_risk": 0.3250829733914482,
+    "information_cost_of_discarding_s": 0.3680642071684971
+  },
+  "checks": {
+    "rational_score_decompositions": "passed",
+    "rational_distribution_projection_checks": "passed",
+    "both_forecasts_calibrated_given_issued_probability": true,
+    "only_discarded_state_forecast_calibrated_given_entire_state": true
+  },
+  "limitations": [
+    "These probabilities are stipulated, not estimated from markets.",
+    "A finite learned audit cannot attain an unrestricted optimal discriminator by assumption.",
+    "A failed finite audit does not prove state sufficiency; later regimes and other queries can differ.",
+    "The score decomposition and calibration distinction are established mathematics, not a new theorem."
+  ],
+  "script_sha256": "2f8f6672235ecd2e7ee567c3501d47b8d1eb2a57c7cc8324329c432f9dba1974"
+}

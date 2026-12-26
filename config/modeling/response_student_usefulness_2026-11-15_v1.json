@@ -1,0 +1,76 @@
+{
+  "version": "response_student_usefulness_2026-11-15_v1",
+  "arms": [
+    "D",
+    "F",
+    "J",
+    "P"
+  ],
+  "seeds": [
+    151151,
+    151152,
+    151153
+  ],
+  "history_sessions": 126,
+  "teacher_sessions": 60,
+  "source_maturity_sessions": 61,
+  "future_packet_sessions": 20,
+  "width": 64,
+  "batch_size": 32,
+  "initial_passes": 3,
+  "maximum_passes": 6,
+  "extension_relative_improvement": 0.005,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "huber_delta": 2.0,
+  "conditional_loss_weight": 1.0,
+  "auxiliary_gradient_ratio": 0.25,
+  "auxiliary_weight_cap": 1.0,
+  "common_warmup_updates": 20,
+  "packet_ema": 0.995,
+  "max_cpu_workers": 2,
+  "head_replacement_passes": 2,
+  "head_batch_size": 128,
+  "ridge_penalties": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "df_grid_fit_only": [
+    3,
+    5,
+    8,
+    12
+  ],
+  "bootstrap_draws": 5000,
+  "primary_calendar_block_sessions": 126,
+  "block_sensitivities": [
+    60,
+    252
+  ],
+  "minimum_primary_gain": 0.01,
+  "primary_metric": "equal-date mean of four fit-standardized conditional observed-outcome squared errors; all60future sessions",
+  "primary_population": "later development dates, fit CIKs, canonical share class; prior-reference CIKs excluded",
+  "primary_contrasts": [
+    "J_vs_D",
+    "J_vs_F"
+  ],
+  "primary_interval": "paired seed/calendar block bootstrap97.5percent intervals for two planned contrasts; three seeds, approximate inference",
+  "teacher_target_outputs": 8,
+  "teacher_target_queries": 32,
+  "teacher_target_support": "fixed40support sessions within60, same blocked mask as v3",
+  "teacher_estimator_selection": "minimum saved2015-2016 observed validation MSE over eight v3 neural states and ridge penalties only; no test outcomes",
+  "target_weighting": "uniform observed-output validity counts>=12; no uncertainty/precision weighting or detector thresholds",
+  "normalization": "input transforms reused from sealed fit-only view; all new supervised/auxiliary transforms fit on new eligible training rows only",
+  "protected_years": [
+    2021
+  ],
+  "paid_compute": false,
+  "agents": false,
+  "dashboard": false,
+  "automatic_architecture_search": false,
+  "automatic_m6_campaign": false
+}

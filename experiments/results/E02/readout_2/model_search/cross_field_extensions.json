@@ -1,0 +1,99 @@
+{
+  "status": "independent_research_hypotheses_not_implemented",
+  "date": "2026-09-26",
+  "authority": "User explicitly treats named models as examples and authorizes broader exploration.",
+  "branches": [
+    {
+      "id": "synthetic_multi_world_pretraining",
+      "question": "Can a state learn useful inference across different partially observed generating mechanisms and transfer to later financial data?",
+      "prior_work": [
+        "lat_pfn",
+        "forecast_pfn",
+        "macrocast"
+      ],
+      "proposed_variation": [
+        "changing factor exposures",
+        "stochastic volatility and jumps",
+        "alternative dependence mechanisms",
+        "publication delays and missing observations"
+      ],
+      "observability": "Do not require exact latent mechanism labels when several generators are observationally indistinguishable; evaluate predictive laws or uncertainty-aware parameter posteriors.",
+      "primary_controls": [
+        "no pretraining",
+        "generic synthetic prior",
+        "financial synthetic prior",
+        "real-history pretraining",
+        "matched direct supervision without JEPA"
+      ],
+      "falsification": "Hold out whole generator mechanisms, then use later real outcomes with the same real-data and adaptation budget. Failure outside the training family removes the strong transfer claim.",
+      "data_rule": "Record generator calibration vintage and cutoff. Simulating from future-fitted parameters does not remove leakage.",
+      "claim_boundary": "Synthetic samples are not additional independent market evidence.",
+      "priority": "preferred ambitious exploratory branch"
+    },
+    {
+      "id": "mature_episode_retrieval",
+      "question": "Does explicit historical episodic memory improve on a larger compressed state?",
+      "prior_work": [
+        "raft"
+      ],
+      "retrieval_bank": "D_t contains only pairs whose entire continuation was available by t.",
+      "selection": "Similarity uses observed histories, never the current unknown target. Prefix-valid banks apply to training origins too.",
+      "controls": [
+        "nearest-neighbor analog forecast",
+        "random eligible episodes",
+        "no retrieval",
+        "longer-history model with the same record access",
+        "learned retrieval"
+      ],
+      "falsification": "Reject a new memory-method claim if extra record access, simple analog forecasting or hindsight selection explains the advantage.",
+      "extra_log_fields": [
+        "selected record ids and availability",
+        "continuation maturity",
+        "temporal overlap",
+        "record budget",
+        "similarity rule"
+      ],
+      "priority": "practical memory alternative"
+    },
+    {
+      "id": "learned_online_memory",
+      "question": "Can learned writes and forgetting improve predictive state under drift without chasing transitory noise?",
+      "prior_work": [
+        "titans"
+      ],
+      "controls": [
+        "fixed state update",
+        "exponentially weighted update",
+        "learned online associative memory"
+      ],
+      "falsification": "Test isolated outliers versus persistent changes, then later real outcomes under a frozen update rule; remove the claim if EWMA or equal-information static memory matches it.",
+      "information_rule": "Only already observed inputs or fully mature supervised outcomes can update memory.",
+      "extra_log_fields": [
+        "memory initialization",
+        "warm-up",
+        "reset boundaries",
+        "update clock",
+        "label maturity"
+      ],
+      "priority": "specific drift/forgetting experiment"
+    },
+    {
+      "id": "conditional_identification",
+      "question": "Which auxiliary observations would distinguish latent explanations sufficiently for a stronger interpretation?",
+      "prior_work": [
+        "ivdfm_published",
+        "ivdfm_preprint"
+      ],
+      "controls": [
+        "informative versus uninformative auxiliary observations",
+        "restricted identifiable family versus unrestricted predictive model",
+        "observable query quality versus latent factor recovery"
+      ],
+      "falsification": "Withdraw a mechanistic interpretation when assumptions fail or only arbitrary coordinate recovery is demonstrated. Forecasting can remain useful independently.",
+      "boundary": "The final published proof was not accessible. Do not transfer preprint assumptions or guarantees without a version-specific audit.",
+      "priority": "theory and observation-design branch"
+    }
+  ],
+  "novelty_boundary": "All method families have prior work. No novelty or empirical success is established by this research pass.",
+  "relationship_to_core_protocol": "These branches are optional independent experiments; they do not automatically expand the first matched M1/M2/M4 training matrix."
+}

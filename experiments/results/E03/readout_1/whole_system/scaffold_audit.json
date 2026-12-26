@@ -1,0 +1,89 @@
+{
+  "checked_date": "2026-09-22",
+  "status": "source_inspection_only_no_deployed_code_changes",
+  "files": [
+    {
+      "path": "config/modeling/modules3_6.json",
+      "sha256": "78b1ed770eaa2d248d48864dcea46f7c781f1268a2b7e86d7d60123962e37ff1",
+      "pointers": {
+        "\"selected_backbone\"": 39,
+        "\"mamba3_enabled\"": 47,
+        "\"distribution\"": 45,
+        "\"test_locked\"": 12,
+        "\"relation_names\"": 19,
+        "\"encoder_mode\"": 72
+      },
+      "finding": "Configuration selects GRU, disables Mamba3, declares a diagonal Gaussian and frozen encoders. Its nominal locked-test flag does not establish historical untouched status."
+    },
+    {
+      "path": "code/modeling/worldline_models/graph.py",
+      "sha256": "59edb5fba2b9f9a2cb93e802f55ab6745c32fa58376c26ca6d96deaa8abdae76",
+      "pointers": {
+        "class RelationEdges": 15,
+        "class TypedGraphAttentionLayer": 77,
+        "class DynamicGraphEncoder": 214,
+        "self.relation_logits": 112,
+        "gates = torch.softmax": 206
+      },
+      "finding": "Attention over supplied typed edges with learned relation parameters; graph construction and financial provenance are upstream responsibilities."
+    },
+    {
+      "path": "code/modeling/worldline_models/dynamics.py",
+      "sha256": "70365c724b566b70b23007fa95a69b52fc352c8d61177888dbe5290378d6b786",
+      "pointers": {
+        "class LatentForecast": 11,
+        "gaussian_nll =": 31,
+        "class DualTimescaleLatentPredictor": 66,
+        "self.fast_branch =": 94,
+        "self.slow_branch =": 101,
+        "def _slow_sequence": 120,
+        "flattened =": 158,
+        "forecast_parameters =": 181
+      },
+      "finding": "Two GRUs, a pooled slow sequence, and horizon-indexed per-coordinate mean/log-scale outputs. No explicit shared innovation or joint path sampler in this class."
+    },
+    {
+      "path": "code/modeling/worldline_models/world_model.py",
+      "sha256": "99205cc19ea8ab78e71e420639b866ae6e9a343d1ee3cc601270a45c247a981d",
+      "pointers": {
+        "class ExpectedObservedWorldModel": 26,
+        "freeze_representation_encoders:": 41,
+        "stock_state = self.stock_model.encode": 119,
+        "for time_index, relations": 141,
+        "forecast = self.dynamics": 150,
+        "observed_latent =": 158
+      },
+      "finding": "Historical per-session graph mixing precedes recurrent processing. Teacher sees actual post-event features in the separate target path. Availability timing is not established by shape checks."
+    },
+    {
+      "path": "code/modeling/worldline_models/target.py",
+      "sha256": "e8096d6e99d3f82e77a4d2dff745d32a1e741f938f07cdd8962c36d43d4e83a7",
+      "pointers": {
+        "class MomentumTargetEncoder": 11,
+        "def update_from": 36,
+        "flattened_values =": 65,
+        "state = self.encoder": 67
+      },
+      "finding": "EMA/frozen copy of the stock feature encoder applied independently to post-event stock/date observations."
+    },
+    {
+      "path": "code/modeling/worldline_models/mismatch.py",
+      "sha256": "7c8e6a731ee56155bc4b361eec06fdbec8dfbb0dd8b9b2b99fa74f31a0aa689d",
+      "pointers": {
+        "class ResidualCalibrator": 16,
+        "flat = residuals.detach()": 38,
+        "covariance = centered.T": 49,
+        "self.reference_scores =": 66,
+        "def score": 85,
+        "def ewma_persistence": 123,
+        "def one_sided_cusum": 152
+      },
+      "finding": "Pooled covariance over latent coordinates and empirical residual ranks, plus persistence/CUSUM. This is not a joint forecast law across assets and horizons or an automatic conditional calibration guarantee."
+    }
+  ],
+  "boundaries": [
+    "This review does not train or validate the scaffold.",
+    "The current research decisions are in WHOLE_SYSTEM_REDESIGN_2026-09-22.md.",
+    "Source hashes record exactly the inspected implementation."
+  ]
+}

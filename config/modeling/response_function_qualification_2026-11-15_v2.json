@@ -1,0 +1,88 @@
+{
+  "version": "response_function_qualification_2026-11-15_v2",
+  "seeds": [
+    151151,
+    151152
+  ],
+  "basis_sizes": [
+    8,
+    16
+  ],
+  "response_dimensions": 8,
+  "hidden_width": 64,
+  "synthetic_steps": 3000,
+  "financial_steps": 1000,
+  "batch_episodes": 16,
+  "learning_rate": 0.001,
+  "ema": 0.99,
+  "training_regularization": 1.0,
+  "regularization_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "curve_every": 250,
+  "checkpoint_every": 1000,
+  "max_parallel_cpu_workers": 2,
+  "synthetic_train_episodes": 1024,
+  "synthetic_validation_episodes": 128,
+  "synthetic_evaluation_episodes_per_cell": 64,
+  "synthetic_lengths": [
+    20,
+    60,
+    126
+  ],
+  "synthetic_train_families": [
+    "linear",
+    "interaction",
+    "saturating",
+    "asymmetric"
+  ],
+  "synthetic_unseen_families": [
+    "sinusoidal",
+    "localized"
+  ],
+  "synthetic_worlds": [
+    "base",
+    "volatility_shift",
+    "correlation_shift",
+    "weak_excitation",
+    "missing_activity",
+    "missing_returns",
+    "within_packet_change",
+    "serial_dependence",
+    "out_of_support"
+  ],
+  "financial_roles": {
+    "train": [
+      "2010-01-01",
+      "2014-12-31"
+    ],
+    "validation": [
+      "2015-01-01",
+      "2016-12-31"
+    ],
+    "audit": [
+      "2017-01-01",
+      "2018-12-31"
+    ]
+  },
+  "financial_issue_stride": 20,
+  "financial_max_issuers_per_date": 24,
+  "financial_max_length": 126,
+  "financial_primary_length": 60,
+  "minimum_observed_fraction": 0.8,
+  "support_mahalanobis2_max": 12.0,
+  "support_prior_fraction_max": 0.6,
+  "support_min_rows": 12,
+  "uncertainty_cluster_sessions": 5,
+  "support_weight_floor": 0.05,
+  "support_weight_cap": 20.0,
+  "selection": "Earlier validation within the 2010-2018 fit era only. No 2019, 2020, 2021, development or heldout issuer outcomes opened",
+  "initial_runtime_minutes": 30,
+  "runtime_policy": "Planning estimate only; assess curves and identifiable failures. No automatic architecture sweep or unlimited run",
+  "paid_compute": false,
+  "use_agents": false,
+  "numeric_dtype": "float64",
+  "correction": "Repeat same four trajectories with stable arithmetic; first numerical audit failed. All existing audit dates are inspected, no confirmation claim."
+}

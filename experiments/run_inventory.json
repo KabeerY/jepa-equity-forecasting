@@ -1,0 +1,941 @@
+{
+  "schema_version": 2,
+  "note": "Public source/configuration inventory, not a count of independent experiments or trained models.",
+  "code_units": [
+    {
+      "path": "code/research/audit_company_response_v3.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_company_response_v3_1.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_completed.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_later_sources.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_market_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_providers.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_public_archive.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_stock_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_response_v2_wiki_archive.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/audit_sec_exposure_coverage.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/behavior_completion",
+      "kind": "package",
+      "related_studies": [
+        "E15"
+      ]
+    },
+    {
+      "path": "code/research/check_response_posterior_algebra.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/company_response_v3_1_delivery.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/company_response_v3_1_diagnostics.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/company_response_v3_delivery.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/company_response_v3_diagnostics.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/company_transfer",
+      "kind": "package",
+      "related_studies": [
+        "E20"
+      ]
+    },
+    {
+      "path": "code/research/complete_response_v2_market_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/evaluate_company_response_v3_1_display.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/fetch_response_v2_formation.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/fetch_response_v2_identity_sources.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/fetch_response_v2_roster.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/finish_company_response_v3_1.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/information_expansion",
+      "kind": "package",
+      "related_studies": [
+        "E14"
+      ]
+    },
+    {
+      "path": "code/research/jepa_forecast_attribution",
+      "kind": "package",
+      "related_studies": [
+        "E25"
+      ]
+    },
+    {
+      "path": "code/research/launch_response_v2_market_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/package_temporal_experiment.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/portfolio_dependence",
+      "kind": "package",
+      "related_studies": [
+        "E24"
+      ]
+    },
+    {
+      "path": "code/research/predict_company_response_v3.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/predict_company_response_v3_1.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/probe_response_v2_free_sources.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/probe_response_v2_market_access.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/qualify_company_response_v3_filings.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/replay_response_v2_market_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/replay_response_v2_stock_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/report_company_response_v3_1.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/report_response_v2_market_pilot.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/response_function",
+      "kind": "package",
+      "related_studies": [
+        "E17"
+      ]
+    },
+    {
+      "path": "code/research/response_function_v2",
+      "kind": "package",
+      "related_studies": [
+        "E17"
+      ]
+    },
+    {
+      "path": "code/research/response_function_v3",
+      "kind": "package",
+      "related_studies": [
+        "E18"
+      ]
+    },
+    {
+      "path": "code/research/response_persistence",
+      "kind": "package",
+      "related_studies": [
+        "E13"
+      ]
+    },
+    {
+      "path": "code/research/response_student",
+      "kind": "package",
+      "related_studies": [
+        "E19"
+      ]
+    },
+    {
+      "path": "code/research/review_temporal_experiment.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/seal_company_response_v3_1.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/verify_response_v2_packet.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/research/worldline_acceleration",
+      "kind": "package",
+      "related_studies": [
+        "E21"
+      ]
+    },
+    {
+      "path": "code/research/worldline_cloud",
+      "kind": "package",
+      "related_studies": [
+        "E21"
+      ]
+    },
+    {
+      "path": "code/research/worldline_final",
+      "kind": "package",
+      "related_studies": [
+        "E21"
+      ]
+    },
+    {
+      "path": "code/research/worldline_final_build",
+      "kind": "package",
+      "related_studies": [
+        "E22"
+      ]
+    },
+    {
+      "path": "code/research/worldline_final_corrections",
+      "kind": "package",
+      "related_studies": [
+        "E23"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/__init__.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/artifacts.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/cli.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/company_features_v3.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/company_response_v3",
+      "kind": "package",
+      "related_studies": [
+        "E12"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/company_response_v3_1",
+      "kind": "package",
+      "related_studies": [
+        "E12"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/config.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/data.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/diagnostics.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/dynamics.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/events.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/graph.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/masking.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/mismatch.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/models.py",
+      "kind": "supporting_script",
+      "related_studies": [
+        "E01"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/ontology.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/packaging.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/probes.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/regularizers.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/relations.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/response_v2",
+      "kind": "package",
+      "related_studies": [
+        "E09",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/revision",
+      "kind": "package",
+      "related_studies": [
+        "E04"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/smoke.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/target.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/temporal",
+      "kind": "package",
+      "related_studies": [
+        "E04"
+      ]
+    },
+    {
+      "path": "code/modeling/worldline_models/training.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "code/modeling/worldline_models/world_model.py",
+      "kind": "supporting_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-09-16/predictive_state_examples.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-09-18/audit_red_liq.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E02"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-18/observable_amplification.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E02"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/etf_dependence_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/query_challenges/probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/query_challenges/summarize.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/query_identification.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/summarize_etf_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/whole_system/factor_copula_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-22/whole_system/summarize_factor_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E03"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-26/critic_visibility.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E02"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-09-26/forecast_revision/revision_diagnostic.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E02"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-02/response_state_v2/audit_results.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E06"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-02/response_state_v2/run_study.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E06"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-02/response_targets/audit_and_plot.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E05"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-02/response_targets/run_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E05"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-02/usmpd_feasibility/audit_usmpd.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/audit_results.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/covariance_followup.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/diagnose_targets.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/gradient_followup.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/run_study.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/sequential_adaptation/summarize_followups.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E07"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-10-04/usmpd_response_probe/run_probe.py",
+      "kind": "historical_inline_script",
+      "related_studies": [
+        "E08"
+      ]
+    },
+    {
+      "path": "docs/research_examples/2026-11-11/anchor_teacher_audit/check.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-12/market_review/replay.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/behavior_completion_review/audit.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/information_expansion_review/audit.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/information_review/audit.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/method_review/physical_control.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/method_review/probe_state.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/method_review/review_change.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-14/method_review/review_forecasts.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-15/conditional_response_design/bounded.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-15/conditional_response_design/run.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-15/conditional_response_design/verify.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-15/response_function_qualification_review/review.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_architecture_review/review_evidence.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_delivery_review/forecast_diagnostics.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_delivery_review/independent_audit.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_delivery_review/independent_audit_initial.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_delivery_review/plot_diagnosis.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-17/final_delivery_review/uncertainty.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-30/portfolio_dependence/evaluate_cached.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-30/portfolio_dependence/finish.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    },
+    {
+      "path": "docs/research_examples/2026-11-30/portfolio_dependence/negative_control.py",
+      "kind": "historical_inline_script",
+      "related_studies": []
+    }
+  ],
+  "configs": [
+    "config/dashboard_experiments.json",
+    "config/feature_store.json",
+    "config/input_contract.json",
+    "config/modeling/behavior_completion_2026-11-14.json",
+    "config/modeling/company_transfer_2026-11-15_v1.json",
+    "config/modeling/forecast_revision_v1.json",
+    "config/modeling/information_expansion_2026-11-14.json",
+    "config/modeling/information_expansion_campaign_proposed_2026-11-14.json",
+    "config/modeling/module1.json",
+    "config/modeling/module1_v2.json",
+    "config/modeling/module2.json",
+    "config/modeling/modules3_6.json",
+    "config/modeling/portfolio_dependence_2026-11-30_v1.json",
+    "config/modeling/portfolio_dependence_2026-11-30_v2.json",
+    "config/modeling/portfolio_dependence_2026-11-30_v3.json",
+    "config/modeling/response_function_qualification_2026-11-15.json",
+    "config/modeling/response_function_qualification_2026-11-15_v2.json",
+    "config/modeling/response_function_repair_2026-11-15_v3.json",
+    "config/modeling/response_student_usefulness_2026-11-15_v1.json",
+    "config/modeling/response_v2/e0.json",
+    "config/modeling/response_v2/formation_adjudication_2013.json",
+    "config/modeling/response_v2/formation_sources_2013.json",
+    "config/modeling/response_v2/identity_evidence.json",
+    "config/modeling/response_v2/market_pilot.json",
+    "config/modeling/response_v2/stock_pilot.json",
+    "config/modeling/response_v2/wiki_archive.json",
+    "config/modeling/temporal_revision_v1.json",
+    "config/modeling/worldline_final_2026-11-16_v1.json",
+    "config/modeling/worldline_final_build_2026-11-17_v1.json",
+    "config/research/etf_dependence_protocol.json"
+  ],
+  "readout_directories": [
+    {
+      "study": "E01",
+      "paths": [
+        "docs/experiments/E01.md"
+      ]
+    },
+    {
+      "study": "E02",
+      "paths": [
+        "docs/experiments/E02.md",
+        "experiments/results/E02"
+      ]
+    },
+    {
+      "study": "E03",
+      "paths": [
+        "docs/experiments/E03.md",
+        "experiments/results/E03"
+      ]
+    },
+    {
+      "study": "E04",
+      "paths": [
+        "docs/experiments/E04.md",
+        "experiments/results/E04"
+      ]
+    },
+    {
+      "study": "E05",
+      "paths": [
+        "docs/experiments/E05.md",
+        "experiments/results/E05"
+      ]
+    },
+    {
+      "study": "E06",
+      "paths": [
+        "docs/experiments/E06.md",
+        "experiments/results/E06"
+      ]
+    },
+    {
+      "study": "E07",
+      "paths": [
+        "docs/experiments/E07.md",
+        "experiments/results/E07"
+      ]
+    },
+    {
+      "study": "E08",
+      "paths": [
+        "docs/experiments/E08.md",
+        "experiments/results/E08"
+      ]
+    },
+    {
+      "study": "E09",
+      "paths": [
+        "docs/experiments/E09.md",
+        "experiments/results/E09"
+      ]
+    },
+    {
+      "study": "E10",
+      "paths": [
+        "docs/experiments/E10.md"
+      ]
+    },
+    {
+      "study": "E11",
+      "paths": [
+        "docs/experiments/E11.md",
+        "experiments/results/E11"
+      ]
+    },
+    {
+      "study": "E12",
+      "paths": [
+        "docs/experiments/E12.md",
+        "experiments/results/E12"
+      ]
+    },
+    {
+      "study": "E13",
+      "paths": [
+        "docs/experiments/E13.md",
+        "experiments/results/E13"
+      ]
+    },
+    {
+      "study": "E14",
+      "paths": [
+        "docs/experiments/E14.md",
+        "experiments/results/E14"
+      ]
+    },
+    {
+      "study": "E15",
+      "paths": [
+        "docs/experiments/E15.md",
+        "experiments/results/E15"
+      ]
+    },
+    {
+      "study": "E16",
+      "paths": [
+        "docs/experiments/E16.md",
+        "experiments/results/E16"
+      ]
+    },
+    {
+      "study": "E17",
+      "paths": [
+        "docs/experiments/E17.md",
+        "experiments/results/E17"
+      ]
+    },
+    {
+      "study": "E18",
+      "paths": [
+        "docs/experiments/E18.md"
+      ]
+    },
+    {
+      "study": "E19",
+      "paths": [
+        "docs/experiments/E19.md"
+      ]
+    },
+    {
+      "study": "E20",
+      "paths": [
+        "docs/experiments/E20.md",
+        "experiments/results/E20"
+      ]
+    },
+    {
+      "study": "E21",
+      "paths": [
+        "docs/experiments/E21.md",
+        "experiments/results/E21"
+      ]
+    },
+    {
+      "study": "E22",
+      "paths": [
+        "docs/experiments/E22.md"
+      ]
+    },
+    {
+      "study": "E23",
+      "paths": [
+        "docs/experiments/E23.md",
+        "experiments/results/E23"
+      ]
+    },
+    {
+      "study": "E24",
+      "paths": [
+        "docs/experiments/E24.md",
+        "experiments/results/E24"
+      ]
+    },
+    {
+      "study": "E25",
+      "paths": [
+        "docs/experiments/E25.md",
+        "experiments/results/E25"
+      ]
+    }
+  ],
+  "study_records": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25"
+  ],
+  "asset_availability": "experiments/RETENTION.md"
+}

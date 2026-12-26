@@ -1,0 +1,4772 @@
+{
+  "bootstrap_draws": 5000,
+  "calibration": [
+    {
+      "arm": "SUP",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.2624405009949606,
+          "rows": 93240,
+          "unbounded_k": 1.2624405009949606
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.5798089007447276,
+          "rows": 91756,
+          "unbounded_k": 1.5798089007447276
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.583751397502352,
+          "rows": 86191,
+          "unbounded_k": 2.583751397502352
+        }
+      ],
+      "mean_alpha": [
+        0.016016121255760105,
+        0.0,
+        0.2735887100057957
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.016016121255760105,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.001523559203586505,
+          "derivative_at_zero": -2.5117532807903138e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.0,
+          "boundary": true,
+          "dates": 248,
+          "derivative_at_one": 0.006263513988369661,
+          "derivative_at_zero": 0.00022078855905864725,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2735887100057957,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.020046845350091123,
+          "derivative_at_zero": -0.007934287146892892,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.2142555306789378,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2135529340583802
+        },
+        {
+          "NLL": -1.2884043483477505,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.4203130035656044
+        },
+        {
+          "NLL": -0.353842287284818,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.0881837619538155
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.236846984448035,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1916580851232013
+        },
+        {
+          "NLL": -1.367107674150033,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3289598306868697
+        },
+        {
+          "NLL": -0.42480502576392176,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9507741005073393
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.1916580851232013,
+        1.3289598306868697,
+        1.9507741005073393
+      ],
+      "scale_at_original_center": [
+        1.2135529340583802,
+        1.4203130035656044,
+        2.0881837619538155
+      ],
+      "seed": 161161,
+      "study": "E21"
+    },
+    {
+      "arm": "FIXED",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3420960474991774,
+          "rows": 93240,
+          "unbounded_k": 1.3420960474991774
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.689558668999603,
+          "rows": 91756,
+          "unbounded_k": 1.689558668999603
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.7460512983891503,
+          "rows": 86191,
+          "unbounded_k": 2.7460512983891503
+        }
+      ],
+      "mean_alpha": [
+        0.018870748264299433,
+        0.005477419320745032,
+        0.21078995655939245
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.018870748264299433,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.002657370183387192,
+          "derivative_at_zero": -5.267323187342291e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.005477419320745032,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.010074960724702594,
+          "derivative_at_zero": -5.93821051991115e-05,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.21078995655939245,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.032691314550046625,
+          "derivative_at_zero": -0.009654641042941477,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.181111234988418,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.292361880497817
+        },
+        {
+          "NLL": -1.2312078602877565,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5383836034215934
+        },
+        {
+          "NLL": -0.27261458446002906,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.295037377335789
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.229307667129675,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2472094122835857
+        },
+        {
+          "NLL": -1.3437945117225694,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3959989320290793
+        },
+        {
+          "NLL": -0.3740617058561766,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.074344203329809
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2472094122835857,
+        1.3959989320290793,
+        2.074344203329809
+      ],
+      "scale_at_original_center": [
+        1.292361880497817,
+        1.5383836034215934,
+        2.295037377335789
+      ],
+      "seed": 161161,
+      "study": "E21"
+    },
+    {
+      "arm": "MARKET_JEPA",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.2374961897571037,
+          "rows": 93240,
+          "unbounded_k": 1.2374961897571037
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.5433644118420657,
+          "rows": 91756,
+          "unbounded_k": 1.5433644118420657
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.5570472338994965,
+          "rows": 86191,
+          "unbounded_k": 2.5570472338994965
+        }
+      ],
+      "mean_alpha": [
+        0.013428360558785648,
+        0.0,
+        0.2262208798655597
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.013428360558785648,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0022774634611164024,
+          "derivative_at_zero": -3.191243335358227e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.0,
+          "boundary": true,
+          "dates": 248,
+          "derivative_at_one": 0.009113217041909911,
+          "derivative_at_zero": 0.00024715405662691553,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2262208798655597,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.028231194193871004,
+          "derivative_at_zero": -0.009000848433387552,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1965400113018823,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1986887775337542
+        },
+        {
+          "NLL": -1.2536174631178068,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.432450226906658
+        },
+        {
+          "NLL": -0.3139538424162257,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.0810095819719425
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2372543034228296,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1572925597723789
+        },
+        {
+          "NLL": -1.3641688070998115,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.2911051112621477
+        },
+        {
+          "NLL": -0.4129252295986673,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.8843796488870135
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.1572925597723789,
+        1.2911051112621477,
+        1.8843796488870135
+      ],
+      "scale_at_original_center": [
+        1.1986887775337542,
+        1.432450226906658,
+        2.0810095819719425
+      ],
+      "seed": 161161,
+      "study": "E21"
+    },
+    {
+      "arm": "SUP",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.2992986302313287,
+          "rows": 93240,
+          "unbounded_k": 1.2992986302313287
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.6589322084580869,
+          "rows": 91756,
+          "unbounded_k": 1.6589322084580869
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.7456448862648672,
+          "rows": 86191,
+          "unbounded_k": 2.7456448862648672
+        }
+      ],
+      "mean_alpha": [
+        0.0508346688236585,
+        0.0252951230072537,
+        0.19946113527644335
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.0508346688236585,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0022842535501702583,
+          "derivative_at_zero": -0.0001252542879240908,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.0252951230072537,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.009740149811655609,
+          "derivative_at_zero": -0.00026440149347382093,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.19946113527644335,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.030488386424749287,
+          "derivative_at_zero": -0.008067786917464768,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.2002773047985387,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.254155031204567
+        },
+        {
+          "NLL": -1.2504099490612868,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.473497563517282
+        },
+        {
+          "NLL": -0.31516876107950076,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.1790431714800853
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.235508163403631,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2143970206634453
+        },
+        {
+          "NLL": -1.3582946460344443,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3405951560630598
+        },
+        {
+          "NLL": -0.4202527613227311,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9559121603988214
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2143970206634453,
+        1.3405951560630598,
+        1.9559121603988214
+      ],
+      "scale_at_original_center": [
+        1.254155031204567,
+        1.473497563517282,
+        2.1790431714800853
+      ],
+      "seed": 161162,
+      "study": "E21"
+    },
+    {
+      "arm": "FIXED",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.2446082223768662,
+          "rows": 93240,
+          "unbounded_k": 1.2446082223768662
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.5729904810872803,
+          "rows": 91756,
+          "unbounded_k": 1.5729904810872803
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.6295247648986755,
+          "rows": 86191,
+          "unbounded_k": 2.6295247648986755
+        }
+      ],
+      "mean_alpha": [
+        0.03719897168388819,
+        0.03475651416692704,
+        0.20464723031441973
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.03719897168388819,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.002445464281106311,
+          "derivative_at_zero": -9.738284037823985e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.03475651416692704,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.010269735048793494,
+          "derivative_at_zero": -0.00039102810389128785,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.20464723031441973,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.034121923020724976,
+          "derivative_at_zero": -0.009591442449534037,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1790757198719657,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1857454349896488
+        },
+        {
+          "NLL": -1.2276068605595873,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3854336482969112
+        },
+        {
+          "NLL": -0.2762739621104833,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.076112976829115
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.220734090314707,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1394100035330665
+        },
+        {
+          "NLL": -1.3417181688410391,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.2465597166872848
+        },
+        {
+          "NLL": -0.3833167653540941,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.850488851039479
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.1394100035330665,
+        1.2465597166872848,
+        1.850488851039479
+      ],
+      "scale_at_original_center": [
+        1.1857454349896488,
+        1.3854336482969112,
+        2.076112976829115
+      ],
+      "seed": 161162,
+      "study": "E21"
+    },
+    {
+      "arm": "MARKET_JEPA",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.293129551050886,
+          "rows": 93240,
+          "unbounded_k": 1.293129551050886
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.6509741545044863,
+          "rows": 91756,
+          "unbounded_k": 1.6509741545044863
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.8079417193651066,
+          "rows": 86191,
+          "unbounded_k": 2.8079417193651066
+        }
+      ],
+      "mean_alpha": [
+        0.020724115195793136,
+        0.005489034669969878,
+        0.17449130099536697
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.020724115195793136,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0023750994078977432,
+          "derivative_at_zero": -5.205103112592191e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.005489034669969878,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.0106044073943274,
+          "derivative_at_zero": -6.300647605911331e-05,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.17449130099536697,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.033532993845747525,
+          "derivative_at_zero": -0.00779030850203583,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1964778930750812,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.246004608918471
+        },
+        {
+          "NLL": -1.2374965672668106,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.4622089863014416
+        },
+        {
+          "NLL": -0.26480187066321326,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.195424829755449
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2375857442566454,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2011334817588657
+        },
+        {
+          "NLL": -1.3510065212480302,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.316916927277544
+        },
+        {
+          "NLL": -0.3677812475650504,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9718079178548213
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2011334817588657,
+        1.316916927277544,
+        1.9718079178548213
+      ],
+      "scale_at_original_center": [
+        1.246004608918471,
+        1.4622089863014416,
+        2.195424829755449
+      ],
+      "seed": 161162,
+      "study": "E21"
+    },
+    {
+      "arm": "SUP",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.348616976115293,
+          "rows": 93240,
+          "unbounded_k": 1.348616976115293
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.704379653010765,
+          "rows": 91756,
+          "unbounded_k": 1.704379653010765
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.6115099181309307,
+          "rows": 86191,
+          "unbounded_k": 2.6115099181309307
+        }
+      ],
+      "mean_alpha": [
+        0.004088050099004478,
+        0.01658803820851528,
+        0.21253363513228515
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.004088050099004478,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.002592205443440386,
+          "derivative_at_zero": -1.1111013574695519e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.01658803820851528,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.01048621630729181,
+          "derivative_at_zero": -0.00019173478562372937,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.21253363513228515,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.03462994583173325,
+          "derivative_at_zero": -0.010813568884417342,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.183419104513914,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.3226184926455689
+        },
+        {
+          "NLL": -1.2290972005420122,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5678552843257205
+        },
+        {
+          "NLL": -0.3222579283808663,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.2237489759498814
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2296955502647613,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2689167409125983
+        },
+        {
+          "NLL": -1.3514809387734927,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.4071812752505521
+        },
+        {
+          "NLL": -0.4567634610902903,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9325468241643384
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2689167409125983,
+        1.4071812752505521,
+        1.9325468241643384
+      ],
+      "scale_at_original_center": [
+        1.3226184926455689,
+        1.5678552843257205,
+        2.2237489759498814
+      ],
+      "seed": 161163,
+      "study": "E21"
+    },
+    {
+      "arm": "FIXED",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.366232469169216,
+          "rows": 93240,
+          "unbounded_k": 1.366232469169216
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.769787418442468,
+          "rows": 91756,
+          "unbounded_k": 1.769787418442468
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.6038935958780884,
+          "rows": 86191,
+          "unbounded_k": 2.6038935958780884
+        }
+      ],
+      "mean_alpha": [
+        0.01212880877463488,
+        0.031218017480275275,
+        0.226890931991487
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.01212880877463488,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.002848411921263619,
+          "derivative_at_zero": -3.6803040772240815e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.031218017480275275,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.01159399875962362,
+          "derivative_at_zero": -0.00040642302292829717,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.226890931991487,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.03865735118492921,
+          "derivative_at_zero": -0.013769332050055318,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.158805096480603,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.3257632505021897
+        },
+        {
+          "NLL": -1.1916384380617013,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5902031831524992
+        },
+        {
+          "NLL": -0.32244155523024454,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.298590342091049
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.211636379372189,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2667295036770736
+        },
+        {
+          "NLL": -1.3312068370437773,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.418218113223322
+        },
+        {
+          "NLL": -0.48077718474239245,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9416948438623465
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2667295036770736,
+        1.418218113223322,
+        1.9416948438623465
+      ],
+      "scale_at_original_center": [
+        1.3257632505021897,
+        1.5902031831524992,
+        2.298590342091049
+      ],
+      "seed": 161163,
+      "study": "E21"
+    },
+    {
+      "arm": "MARKET_JEPA",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3061732244104685,
+          "rows": 93240,
+          "unbounded_k": 1.3061732244104685
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.6735633908500869,
+          "rows": 91756,
+          "unbounded_k": 1.6735633908500869
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.6184361252033814,
+          "rows": 86191,
+          "unbounded_k": 2.6184361252033814
+        }
+      ],
+      "mean_alpha": [
+        0.008962502524070545,
+        0.015642329716386384,
+        0.21023940467688662
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.008962502524070545,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.002693030986104085,
+          "derivative_at_zero": -2.542006728508823e-05,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.015642329716386384,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.010910633640118605,
+          "derivative_at_zero": -0.00018667121003542155,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.21023940467688662,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.03767098860862866,
+          "derivative_at_zero": -0.011452731746284821,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.18854340981329,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.306803174935772
+        },
+        {
+          "NLL": -1.233908409418544,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5169470248788308
+        },
+        {
+          "NLL": -0.3229655133841571,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.1447159805557394
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.233463778230253,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2515519089842029
+        },
+        {
+          "NLL": -1.3605247105083087,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3613533592338376
+        },
+        {
+          "NLL": -0.478122989460277,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.8276454932023554
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2515519089842029,
+        1.3613533592338376,
+        1.8276454932023554
+      ],
+      "scale_at_original_center": [
+        1.306803174935772,
+        1.5169470248788308,
+        2.1447159805557394
+      ],
+      "seed": 161163,
+      "study": "E21"
+    },
+    {
+      "arm": "SUP",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.2669198090334888,
+          "rows": 93240,
+          "unbounded_k": 1.2669198090334888
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.5935237981753567,
+          "rows": 91756,
+          "unbounded_k": 1.5935237981753567
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.5890541089422943,
+          "rows": 86191,
+          "unbounded_k": 2.5890541089422943
+        }
+      ],
+      "mean_alpha": [
+        0.05596899260244144,
+        0.05703914961764215,
+        0.2596870757900911
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.05596899260244144,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0017492087487471345,
+          "derivative_at_zero": -0.00010618245901465038,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.05703914961764215,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.006771790244009054,
+          "derivative_at_zero": -0.0004264106288359948,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2596870757900911,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.02324322290770711,
+          "derivative_at_zero": -0.008791168856420815,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.220241427063534,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2083737752969013
+        },
+        {
+          "NLL": -1.299838160256128,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.402822098429732
+        },
+        {
+          "NLL": -0.35180156653411543,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.0630238754514467
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2418694215026864,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.1864313960176398
+        },
+        {
+          "NLL": -1.3695339224311007,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3209042462237335
+        },
+        {
+          "NLL": -0.4219271584805092,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.920666492176144
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.1864313960176398,
+        1.3209042462237335,
+        1.920666492176144
+      ],
+      "scale_at_original_center": [
+        1.2083737752969013,
+        1.402822098429732,
+        2.0630238754514467
+      ],
+      "seed": 161164,
+      "study": "E21"
+    },
+    {
+      "arm": "FIXED",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3342660980096925,
+          "rows": 93240,
+          "unbounded_k": 1.3342660980096925
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.651938365639741,
+          "rows": 91756,
+          "unbounded_k": 1.651938365639741
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.6316836549146023,
+          "rows": 86191,
+          "unbounded_k": 2.6316836549146023
+        }
+      ],
+      "mean_alpha": [
+        0.04924530134760809,
+        0.08319084281416889,
+        0.2539122092049681
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.04924530134760809,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0025142125950959903,
+          "derivative_at_zero": -0.00013569018202730254,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.08319084281416889,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.009208172277672974,
+          "derivative_at_zero": -0.0008952592189722533,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2539122092049681,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.03286228295328892,
+          "derivative_at_zero": -0.012327224981667346,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.201853932984098,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.314345302213042
+        },
+        {
+          "NLL": -1.2812168431984812,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5220326998417244
+        },
+        {
+          "NLL": -0.33987356761286425,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.2008355062617637
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.240578773908289,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.2633756601967308
+        },
+        {
+          "NLL": -1.3725262604268178,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.3868749427486928
+        },
+        {
+          "NLL": -0.4355938224928845,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 1.9796795640066247
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.2633756601967308,
+        1.3868749427486928,
+        1.9796795640066247
+      ],
+      "scale_at_original_center": [
+        1.314345302213042,
+        1.5220326998417244,
+        2.2008355062617637
+      ],
+      "seed": 161164,
+      "study": "E21"
+    },
+    {
+      "arm": "MARKET_JEPA",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.4855578663501727,
+          "rows": 93240,
+          "unbounded_k": 1.4855578663501727
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 2.0188978385747793,
+          "rows": 91756,
+          "unbounded_k": 2.0188978385747793
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 3.0,
+          "rows": 86191,
+          "unbounded_k": 3.3018744953204044
+        }
+      ],
+      "mean_alpha": [
+        0.08447452467750206,
+        0.07030987891165286,
+        0.21210568981720537
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.08447452467750206,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0020486955111358425,
+          "derivative_at_zero": -0.0001966323062095263,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.07030987891165286,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.013046392479133693,
+          "derivative_at_zero": -0.0011118299617900026,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.21210568981720537,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.04675833098293528,
+          "derivative_at_zero": -0.015326430130220354,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1941977606456886,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.447410801370375
+        },
+        {
+          "NLL": -1.1958208469713523,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.968067247174549
+        },
+        {
+          "NLL": -0.2627965623863641,
+          "boundary": true,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 3.0
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2246942090253072,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.3986161327517184
+        },
+        {
+          "NLL": -1.327115168628725,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.7158941255582578
+        },
+        {
+          "NLL": -0.4037324916953368,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.60664351949184
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.3986161327517184,
+        1.7158941255582578,
+        2.60664351949184
+      ],
+      "scale_at_original_center": [
+        1.447410801370375,
+        1.968067247174549,
+        3.0
+      ],
+      "seed": 161164,
+      "study": "E21"
+    },
+    {
+      "arm": "SUP",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3795169602985813,
+          "rows": 93240,
+          "unbounded_k": 1.3795169602985813
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.7575449724831762,
+          "rows": 91756,
+          "unbounded_k": 1.7575449724831762
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.7153575544177686,
+          "rows": 86191,
+          "unbounded_k": 2.7153575544177686
+        }
+      ],
+      "mean_alpha": [
+        0.04383064758539652,
+        0.06791827576506834,
+        0.23580343579004823
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.04383064758539652,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.0038288642612756855,
+          "derivative_at_zero": -0.00018550393997894952,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.06791827576506834,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.015473188415749899,
+          "derivative_at_zero": -0.001264664810767686,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.23580343579004823,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.04623236030011925,
+          "derivative_at_zero": -0.01706598051298274,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1796628285970723,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.4102814938605028
+        },
+        {
+          "NLL": -1.2345442716917012,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.729230871477025
+        },
+        {
+          "NLL": -0.35308417192954517,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.3528819127838845
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.237802851940692,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.3180765038624636
+        },
+        {
+          "NLL": -1.3749314310222316,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.4912630274303547
+        },
+        {
+          "NLL": -0.4721712473255542,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.0612484461158047
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.3180765038624636,
+        1.4912630274303547,
+        2.0612484461158047
+      ],
+      "scale_at_original_center": [
+        1.4102814938605028,
+        1.729230871477025,
+        2.3528819127838845
+      ],
+      "seed": 161165,
+      "study": "E21"
+    },
+    {
+      "arm": "FIXED",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3901706019061997,
+          "rows": 93240,
+          "unbounded_k": 1.3901706019061997
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.7579729655266978,
+          "rows": 91756,
+          "unbounded_k": 1.7579729655266978
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.7861973900471386,
+          "rows": 86191,
+          "unbounded_k": 2.7861973900471386
+        }
+      ],
+      "mean_alpha": [
+        0.037866125490095014,
+        0.054682752000788336,
+        0.2181476297518178
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.037866125490095014,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.003879471135859788,
+          "derivative_at_zero": -0.00016358116775202242,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.054682752000788336,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.01570382871736124,
+          "derivative_at_zero": -0.0010440566718865737,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2181476297518178,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.047445927024864026,
+          "derivative_at_zero": -0.017095769591032716,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.1871565818544156,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.3985485133820785
+        },
+        {
+          "NLL": -1.233955635556091,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.7201964332398527
+        },
+        {
+          "NLL": -0.3359667549039347,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.4311739899260427
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.242121572948466,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.318240883600813
+        },
+        {
+          "NLL": -1.377441457166789,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.4885759268916516
+        },
+        {
+          "NLL": -0.4568194798953501,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.131208118198606
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.318240883600813,
+        1.4885759268916516,
+        2.131208118198606
+      ],
+      "scale_at_original_center": [
+        1.3985485133820785,
+        1.7201964332398527,
+        2.4311739899260427
+      ],
+      "seed": 161165,
+      "study": "E21"
+    },
+    {
+      "arm": "MARKET_JEPA",
+      "common_center_spread_fit": [
+        {
+          "dates": 252,
+          "horizon": 1,
+          "k": 1.3817614252124162,
+          "rows": 93240,
+          "unbounded_k": 1.3817614252124162
+        },
+        {
+          "dates": 248,
+          "horizon": 5,
+          "k": 1.7399446449694587,
+          "rows": 91756,
+          "unbounded_k": 1.7399446449694587
+        },
+        {
+          "dates": 233,
+          "horizon": 20,
+          "k": 2.7267104055222364,
+          "rows": 86191,
+          "unbounded_k": 2.7267104055222364
+        }
+      ],
+      "mean_alpha": [
+        0.031869827142386106,
+        0.048180999764001836,
+        0.2184311451971232
+      ],
+      "mean_records": [
+        {
+          "alpha": 0.031869827142386106,
+          "boundary": false,
+          "dates": 252,
+          "derivative_at_one": 0.003548649554819163,
+          "derivative_at_zero": -0.00012378389555896136,
+          "horizon": 1,
+          "rows": 93240
+        },
+        {
+          "alpha": 0.048180999764001836,
+          "boundary": false,
+          "dates": 248,
+          "derivative_at_one": 0.01483324378699673,
+          "derivative_at_zero": -0.000840046053009307,
+          "horizon": 5,
+          "rows": 91756
+        },
+        {
+          "alpha": 0.2184311451971232,
+          "boundary": false,
+          "dates": 233,
+          "derivative_at_one": 0.04430226960622944,
+          "derivative_at_zero": -0.015073950777135742,
+          "horizon": 20,
+          "rows": 86191
+        }
+      ],
+      "scale0_records": [
+        {
+          "NLL": -2.189341308122681,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.4175945213689094
+        },
+        {
+          "NLL": -1.2435594176217208,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.7256925517662076
+        },
+        {
+          "NLL": -0.36127815041115857,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.349477940786886
+        }
+      ],
+      "scale1_records": [
+        {
+          "NLL": -2.2413292924536954,
+          "boundary": false,
+          "dates": 252,
+          "horizon": 1,
+          "rows": 93240,
+          "scale": 1.344238300203433
+        },
+        {
+          "NLL": -1.3809608638301758,
+          "boundary": false,
+          "dates": 248,
+          "horizon": 5,
+          "rows": 91756,
+          "scale": 1.5035548216160577
+        },
+        {
+          "NLL": -0.4845827786403427,
+          "boundary": false,
+          "dates": 233,
+          "horizon": 20,
+          "rows": 86191,
+          "scale": 2.0577860369645613
+        }
+      ],
+      "scale_after_mean_shift": [
+        1.344238300203433,
+        1.5035548216160577,
+        2.0577860369645613
+      ],
+      "scale_at_original_center": [
+        1.4175945213689094,
+        1.7256925517662076,
+        2.349477940786886
+      ],
+      "seed": 161165,
+      "study": "E21"
+    }
+  ],
+  "comparisons": {
+    "126": {
+      "FIXED_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.02085368226177776,
+            0.02988086649432563
+          ],
+          "CI97_5": [
+            -0.024200730155005096,
+            0.03398030530938722
+          ],
+          "point": 0.0229449960922381,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "FIXED__both",
+        "candidate_score": 1.2626285655000842,
+        "control": "FIXED__raw",
+        "control_score": 1.2855735615923223,
+        "relative_gain": {
+          "CI95": [
+            -0.017011162394940573,
+            0.023380761194185133
+          ],
+          "CI97_5": [
+            -0.019880599524445892,
+            0.026187442297833766
+          ],
+          "point": 0.017848061579469818,
+          "units": "fraction of control score"
+        }
+      },
+      "MARKET_JEPA_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022799406537812067,
+            0.022431689989917358
+          ],
+          "CI97_5": [
+            -0.02560077531778395,
+            0.025577022639847805
+          ],
+          "point": 0.01545347936585939,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "MARKET_JEPA__raw",
+        "control_score": 1.2844427904057016,
+        "relative_gain": {
+          "CI95": [
+            -0.01880123781832336,
+            0.017259438151403454
+          ],
+          "CI97_5": [
+            -0.02121952153196903,
+            0.019563067721082215
+          ],
+          "point": 0.012031271054881536,
+          "units": "fraction of control score"
+        }
+      },
+      "SUP_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.029236650823543354,
+            0.01665104378046417
+          ],
+          "CI97_5": [
+            -0.03199190791043025,
+            0.019600432227180997
+          ],
+          "point": 0.0096105598186218,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "SUP__both",
+        "candidate_score": 1.2654512545494905,
+        "control": "SUP__raw",
+        "control_score": 1.2750618143681123,
+        "relative_gain": {
+          "CI95": [
+            -0.0240563576729557,
+            0.012898494853653162
+          ],
+          "CI97_5": [
+            -0.02648421126104935,
+            0.015298138891475625
+          ],
+          "point": 0.007537328551702057,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.023315206818603253,
+            0.005717402554377581
+          ],
+          "CI97_5": [
+            -0.025660906221497116,
+            0.006618515566379122
+          ],
+          "point": -0.0063607455397580726,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "FIXED__both",
+        "control_score": 1.2626285655000842,
+        "relative_gain": {
+          "CI95": [
+            -0.018825005872175296,
+            0.004569236688984164
+          ],
+          "CI97_5": [
+            -0.020706722052965663,
+            0.005275327886451784
+          ],
+          "point": -0.005037701279345599,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.02145182312279198,
+            0.007989811295485339
+          ],
+          "CI97_5": [
+            -0.023378315346430315,
+            0.008855127636988924
+          ],
+          "point": -0.003538056490351771,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "SUP__both",
+        "control_score": 1.2654512545494905,
+        "relative_gain": {
+          "CI95": [
+            -0.01711572989017655,
+            0.006350416583746228
+          ],
+          "CI97_5": [
+            -0.018913685889490883,
+            0.007045832093473902
+          ],
+          "point": -0.0027958852445970697,
+          "units": "fraction of control score"
+        }
+      },
+      "correction_benefit_JEPA_minus_FIXED": {
+        "CI95": [
+          -0.018744547593197047,
+          0.006674613925925299
+        ],
+        "CI97_5": [
+          -0.020530099148565188,
+          0.009108132639936546
+        ],
+        "point": -0.007491516726378711,
+        "units": "normalized CRPS units"
+      },
+      "correction_benefit_JEPA_minus_SUP": {
+        "CI95": [
+          -0.00685592637511484,
+          0.01555017968063359
+        ],
+        "CI97_5": [
+          -0.008402936200503489,
+          0.017351136262731555
+        ],
+        "point": 0.0058429195472375905,
+        "units": "normalized CRPS units"
+      }
+    },
+    "21": {
+      "FIXED_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.007066133768182081,
+            0.0586285034836314
+          ],
+          "CI97_5": [
+            -0.011363848314488945,
+            0.06394448975355507
+          ],
+          "point": 0.0229449960922381,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "FIXED__both",
+        "candidate_score": 1.2626285655000842,
+        "control": "FIXED__raw",
+        "control_score": 1.2855735615923223,
+        "relative_gain": {
+          "CI95": [
+            -0.005653908032239877,
+            0.04373257904939179
+          ],
+          "CI97_5": [
+            -0.009039355384443226,
+            0.04770285783063647
+          ],
+          "point": 0.017848061579469818,
+          "units": "fraction of control score"
+        }
+      },
+      "MARKET_JEPA_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.012431901816521462,
+            0.050922582946252425
+          ],
+          "CI97_5": [
+            -0.015194743989535927,
+            0.05553197022792783
+          ],
+          "point": 0.01545347936585939,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "MARKET_JEPA__raw",
+        "control_score": 1.2844427904057016,
+        "relative_gain": {
+          "CI95": [
+            -0.010072322540143773,
+            0.03739518332841015
+          ],
+          "CI97_5": [
+            -0.012237600317273643,
+            0.041053624820854846
+          ],
+          "point": 0.012031271054881536,
+          "units": "fraction of control score"
+        }
+      },
+      "SUP_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.016742856764257897,
+            0.04099374231240338
+          ],
+          "CI97_5": [
+            -0.019776925389358165,
+            0.04531740034769222
+          ],
+          "point": 0.0096105598186218,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "SUP__both",
+        "candidate_score": 1.2654512545494905,
+        "control": "SUP__raw",
+        "control_score": 1.2750618143681123,
+        "relative_gain": {
+          "CI95": [
+            -0.013403225079553228,
+            0.030967013728356415
+          ],
+          "CI97_5": [
+            -0.01600365415680483,
+            0.0339128880037599
+          ],
+          "point": 0.007537328551702057,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022585850473564834,
+            0.006094712916344124
+          ],
+          "CI97_5": [
+            -0.024712159903487733,
+            0.0073155577974259875
+          ],
+          "point": -0.0063607455397580726,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "FIXED__both",
+        "control_score": 1.2626285655000842,
+        "relative_gain": {
+          "CI95": [
+            -0.01774400832224468,
+            0.004753535675576786
+          ],
+          "CI97_5": [
+            -0.019787330293483785,
+            0.005743749471819782
+          ],
+          "point": -0.005037701279345599,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.020852829297608344,
+            0.008813904824216068
+          ],
+          "CI97_5": [
+            -0.022861212033059852,
+            0.009543896454750456
+          ],
+          "point": -0.003538056490351771,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "SUP__both",
+        "control_score": 1.2654512545494905,
+        "relative_gain": {
+          "CI95": [
+            -0.01646812140638942,
+            0.006917897577067705
+          ],
+          "CI97_5": [
+            -0.0181772567756283,
+            0.007556371435998536
+          ],
+          "point": -0.0027958852445970697,
+          "units": "fraction of control score"
+        }
+      },
+      "correction_benefit_JEPA_minus_FIXED": {
+        "CI95": [
+          -0.02455706517176353,
+          0.009804891375467044
+        ],
+        "CI97_5": [
+          -0.027937189246972822,
+          0.012648354486101254
+        ],
+        "point": -0.007491516726378711,
+        "units": "normalized CRPS units"
+      },
+      "correction_benefit_JEPA_minus_SUP": {
+        "CI95": [
+          -0.00813224857023952,
+          0.020021969880926933
+        ],
+        "CI97_5": [
+          -0.010052648656252189,
+          0.02256615427613143
+        ],
+        "point": 0.0058429195472375905,
+        "units": "normalized CRPS units"
+      }
+    },
+    "63": {
+      "FIXED_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.019080156751151753,
+            0.042450962113614314
+          ],
+          "CI97_5": [
+            -0.023043478142425623,
+            0.04844578120597941
+          ],
+          "point": 0.0229449960922381,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "FIXED__both",
+        "candidate_score": 1.2626285655000842,
+        "control": "FIXED__raw",
+        "control_score": 1.2855735615923223,
+        "relative_gain": {
+          "CI95": [
+            -0.015580043010170665,
+            0.03189002819841813
+          ],
+          "CI97_5": [
+            -0.018909071538553895,
+            0.036345394703314014
+          ],
+          "point": 0.017848061579469818,
+          "units": "fraction of control score"
+        }
+      },
+      "MARKET_JEPA_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022402132324551238,
+            0.036719561525897164
+          ],
+          "CI97_5": [
+            -0.025654263107215258,
+            0.04397610228633023
+          ],
+          "point": 0.01545347936585939,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "MARKET_JEPA__raw",
+        "control_score": 1.2844427904057016,
+        "relative_gain": {
+          "CI95": [
+            -0.018566456909472,
+            0.02746959395512435
+          ],
+          "CI97_5": [
+            -0.021126697457336606,
+            0.03212494181737887
+          ],
+          "point": 0.012031271054881536,
+          "units": "fraction of control score"
+        }
+      },
+      "SUP_repair_gain": {
+        "absolute_gain": {
+          "CI95": [
+            -0.026842617807292486,
+            0.028726882631523565
+          ],
+          "CI97_5": [
+            -0.030577424937053826,
+            0.03345697358260108
+          ],
+          "point": 0.0096105598186218,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "SUP__both",
+        "candidate_score": 1.2654512545494905,
+        "control": "SUP__raw",
+        "control_score": 1.2750618143681123,
+        "relative_gain": {
+          "CI95": [
+            -0.02213000765161546,
+            0.02185617737873931
+          ],
+          "CI97_5": [
+            -0.02520322384577583,
+            0.02512251479464229
+          ],
+          "point": 0.007537328551702057,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022384219758840158,
+            0.006147116451981772
+          ],
+          "CI97_5": [
+            -0.024949151558310366,
+            0.007307659809533778
+          ],
+          "point": -0.0063607455397580726,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "FIXED__both",
+        "control_score": 1.2626285655000842,
+        "relative_gain": {
+          "CI95": [
+            -0.01782957059853482,
+            0.0048284335876899835
+          ],
+          "CI97_5": [
+            -0.019882762846813732,
+            0.005750408896819827
+          ],
+          "point": -0.005037701279345599,
+          "units": "fraction of control score"
+        }
+      },
+      "corrected_JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.020835760914503565,
+            0.00867246217934357
+          ],
+          "CI97_5": [
+            -0.023002590629846133,
+            0.009525563164007456
+          ],
+          "point": -0.003538056490351771,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "MARKET_JEPA__both",
+        "candidate_score": 1.2689893110398422,
+        "control": "SUP__both",
+        "control_score": 1.2654512545494905,
+        "relative_gain": {
+          "CI95": [
+            -0.016686090488551922,
+            0.006852139482359467
+          ],
+          "CI97_5": [
+            -0.01847797521003446,
+            0.0074864031063774095
+          ],
+          "point": -0.0027958852445970697,
+          "units": "fraction of control score"
+        }
+      },
+      "correction_benefit_JEPA_minus_FIXED": {
+        "CI95": [
+          -0.020840137759055168,
+          0.011545544514846927
+        ],
+        "CI97_5": [
+          -0.023028733429033627,
+          0.014594820040231512
+        ],
+        "point": -0.007491516726378711,
+        "units": "normalized CRPS units"
+      },
+      "correction_benefit_JEPA_minus_SUP": {
+        "CI95": [
+          -0.0074409584931105,
+          0.01863545203169549
+        ],
+        "CI97_5": [
+          -0.009501586806682779,
+          0.020994888983679145
+        ],
+        "point": 0.0058429195472375905,
+        "units": "normalized CRPS units"
+      }
+    }
+  },
+  "fold": "development",
+  "historical_calibrated_convention": "archived multiplier, clip [1e-5,3], float32 cast; separately labeled",
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "interval_interpretation": "95 percent descriptive intervals; 97.5 percent intervals implement Bonferroni only for the two prespecified common-mean objective comparisons; other 97.5 percent intervals are extra descriptive summaries.",
+  "new_scale_convention": "bounded linear multiplier NLL optimum, no legacy clipping/cast; common across arms",
+  "per_seed": [
+    {
+      "fold": "development",
+      "results": {
+        "FIXED__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01030547003791339,
+              "NLL": -2.6372663191904104,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05045832797684028,
+              "NLL": -0.9700952333074768,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023754836725267764,
+              "NLL": -1.7838136922533472,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2529989334089306
+        },
+        "FIXED__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010427564767776325,
+              "NLL": -2.6276283832771146,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05387083025480648,
+              "NLL": -0.892461009251974,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024484361004474327,
+              "NLL": -1.7439454289382712,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.300088656973219
+        },
+        "FIXED__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010263110901382827,
+              "NLL": -2.64047741615107,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04815834148667889,
+              "NLL": -1.0144287912771088,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023642556771092244,
+              "NLL": -1.7800002453533934,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2293573232146089
+        },
+        "FIXED__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010370096174582613,
+              "NLL": -2.634607345020954,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05088766750400932,
+              "NLL": -0.9313426341254464,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024197756629920436,
+              "NLL": -1.7549248705810698,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2668994373527382
+        },
+        "FIXED__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010427563682283675,
+              "NLL": -2.6276286343854665,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05387084077415121,
+              "NLL": -0.8924606425361558,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024484364740808513,
+              "NLL": -1.743945070629511,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3000887703667552
+        },
+        "MARKET_JEPA__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010304869849721577,
+              "NLL": -2.636953065583375,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.050220399757581226,
+              "NLL": -0.972294020167333,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023742383740567,
+              "NLL": -1.7849506877118524,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2506872421602993
+        },
+        "MARKET_JEPA__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010424036284719497,
+              "NLL": -2.627177973838062,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.053294727587100466,
+              "NLL": -0.8950336153193744,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024426908710514943,
+              "NLL": -1.7413822053234196,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2939400520678483
+        },
+        "MARKET_JEPA__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010259319575630008,
+              "NLL": -2.6461611695193907,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04759109051609389,
+              "NLL": -1.0794386624392358,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02356772683195148,
+              "NLL": -1.8002816578677598,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2229765003398594
+        },
+        "MARKET_JEPA__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010361715651256055,
+              "NLL": -2.640502021786737,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.049831766704332744,
+              "NLL": -1.009062680077129,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024028583266609563,
+              "NLL": -1.776713883310309,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2544557734862851
+        },
+        "MARKET_JEPA__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01042403683462256,
+              "NLL": -2.6271778332380595,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05329472959490562,
+              "NLL": -0.8950335445618599,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02442690968521334,
+              "NLL": -1.7413821077040539,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2939401079205195
+        },
+        "SUP__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010335790335755397,
+              "NLL": -2.6296051879845233,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.050769852981094155,
+              "NLL": -0.9577577869759948,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02385374967392855,
+              "NLL": -1.7739330748937188,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.258606250367528
+        },
+        "SUP__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01047450195175108,
+              "NLL": -2.620292903160792,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.054131731527321474,
+              "NLL": -0.8909670177660379,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024616970462857202,
+              "NLL": -1.7359614991915628,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3064866711993635
+        },
+        "SUP__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010271798158567434,
+              "NLL": -2.6415169797822347,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.048027847737700004,
+              "NLL": -1.0576568714254688,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023601885297618672,
+              "NLL": -1.794006107271508,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2278608745548818
+        },
+        "SUP__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010408567007537717,
+              "NLL": -2.6324177738377474,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05142234847255923,
+              "NLL": -0.95630966774381,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024273116591403823,
+              "NLL": -1.761931082137752,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.274366327219984
+        },
+        "SUP__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010474502397673708,
+              "NLL": -2.620292792921578,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05413173376942521,
+              "NLL": -0.8909669366120718,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024616971506141602,
+              "NLL": -1.7359613957485118,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3064867261943285
+        },
+        "swap__FF": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010370118986146527,
+              "NLL": -2.6218225097792014,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.056051639823098416,
+              "NLL": -0.7861036703847034,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024426560216880375,
+              "NLL": -1.7210685233188747,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3158481541373233
+        },
+        "swap__JJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010360137334905617,
+              "NLL": -2.6232601385156804,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.056547043215260905,
+              "NLL": -0.7672385936298769,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024349356688251368,
+              "NLL": -1.7255725395692452,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3184458928053118
+        },
+        "swap__JS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01035627442543809,
+              "NLL": -2.624199114141172,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05656945795666241,
+              "NLL": -0.7667566451105051,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024346852008321828,
+              "NLL": -1.7259260635095612,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3184465790615623
+        },
+        "swap__SJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010395947497842265,
+              "NLL": -2.6151425468489466,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05648367917570569,
+              "NLL": -0.7694520411036664,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024519128932882456,
+              "NLL": -1.7116783297584064,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.322220460876671
+        },
+        "swap__SS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010389446317904203,
+              "NLL": -2.616822935863815,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.056512344722105326,
+              "NLL": -0.7688323274811146,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02451411389888378,
+              "NLL": -1.7124771551767402,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3221289026113678
+        }
+      },
+      "role": "fit",
+      "seed": 161161,
+      "study": "E21"
+    },
+    {
+      "fold": "development",
+      "results": {
+        "FIXED__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01028744263622983,
+              "NLL": -2.640761519206891,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04933002122404419,
+              "NLL": -1.0118996378579221,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02364238962146571,
+              "NLL": -1.7943776353403857,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2405218375957405
+        },
+        "FIXED__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01046358086208404,
+              "NLL": -2.6260112635234085,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05371325287997799,
+              "NLL": -0.9166911531933192,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024717737715752756,
+              "NLL": -1.7424077448576365,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3041447112889248
+        },
+        "FIXED__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010251168537397033,
+              "NLL": -2.6478543826285317,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04820516524863818,
+              "NLL": -1.0397276470296455,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023591163046315537,
+              "NLL": -1.795548627552497,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2284123772588644
+        },
+        "FIXED__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010414525103529379,
+              "NLL": -2.635796489143344,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05254144912371871,
+              "NLL": -0.9017596032319231,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024608814273255345,
+              "NLL": -1.7461870637470986,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.290131565585695
+        },
+        "FIXED__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010463581396838855,
+              "NLL": -2.6260111267897197,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05371325434258716,
+              "NLL": -0.9166910946209831,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02471773902222121,
+              "NLL": -1.7424076035009184,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3041447675046651
+        },
+        "MARKET_JEPA__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010318105735825322,
+              "NLL": -2.634750120702237,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.050033005222026194,
+              "NLL": -0.979714462041313,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02372896481218813,
+              "NLL": -1.7859137594234085,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2493423209970027
+        },
+        "MARKET_JEPA__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010441804545334388,
+              "NLL": -2.6234620783606375,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05329240728113455,
+              "NLL": -0.9006309639776335,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024477636432494943,
+              "NLL": -1.7434032680370461,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.295490047740823
+        },
+        "MARKET_JEPA__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010256944619567786,
+              "NLL": -2.646352183605298,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04796058645080908,
+              "NLL": -1.049844361725692,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023612917550663422,
+              "NLL": -1.7918506088707302,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2268816117797536
+        },
+        "MARKET_JEPA__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010361267462773053,
+              "NLL": -2.6394534246785333,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05051277416435283,
+              "NLL": -0.970748819546524,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024198522103236475,
+              "NLL": -1.7640850749720298,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.263298520387669
+        },
+        "MARKET_JEPA__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010441803595555839,
+              "NLL": -2.623462299910129,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.053292418223880325,
+              "NLL": -0.9006305684808772,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024477636929814747,
+              "NLL": -1.7434032152739742,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2954901144090762
+        },
+        "SUP__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010317022522561822,
+              "NLL": -2.63383323538439,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.049759726384111344,
+              "NLL": -0.9935187092825306,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02374750441500098,
+              "NLL": -1.783334444226457,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2472369132016643
+        },
+        "SUP__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010448691701878865,
+              "NLL": -2.622460493642543,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05329088770941364,
+              "NLL": -0.911729680772717,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024519825067775468,
+              "NLL": -1.7415058567307504,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2964730937378712
+        },
+        "SUP__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010258515856335783,
+              "NLL": -2.644538613421896,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04816670683389953,
+              "NLL": -1.032598341029554,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023624137649953334,
+              "NLL": -1.789527841068419,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.228932946317457
+        },
+        "SUP__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010377373892986475,
+              "NLL": -2.6357010927362166,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05128571150043711,
+              "NLL": -0.9317880755233158,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02427138231905906,
+              "NLL": -1.7574961875702158,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2719214992175452
+        },
+        "SUP__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010448690876296593,
+              "NLL": -2.622460686023705,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05329088233623013,
+              "NLL": -0.9117298802676553,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024519825337832875,
+              "NLL": -1.741505826286518,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2964730191555127
+        },
+        "swap__FF": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01035820711673414,
+              "NLL": -2.623282606736799,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05528526631444659,
+              "NLL": -0.7990404058660722,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02432642585363762,
+              "NLL": -1.7259110407517162,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3069776134951623
+        },
+        "swap__JJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010389165681569995,
+              "NLL": -2.617793091485777,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05726472778122423,
+              "NLL": -0.7466813575996002,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024524687417407754,
+              "NLL": -1.7098774958591931,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3288577825477244
+        },
+        "swap__JS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010384469209529255,
+              "NLL": -2.6179822548768725,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05719023430930296,
+              "NLL": -0.7493691406696394,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024496907002207958,
+              "NLL": -1.7122964220139436,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3275461093310632
+        },
+        "swap__SJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010385916096363829,
+              "NLL": -2.6180013308780556,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0562297418208216,
+              "NLL": -0.7759523647544316,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024535156883776377,
+              "NLL": -1.7086136964837924,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3198892845566512
+        },
+        "swap__SS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010379994679413775,
+              "NLL": -2.618461315561872,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05615764525943497,
+              "NLL": -0.7785523370683354,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.0245032589953596,
+              "NLL": -1.7113400998913453,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.318479577311429
+        }
+      },
+      "role": "fit",
+      "seed": 161162,
+      "study": "E21"
+    },
+    {
+      "fold": "development",
+      "results": {
+        "FIXED__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010425230569146798,
+              "NLL": -2.6093824255693705,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051379117081485445,
+              "NLL": -0.9354311518723737,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024202413516626588,
+              "NLL": -1.7388139206067306,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2734266448552682
+        },
+        "FIXED__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01063997738990005,
+              "NLL": -2.5896385459506974,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05793078366700471,
+              "NLL": -0.7956059599259172,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02560167875082355,
+              "NLL": -1.6681441424924277,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3630394544928495
+        },
+        "FIXED__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010253993714974662,
+              "NLL": -2.6465353061486665,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04799143934801031,
+              "NLL": -1.07525105009718,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023545640051604366,
+              "NLL": -1.8026104484915542,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.225876938822524
+        },
+        "FIXED__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010428006205254636,
+              "NLL": -2.6353353486711235,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05340188437925388,
+              "NLL": -0.9164030721863691,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024620171110302912,
+              "NLL": -1.753760454602778,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2983557456983121
+        },
+        "FIXED__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010639976705760225,
+              "NLL": -2.589638690618767,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05793081759164277,
+              "NLL": -0.7956049011182506,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02560167908845032,
+              "NLL": -1.6681441134117228,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.363039729151643
+        },
+        "MARKET_JEPA__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010427747491183815,
+              "NLL": -2.609696951010239,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05124407819170237,
+              "NLL": -0.940183903496734,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024150642343682693,
+              "NLL": -1.744587306285726,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2714574361475097
+        },
+        "MARKET_JEPA__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010603711029664488,
+              "NLL": -2.592322601763715,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.057079505454125545,
+              "NLL": -0.8134067995030501,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025351236710381038,
+              "NLL": -1.6828446820891074,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3498864993505462
+        },
+        "MARKET_JEPA__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010266007924909105,
+              "NLL": -2.6439448997804096,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04773144744582013,
+              "NLL": -1.0927741552965073,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023557810033706408,
+              "NLL": -1.8022481016159453,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2242916722216546
+        },
+        "MARKET_JEPA__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010400833137485192,
+              "NLL": -2.635260289909367,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.052228077766214985,
+              "NLL": -0.9762923684476927,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02444576222447661,
+              "NLL": -1.7651638851348104,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2840568659927234
+        },
+        "MARKET_JEPA__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01060371033770288,
+              "NLL": -2.592322746110093,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05707951318091815,
+              "NLL": -0.8134065573665185,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02535123947790393,
+              "NLL": -1.6828444483129847,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3498865871732963
+        },
+        "SUP__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010468166778565654,
+              "NLL": -2.5999875784207256,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05209429421059199,
+              "NLL": -0.9083083559444506,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02431086932447448,
+              "NLL": -1.7286383730881227,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.283211556338852
+        },
+        "SUP__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01063090516658157,
+              "NLL": -2.583729627461941,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05723154140708964,
+              "NLL": -0.7941243905320619,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025440995135325602,
+              "NLL": -1.6659112618371983,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3538234617870337
+        },
+        "SUP__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010269819710833189,
+              "NLL": -2.642986060818085,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0477372170569615,
+              "NLL": -1.0885456687097346,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023573051750020023,
+              "NLL": -1.7991269626180084,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2247538361752401
+        },
+        "SUP__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010383962327604164,
+              "NLL": -2.6374028217595082,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051365379674214666,
+              "NLL": -0.9918449407658834,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024300839325611223,
+              "NLL": -1.7674405031185325,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.273381370291667
+        },
+        "SUP__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010630904218254772,
+              "NLL": -2.5837298256550185,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05723155246433232,
+              "NLL": -0.7941240587843302,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025440995603660838,
+              "NLL": -1.6659112229874364,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.353823529011431
+        },
+        "swap__FF": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010545140291405665,
+              "NLL": -2.582547617342849,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05796781587879439,
+              "NLL": -0.7275703795540444,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025556046899626553,
+              "NLL": -1.6287573406594593,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3588555107197997
+        },
+        "swap__JJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010489286995791464,
+              "NLL": -2.5960734529071914,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05987206581951524,
+              "NLL": -0.6842590573507178,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.0253236751021021,
+              "NLL": -1.6482027713811978,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3692626995414905
+        },
+        "swap__JS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010522182289352467,
+              "NLL": -2.5885431198517583,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.06023209440727354,
+              "NLL": -0.6736884157543115,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02544813132536843,
+              "NLL": -1.6377053000235036,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3758334094666218
+        },
+        "swap__SJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010536712532521496,
+              "NLL": -2.585505452945625,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05924733382458023,
+              "NLL": -0.6999318597852194,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025369835796216086,
+              "NLL": -1.6438795467197402,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.366472787469724
+        },
+        "swap__SS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010569967444371602,
+              "NLL": -2.5779062564656394,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0595782135134118,
+              "NLL": -0.6898219318607792,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025487269477345784,
+              "NLL": -1.633750552865052,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.37268268788747
+        }
+      },
+      "role": "fit",
+      "seed": 161163,
+      "study": "E21"
+    },
+    {
+      "fold": "development",
+      "results": {
+        "FIXED__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010356812235750159,
+              "NLL": -2.6248095347501414,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.050942309224816906,
+              "NLL": -0.952811874662119,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023878075166304167,
+              "NLL": -1.7704445310235062,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2613529448607887
+        },
+        "FIXED__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01055961355065349,
+              "NLL": -2.6070056576380995,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05560684960595282,
+              "NLL": -0.8610373414827391,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024943888558881046,
+              "NLL": -1.7201432625793378,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3283099454631186
+        },
+        "FIXED__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01026610041234121,
+              "NLL": -2.6413924392536203,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04790186146564606,
+              "NLL": -1.0588694081257748,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02360722140715601,
+              "NLL": -1.7900232907731408,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2266310013953028
+        },
+        "FIXED__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010457652161301324,
+              "NLL": -2.625375523152507,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.052492497637851035,
+              "NLL": -0.9242099127610963,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024585095509947974,
+              "NLL": -1.7432571370879688,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.290989027374173
+        },
+        "FIXED__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010559612531216216,
+              "NLL": -2.6070058866318475,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05560685969144299,
+              "NLL": -0.8610369944258923,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02494389283238626,
+              "NLL": -1.7201428594307269,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.328310066911457
+        },
+        "MARKET_JEPA__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010409185543366676,
+              "NLL": -2.620622201254703,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0538564571389037,
+              "NLL": -0.8611248337140492,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024499119033163975,
+              "NLL": -1.7266067834212877,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2994961478608233
+        },
+        "MARKET_JEPA__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010631744436589045,
+              "NLL": -2.603559644049261,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.06178668432465594,
+              "NLL": -0.7285464766470243,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02653832074136811,
+              "NLL": -1.6367008799174987,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.412444192403588
+        },
+        "MARKET_JEPA__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010261741359482865,
+              "NLL": -2.6358306502568314,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04860289289668596,
+              "NLL": -0.9603321730919696,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023710543146449863,
+              "NLL": -1.7649372947207143,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2343483841268477
+        },
+        "MARKET_JEPA__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010477036278587159,
+              "NLL": -2.6186220538068565,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05686361814173897,
+              "NLL": -0.6678847782111978,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.0254686579220364,
+              "NLL": -1.6758685127315867,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3450547681803755
+        },
+        "MARKET_JEPA__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010631744660740877,
+              "NLL": -2.603559593670484,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.06178677359656932,
+              "NLL": -0.7285439969283631,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02653832579363751,
+              "NLL": -1.6367005044112932,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.4124450662582182
+        },
+        "SUP__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01032974156939186,
+              "NLL": -2.631707479722983,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051133887983883915,
+              "NLL": -0.9478356622734635,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023837731763131555,
+              "NLL": -1.7748343157587732,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2612662438936157
+        },
+        "SUP__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010479957255441007,
+              "NLL": -2.620261404208976,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05513396937162558,
+              "NLL": -0.8763308388821952,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02472185349842344,
+              "NLL": -1.7350061831682062,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3172414191601918
+        },
+        "SUP__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010254692613011228,
+              "NLL": -2.647850019311376,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04793855213358907,
+              "NLL": -1.0738271593232955,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023573622738816583,
+              "NLL": -1.798273007095178,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2259249502803777
+        },
+        "SUP__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.0104039916755529,
+              "NLL": -2.6362121278599155,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.052312496791755356,
+              "NLL": -0.953908160671589,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024431063392053788,
+              "NLL": -1.7572576556905124,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2846636651380157
+        },
+        "SUP__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010479957966935398,
+              "NLL": -2.6202612290266565,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0551339710227377,
+              "NLL": -0.8763307802403281,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024721854772283693,
+              "NLL": -1.735006055524422,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.317241483393105
+        },
+        "swap__FF": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010417044335375391,
+              "NLL": -2.610695333814914,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05720529911398263,
+              "NLL": -0.7538797096879265,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02459715711273318,
+              "NLL": -1.7052345273408334,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3306809083806594
+        },
+        "swap__JJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010499214955561807,
+              "NLL": -2.6017125173213898,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.0579818403030709,
+              "NLL": -0.7418992240251,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025599886493637664,
+              "NLL": -1.6447110091027057,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.357930077692196
+        },
+        "swap__JS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010520857398280481,
+              "NLL": -2.5997777091891976,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05772111845163007,
+              "NLL": -0.7462422275885966,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02563058444034823,
+              "NLL": -1.6414660499660634,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3570351164123442
+        },
+        "swap__SJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010398046751879893,
+              "NLL": -2.6138746537766884,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05809659029936483,
+              "NLL": -0.733168646301459,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024600006945917692,
+              "NLL": -1.7061872269242828,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3377531637849274
+        },
+        "swap__SS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010396709633623432,
+              "NLL": -2.615448371157189,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.057766951282115335,
+              "NLL": -0.7387090802861341,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02458715301424469,
+              "NLL": -1.7055567400686662,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3346062845563995
+        }
+      },
+      "role": "fit",
+      "seed": 161164,
+      "study": "E21"
+    },
+    {
+      "fold": "development",
+      "results": {
+        "FIXED__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010376243872027327,
+              "NLL": -2.6224421741776314,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.053007030172975325,
+              "NLL": -0.8842744879912452,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024152954164546325,
+              "NLL": -1.7480582049378828,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2848424667796918
+        },
+        "FIXED__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010582806930909402,
+              "NLL": -2.6019211542595806,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05827371679062692,
+              "NLL": -0.7758324932570032,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02553210253016905,
+              "NLL": -1.671692757667017,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3625877900445011
+        },
+        "FIXED__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010256676543603084,
+              "NLL": -2.6421495189543434,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04784884202587202,
+              "NLL": -1.0714454867068202,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023591635716183883,
+              "NLL": -1.7918934785923097,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2255308588593619
+        },
+        "FIXED__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010414142221184301,
+              "NLL": -2.6315633386635433,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051807495589316556,
+              "NLL": -0.9687448326387214,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.0244793950159321,
+              "NLL": -1.7508036028189582,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2814920319506913
+        },
+        "FIXED__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010582807192101664,
+              "NLL": -2.601921094877382,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05827372003129931,
+              "NLL": -0.775832403354146,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025532093433604287,
+              "NLL": -1.671693465986049,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3625876719945695
+        },
+        "MARKET_JEPA__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010424545148806998,
+              "NLL": -2.6104880753594766,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051584253403919963,
+              "NLL": -0.9307783162088877,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024131268743863503,
+              "NLL": -1.7482668559003094,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2739634080335829
+        },
+        "MARKET_JEPA__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010624390493665323,
+              "NLL": -2.5901941677622875,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05618050026785824,
+              "NLL": -0.8283870561327392,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025394595171755855,
+              "NLL": -1.6771895874936529,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3436082171852954
+        },
+        "MARKET_JEPA__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010259551407883021,
+              "NLL": -2.6428198372144602,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.04792553644257528,
+              "NLL": -1.0616314401056042,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023617885895241206,
+              "NLL": -1.7879511111755353,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2267639013210787
+        },
+        "MARKET_JEPA__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010406127631009775,
+              "NLL": -2.633780913396744,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.051259665661515304,
+              "NLL": -0.9755727514983362,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02441811931162998,
+              "NLL": -1.7522521572282006,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2753480239814587
+        },
+        "MARKET_JEPA__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010624390713924283,
+              "NLL": -2.590194118171516,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05618050822259794,
+              "NLL": -0.8283868130652702,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02539460168246774,
+              "NLL": -1.6771890658234156,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.343608407208334
+        },
+        "SUP__both": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010422879712096333,
+              "NLL": -2.6110779566795927,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05185934732378371,
+              "NLL": -0.9216069400690345,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02416842750608778,
+              "NLL": -1.7462231206926422,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2769353089457889
+        },
+        "SUP__historical_native_calibrated": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010636045115120594,
+              "NLL": -2.5883261943260507,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05639212903289518,
+              "NLL": -0.8191971299378583,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025464564165128413,
+              "NLL": -1.6709291209775476,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3471142662095044
+        },
+        "SUP__mean_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010268267748490219,
+              "NLL": -2.6390267595178045,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.047839203541187605,
+              "NLL": -1.0670396881333801,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.023607167973151207,
+              "NLL": -1.789413550489709,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2261689889835006
+        },
+        "SUP__raw": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.01040576134543088,
+              "NLL": -2.631883972269348,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05091571936312119,
+              "NLL": -0.9872724382755935,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024339119468646173,
+              "NLL": -1.7571642343519085,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.2709762099733501
+        },
+        "SUP__scale_only": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010636045271093474,
+              "NLL": -2.5883261590810482,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.056392137982346366,
+              "NLL": -0.8191968607104995,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025464571163840953,
+              "NLL": -1.6709285732666719,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3471144707782072
+        },
+        "swap__FF": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010444106126449918,
+              "NLL": -2.606908932643649,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.06016310240087012,
+              "NLL": -0.6877656404874318,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025033939628035663,
+              "NLL": -1.6764899210963942,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3650403804963123
+        },
+        "swap__JJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010463541784716491,
+              "NLL": -2.601079500806126,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05811037109485982,
+              "NLL": -0.7375912982030319,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.024866010007655925,
+              "NLL": -1.6868675511317404,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3450210499023114
+        },
+        "swap__JS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010486647980319301,
+              "NLL": -2.595771524881445,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.05849789493824899,
+              "NLL": -0.7273169532054979,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02495941304127642,
+              "NLL": -1.6797209667496789,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3509128837361957
+        },
+        "swap__SJ": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010467724475294411,
+              "NLL": -2.6014694207176663,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.058142705341063784,
+              "NLL": -0.7370611282742673,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.02495438482767932,
+              "NLL": -1.6815126513266254,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.346987881160164
+        },
+        "swap__SS": {
+          "horizons": {
+            "1": {
+              "CRPS": 0.010487264875631558,
+              "NLL": -2.5967944696398013,
+              "dates": 915,
+              "outcomes": 263332
+            },
+            "20": {
+              "CRPS": 0.058526535856420814,
+              "NLL": -0.7269959577093088,
+              "dates": 896,
+              "outcomes": 257823
+            },
+            "5": {
+              "CRPS": 0.025045217354057694,
+              "NLL": -1.6747202095581764,
+              "dates": 911,
+              "outcomes": 262172
+            }
+          },
+          "score": 1.3526633638108487
+        }
+      },
+      "role": "fit",
+      "seed": 161165,
+      "study": "E21"
+    }
+  ],
+  "point_scores": {
+    "FIXED__both": 1.2626285655000842,
+    "FIXED__historical_native_calibrated": 1.3316341116525228,
+    "FIXED__mean_only": 1.2271616999101305,
+    "FIXED__raw": 1.2855735615923223,
+    "FIXED__scale_only": 1.3316342011858187,
+    "MARKET_JEPA__both": 1.2689893110398422,
+    "MARKET_JEPA__historical_native_calibrated": 1.3390738017496207,
+    "MARKET_JEPA__mean_only": 1.227052413957842,
+    "MARKET_JEPA__raw": 1.2844427904057016,
+    "MARKET_JEPA__scale_only": 1.3390740565938895,
+    "SUP__both": 1.2654512545494905,
+    "SUP__historical_native_calibrated": 1.3242277824187927,
+    "SUP__mean_only": 1.2267283192622906,
+    "SUP__raw": 1.2750618143681123,
+    "SUP__scale_only": 1.3242278457065175,
+    "swap__FF": 1.3354805134458527,
+    "swap__JJ": 1.3439035004978084,
+    "swap__JS": 1.3459548196015578,
+    "swap__PP": 1.2759457715536089,
+    "swap__SJ": 1.3386647155696239,
+    "swap__SS": 1.3401121632355018
+  },
+  "role": "fit",
+  "study": "E21 equal opportunity six-scalar correction",
+  "units": "normalized CRPS; losses averaged over seeds, dates and horizons"
+}

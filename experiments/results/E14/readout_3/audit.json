@@ -1,0 +1,189 @@
+{
+  "evidence_hashes": {
+    "campaign_source": "f4b244f2f08f71387e4a2afa49ef584fbf3e54c74f79b19122ca36b6c8dae88d",
+    "model_source": "579162d78e047466360deec353393f014161e3d83b8121f523867a20bbed6b27",
+    "preparation_seal": "8c155bae89facd7f1006beeea6c109320b362a45a6519d7f6520930df94292f1",
+    "review_source": "2160dc21965e61d90348acf10c3c5e52e13608784943da9e739dbed567be31b1"
+  },
+  "gradient_and_target": {
+    "auxiliary_parameter_perturbation_serving_difference": 0.0,
+    "future_volume_doubling_latent_loss_difference": 0.0,
+    "future_volume_doubling_teacher_difference": 0.0,
+    "history_encoder_gradient_norm": 6.57352876663208,
+    "observable_loss_changes_for_activity": true,
+    "optimizer_steps": 0,
+    "scope": "Forward/backward checks at initialization; no fitted model. Invariance of the latent target means activity receives no direct future-view JEPA supervision; indirect transfer via correlated returns remains possible.",
+    "single_vs_batched_max_absolute_difference": 2.8312206268310547e-07,
+    "teacher_and_future_input_gradients_absent": true
+  },
+  "neural_optimizer_updates": 0,
+  "normalization": {
+    "common_signal_fixture": {
+      "current_stored_condition_variance": 1.0000007932831068e-05,
+      "neural_parameter_updates": 0,
+      "pooled_exponentially_weighted_variance": 0.9993425526856397,
+      "scale_ratio": 316.12367199004626
+    },
+    "condition": {
+      "between_date_variance_of_mean": 0.08582525593037127,
+      "total_over_within": 546.2678525167295,
+      "total_trace_variance": 0.08598265610632928,
+      "within_date_variance_estimated_by_current_update": 0.000157400175957995
+    },
+    "scope": "Structural normalization check. The real-input measurements use initial random weights and 128 fit-only batches, not a trained checkpoint. This does not estimate a forecast improvement from the correction.",
+    "target": {
+      "between_date_variance_of_mean": 0.0858252551009964,
+      "total_over_within": 1.5673963171648921,
+      "total_trace_variance": 0.23708682043832377,
+      "within_date_variance_estimated_by_current_update": 0.15126156533732746
+    }
+  },
+  "sampler": {
+    "eligible_fit_rows": 112110,
+    "fit_dates": 423,
+    "mean_supervised_passes_per_parent": 0.14271697440014272,
+    "per_seed": {
+      "141141": {
+        "scored_draws": 16000,
+        "unique_future_pool_rows": 48787,
+        "unique_scored_dates": 419,
+        "unique_scored_fraction": 0.13294086165373295,
+        "unique_scored_rows": 14904
+      },
+      "141142": {
+        "scored_draws": 16000,
+        "unique_future_pool_rows": 48625,
+        "unique_scored_dates": 418,
+        "unique_scored_fraction": 0.1331906163589332,
+        "unique_scored_rows": 14932
+      },
+      "141143": {
+        "scored_draws": 16000,
+        "unique_future_pool_rows": 48867,
+        "unique_scored_dates": 421,
+        "unique_scored_fraction": 0.13367228614753368,
+        "unique_scored_rows": 14986
+      },
+      "141144": {
+        "scored_draws": 16000,
+        "unique_future_pool_rows": 49017,
+        "unique_scored_dates": 419,
+        "unique_scored_fraction": 0.13299438051913298,
+        "unique_scored_rows": 14910
+      },
+      "141145": {
+        "scored_draws": 16000,
+        "unique_future_pool_rows": 49184,
+        "unique_scored_dates": 421,
+        "unique_scored_fraction": 0.13342253144233343,
+        "unique_scored_rows": 14958
+      }
+    },
+    "qualification": "Overlapping history windows and conditioning expose more source observations; these counts measure scored issuer-date target examples, not unique raw bars or independent observations."
+  },
+  "scores": {
+    "comparators": "Activity carry is log relative activity zero. Risk carry is trailing sample standard deviation versus future RMS; stronger risk baselines are still needed. Beta scores here use all level-support rows, distinct from observed-prior change support.",
+    "dates": 179,
+    "issuer_count": 93,
+    "scope": "Previously inspected later issuer holdout; no new fit or selection.",
+    "scores": {
+      "beta_credit20": {
+        "R_tree_improvement_percent_over_C_tree": 0.1614407459030187,
+        "R_tree_improvement_percent_over_carry": 3.1353969697419437,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 6.116476476704202,
+          "C_ridge": 6.084312167087019,
+          "C_tree": 6.108647609306379,
+          "PHYSICAL_CARRY": 6.296196517871675,
+          "R_ridge": 6.091227215671236,
+          "R_tree": 6.098785763041328
+        }
+      },
+      "beta_duration20": {
+        "R_tree_improvement_percent_over_C_tree": -0.16218803922387615,
+        "R_tree_improvement_percent_over_carry": -0.7537139408923199,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.8510517713494787,
+          "C_ridge": 0.8547362336485357,
+          "C_tree": 0.8514831258060758,
+          "PHYSICAL_CARRY": 0.8464840612153315,
+          "R_ridge": 0.8541474718178164,
+          "R_tree": 0.8528641295921429
+        }
+      },
+      "beta_equity20": {
+        "R_tree_improvement_percent_over_C_tree": 0.3278062150490313,
+        "R_tree_improvement_percent_over_carry": -1.8724908991917255,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.539080263769003,
+          "C_ridge": 0.5289295735911913,
+          "C_tree": 0.5415692796381796,
+          "PHYSICAL_CARRY": 0.529872173651751,
+          "R_ridge": 0.530418979308698,
+          "R_tree": 0.5397939818807294
+        }
+      },
+      "log_relative_volume20": {
+        "R_tree_improvement_percent_over_C_tree": 4.864369483438036,
+        "R_tree_improvement_percent_over_carry": 18.16009401594486,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.06462048839092148,
+          "C_ridge": 0.06670495749370975,
+          "C_tree": 0.06460817096035885,
+          "PHYSICAL_CARRY": 0.07510442499815552,
+          "R_ridge": 0.0647953725838174,
+          "R_tree": 0.06146539080835568
+        }
+      },
+      "log_risk20": {
+        "R_tree_improvement_percent_over_C_tree": 1.1445253238267616,
+        "R_tree_improvement_percent_over_carry": 40.33586386003679,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.1090740964595146,
+          "C_ridge": 0.12868782700329678,
+          "C_tree": 0.10945115242833545,
+          "PHYSICAL_CARRY": 0.18134588594018256,
+          "R_ridge": 0.1255019694663782,
+          "R_tree": 0.10819845627157292
+        }
+      },
+      "return1": {
+        "R_tree_improvement_percent_over_C_tree": 0.9591612830788909,
+        "R_tree_improvement_percent_over_carry": -2.79750366009639,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.00043483888459693254,
+          "C_ridge": 0.00041853148276003223,
+          "C_tree": 0.00043483888459693254,
+          "PHYSICAL_CARRY": 0.0004189479929358266,
+          "R_ridge": 0.0004196732290297404,
+          "R_tree": 0.00043066807837210665
+        }
+      },
+      "return20": {
+        "R_tree_improvement_percent_over_C_tree": -0.2344963038381387,
+        "R_tree_improvement_percent_over_carry": 3.9734202080835446,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.009416442934357654,
+          "C_ridge": 0.009471435345177573,
+          "C_tree": 0.009426075598240503,
+          "PHYSICAL_CARRY": 0.009839129351049443,
+          "R_ridge": 0.009496749513810743,
+          "R_tree": 0.009448179397115366
+        }
+      },
+      "return5": {
+        "R_tree_improvement_percent_over_C_tree": -0.9411678940284274,
+        "R_tree_improvement_percent_over_carry": -3.613482790632938,
+        "raw_equal_date_mse": {
+          "C_PLUS_R_MASKS_tree": 0.0022937580517220714,
+          "C_ridge": 0.0022125853693692778,
+          "C_tree": 0.0022935091701704845,
+          "PHYSICAL_CARRY": 0.002234356842154157,
+          "R_ridge": 0.002212466837787487,
+          "R_tree": 0.002315094942126727
+        }
+      }
+    }
+  },
+  "status": "independent_review_complete"
+}

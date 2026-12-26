@@ -1,0 +1,493 @@
+{
+  "audit_source_sha256": "cbd5b3474b4963206d0e48d0daa5452174e099282c876598f6c04a51c8f30704",
+  "available_unused_volume": {
+    "admission": "Availability count only. Verify contemporaneous quote/share units, actions and issue lag before making a volume feature. This does not qualify all rows or later histories.",
+    "cohort_source_tickers_present": 32,
+    "crossed_ohlc_rows": 4,
+    "finite_ohlcv_rows": 63068,
+    "first": "2010-01-04",
+    "last": "2018-03-27",
+    "nonpositive_or_missing_volume_rows": 31,
+    "positive_volume_rows": 63037,
+    "raw_rows_including_preformation_warmup": 63068,
+    "recorded_split_rows": 6,
+    "sha256": "f356cf40cc659b97f7828428919ae45b5eddd55c49330f27edeed979dad22660",
+    "source": "data/raw/response_v2/wiki_archive/candidate_histories_2010_2018_audit_only.parquet"
+  },
+  "new_neural_optimizer_updates": 0,
+  "omitted_factor_examples": {
+    "changed_sector_loading_invisible_to_market_beta": [
+      {
+        "both_observed_coefficients": [
+          1.000000000000001,
+          2.862293735361731e-17
+        ],
+        "market_only_coefficient": 1.000000000000001,
+        "market_sector_correlation": 0.0,
+        "true_company_loadings": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "both_observed_coefficients": [
+          1.0000000000000004,
+          1.0
+        ],
+        "market_only_coefficient": 1.0000000000000004,
+        "market_sector_correlation": 0.0,
+        "true_company_loadings": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "interpretation": "A projection coefficient may move without changed company parameters, or stay constant despite changed omitted exposure. The expanded coefficients are recoverable here because both drivers are observed and excited. This is not guaranteed with financial observations.",
+    "stable_company_changing_market_dependence": [
+      {
+        "both_observed_coefficients": [
+          1.0000000000000004,
+          1.0
+        ],
+        "market_only_coefficient": 1.0000000000000004,
+        "market_sector_correlation": 0.0,
+        "true_company_loadings": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "both_observed_coefficients": [
+          1.000000000000001,
+          0.9999999999999994
+        ],
+        "market_only_coefficient": 1.6000000000000014,
+        "market_sector_correlation": 0.6,
+        "true_company_loadings": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "status": "Constructed omitted-variable identities; no financial inference or novelty claim."
+  },
+  "persistence": {
+    "candidate": "SHRINK25",
+    "complete_60_session_blocks": 3,
+    "contiguous_origin_segment_lengths": [
+      215,
+      32
+    ],
+    "control": "DISCOUNTED252",
+    "dates_divided_by_60_not_statistical_ess": 4.116666666666666,
+    "gates": {
+      "common_support_fraction": 0.9874533233756535,
+      "coverage_qualification": false,
+      "development_persistence": false,
+      "fresh_financial_confirmation": false,
+      "future_2018_coverage_qualification": true,
+      "incremental_over_updated_control": false,
+      "new_neural_campaign_authorized": false
+    },
+    "maximum_absolute_difference": 2.220446049250313e-15,
+    "recomputed_scalar_scores": 72,
+    "relative_mse_improvement_percent": {
+      "DISCOUNTED252": [
+        0.26093977095920096,
+        0.9865369433586402
+      ],
+      "OLD252": [
+        0.7163380464140778,
+        0.37928551494111895
+      ]
+    },
+    "scoring_origins_with_common_support": 247
+  },
+  "persistence_result_sha256": "07b0f62967c04b9c0ece9575351301d6ba34519e6c7ddde5bfbf46466fdb7598",
+  "sources": {
+    "current_securities": 503,
+    "current_unique_issuer_ciks": 500,
+    "earlier_family_screen_requoted_not_rerun": {
+      "context": {
+        "broad_market": {
+          "beta_change_mse_change_pct": 9.854964,
+          "risk_mse_change_pct": 8.35369,
+          "tested_fields": [
+            "spy_log_return_1d",
+            "spy_log_return_5d",
+            "spy_log_return_20d",
+            "spy_realized_volatility_20d",
+            "spy_drawdown_20d",
+            "qqq_log_return_1d",
+            "qqq_log_return_5d",
+            "qqq_log_return_20d",
+            "qqq_realized_volatility_20d",
+            "qqq_drawdown_20d",
+            "iwm_log_return_1d",
+            "iwm_log_return_5d",
+            "iwm_log_return_20d",
+            "iwm_realized_volatility_20d",
+            "iwm_drawdown_20d",
+            "dia_log_return_1d",
+            "dia_log_return_5d",
+            "dia_log_return_20d",
+            "dia_realized_volatility_20d",
+            "dia_drawdown_20d",
+            "qqq_relative_to_spy_20d",
+            "iwm_relative_to_spy_20d",
+            "dia_relative_to_spy_20d"
+          ]
+        },
+        "credit_proxy": {
+          "beta_change_mse_change_pct": 8.331981,
+          "risk_mse_change_pct": 25.941786,
+          "tested_fields": [
+            "hyg_log_return_1d",
+            "hyg_log_return_20d",
+            "hyg_realized_volatility_20d",
+            "lqd_log_return_1d",
+            "lqd_log_return_20d",
+            "lqd_realized_volatility_20d",
+            "hyg_minus_lqd_return_1d",
+            "hyg_minus_lqd_return_20d",
+            "hyg_minus_lqd_relative_volatility_20d"
+          ]
+        },
+        "cross_asset": {
+          "beta_change_mse_change_pct": 11.56829,
+          "risk_mse_change_pct": 41.996821,
+          "tested_fields": [
+            "dollar_log_return_1d",
+            "dollar_log_return_5d",
+            "dollar_log_return_20d",
+            "dollar_realized_volatility_20d",
+            "oil_signed_log_change_1d",
+            "oil_signed_log_change_5d",
+            "oil_signed_log_change_20d",
+            "oil_realized_volatility_20d",
+            "gold_log_return_1d",
+            "gold_log_return_5d",
+            "gold_log_return_20d",
+            "gold_realized_volatility_20d",
+            "tlt_log_return_1d",
+            "tlt_log_return_5d",
+            "tlt_log_return_20d",
+            "tlt_realized_volatility_20d"
+          ]
+        },
+        "event_impulse": {
+          "tested_fields": []
+        },
+        "macro_availability": {
+          "tested_fields": []
+        },
+        "macro_context": {
+          "tested_fields": []
+        },
+        "prototype_cross_section": {
+          "tested_fields": []
+        },
+        "rates_derived": {
+          "tested_fields": []
+        },
+        "sector_state": {
+          "beta_change_mse_change_pct": 30.167612,
+          "risk_mse_change_pct": 16.420443,
+          "tested_fields": [
+            "xlv_relative_to_spy_1d",
+            "xlv_relative_to_spy_20d",
+            "xly_relative_to_spy_1d",
+            "xly_relative_to_spy_20d",
+            "xlp_relative_to_spy_1d",
+            "xlp_relative_to_spy_20d",
+            "xli_relative_to_spy_1d",
+            "xli_relative_to_spy_20d",
+            "xlb_relative_to_spy_1d",
+            "xlb_relative_to_spy_20d",
+            "xlu_relative_to_spy_1d",
+            "xlu_relative_to_spy_20d",
+            "xlre_relative_to_spy_1d",
+            "xlre_relative_to_spy_20d",
+            "xlc_relative_to_spy_1d",
+            "xlc_relative_to_spy_20d"
+          ]
+        },
+        "volatility_context": {
+          "beta_change_mse_change_pct": -5.429439,
+          "risk_mse_change_pct": -38.589113,
+          "tested_fields": [
+            "vix_log_change_1d",
+            "vix_log_change_5d",
+            "vix_log_change_20d",
+            "vix_log_level",
+            "vix3m_log_level",
+            "vix3m_log_change_5d",
+            "vix_term_log_ratio",
+            "vix_term_slope"
+          ]
+        }
+      },
+      "stock": {
+        "availability": {
+          "tested_fields": []
+        },
+        "candle_geometry": {
+          "beta_change_mse_change_pct": -0.337501,
+          "risk_mse_change_pct": -6.502373,
+          "tested_fields": [
+            "high_low_log_range",
+            "body_to_range",
+            "upper_shadow",
+            "lower_shadow"
+          ]
+        },
+        "corporate_actions": {
+          "tested_fields": []
+        },
+        "cross_section_relative": {
+          "tested_fields": []
+        },
+        "drawdown": {
+          "beta_change_mse_change_pct": -0.276642,
+          "risk_mse_change_pct": -6.464676,
+          "tested_fields": [
+            "drawdown_20d",
+            "drawdown_60d",
+            "drawdown_252d"
+          ]
+        },
+        "fundamentals": {
+          "tested_fields": []
+        },
+        "liquidity": {
+          "beta_change_mse_change_pct": -0.015533,
+          "risk_mse_change_pct": -3.473945,
+          "tested_fields": [
+            "log_volume",
+            "log_dollar_volume",
+            "relative_dollar_volume_20d",
+            "dollar_volume_z_20d",
+            "amihud_illiquidity_1d",
+            "amihud_illiquidity_20d"
+          ]
+        },
+        "market_relative": {
+          "beta_change_mse_change_pct": -0.001448,
+          "risk_mse_change_pct": -12.585741,
+          "tested_fields": [
+            "return_vs_spy_1d",
+            "relative_volatility_to_spy_20d",
+            "beta_to_spy_60d",
+            "residual_volatility_60d"
+          ]
+        },
+        "price_momentum": {
+          "beta_change_mse_change_pct": 0.090813,
+          "risk_mse_change_pct": -0.060027,
+          "tested_fields": [
+            "log_return_1d",
+            "log_return_5d",
+            "log_return_20d",
+            "log_return_60d",
+            "log_return_126d",
+            "log_return_252d",
+            "overnight_gap",
+            "intraday_return",
+            "momentum_12_1"
+          ]
+        },
+        "volatility": {
+          "beta_change_mse_change_pct": -0.648742,
+          "risk_mse_change_pct": -13.71303,
+          "tested_fields": [
+            "realized_volatility_10d",
+            "realized_volatility_20d",
+            "realized_volatility_60d",
+            "volatility_ratio_10_60",
+            "ewma_volatility_hl10",
+            "ewma_volatility_hl20"
+          ]
+        }
+      }
+    },
+    "feature_families": {
+      "context": {
+        "broad_market": 23,
+        "credit_proxy": 9,
+        "cross_asset": 16,
+        "event_impulse": 15,
+        "macro_availability": 5,
+        "macro_context": 15,
+        "prototype_cross_section": 7,
+        "rates_derived": 6,
+        "sector_state": 27,
+        "volatility_context": 8
+      },
+      "stock": {
+        "availability": 1,
+        "candle_geometry": 4,
+        "corporate_actions": 4,
+        "cross_section_relative": 3,
+        "drawdown": 3,
+        "fundamentals": 16,
+        "liquidity": 6,
+        "market_relative": 4,
+        "price_momentum": 9,
+        "volatility": 6
+      }
+    },
+    "macro_historical_vintage_flag_true": 0,
+    "macro_records": 58023,
+    "market_metadata": {
+      "CL=F": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "DIA": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "DX-Y.NYB": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4441
+      },
+      "GLD": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "HYG": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "IWM": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "IYR": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "IYZ": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "LQD": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "QQQ": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "SPY": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "TLT": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLB": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLC": {
+        "first": "2018-06-19 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 2059
+      },
+      "XLE": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLF": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLI": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLK": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLP": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLRE": {
+        "first": "2015-10-08 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 2737
+      },
+      "XLU": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLV": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "XLY": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4440
+      },
+      "^VIX": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-27 00:00:00",
+        "rows": 4441
+      },
+      "^VIX3M": {
+        "first": "2009-01-02 00:00:00",
+        "last": "2026-08-28 00:00:00",
+        "rows": 4412
+      }
+    },
+    "numerical_read_scope": "Original broad sources: metadata only; file hashes read bytes without decoding values. WIKI: pre-2018 financial observations only. No 2021 numerical samples read.",
+    "rows": {
+      "data/processed/context/macro_context.parquet": 58023,
+      "data/processed/events/usmpd.parquet": 148,
+      "data/processed/fundamentals/companyfacts.parquet": 854460,
+      "data/processed/prices/market_context.parquet": 106890,
+      "data/processed/prices/sp500_stocks.parquet": 2078865,
+      "data/processed/universe_current.parquet": 503
+    },
+    "source_hashes_match_prior_audit": true,
+    "source_sha256": {
+      "data/processed/context/macro_context.parquet": "e3e38089b03a4a5fbb129e4eb9203884014a592302034687823ed7859d428f91",
+      "data/processed/events/usmpd.parquet": "ac61016781b095866fd5482f4f3fd00676d69819b69fed75027371aac90eb088",
+      "data/processed/fundamentals/companyfacts.parquet": "a1b3e9d89e269c44276559c03b7c41650c78597e45e5f3534a8c824a8aed2e04",
+      "data/processed/prices/market_context.parquet": "4d4df944d2552087e9276e0942019bc96160feaf392a500a8dcdb6bec6a7fdf1",
+      "data/processed/prices/sp500_stocks.parquet": "f3e5859a4338af693ff39fc4029774f145096642f936ace76ebeaa5b1152cf02",
+      "data/processed/universe_current.parquet": "8e04216381025a43ec03a53c1f3868f85cf9fcec443943609b0d486ed9fc564b"
+    },
+    "stock_calendar_dates": 4441,
+    "stock_metadata_first_last": [
+      "2009-01-02 00:00:00",
+      "2026-08-28 00:00:00"
+    ]
+  },
+  "status": "review_complete"
+}

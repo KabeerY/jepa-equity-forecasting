@@ -1,0 +1,263 @@
+{
+  "accession": "0000950123-13-009777",
+  "formation_session": "2013-11-15",
+  "scope": "Acquisition hints only; eligibility requires dated primary filing evidence",
+  "quarter_indices": [
+    [
+      2012,
+      4
+    ],
+    [
+      2013,
+      1
+    ],
+    [
+      2013,
+      2
+    ],
+    [
+      2013,
+      3
+    ],
+    [
+      2013,
+      4
+    ]
+  ],
+  "records": [
+    {
+      "security_id": "CUSIP:025816109",
+      "formation_ticker_hint": "AXP",
+      "issuer_cik_hint": "0000004962",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:064058100",
+      "formation_ticker_hint": "BK",
+      "issuer_cik_hint": "0001390777",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:191216100",
+      "formation_ticker_hint": "KO",
+      "issuer_cik_hint": "0000021344",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:20825C104",
+      "formation_ticker_hint": "COP",
+      "issuer_cik_hint": "0001163165",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:22160K105",
+      "formation_ticker_hint": "COST",
+      "issuer_cik_hint": "0000909832",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:23918K108",
+      "formation_ticker_hint": "DVA",
+      "issuer_cik_hint": "0000927066",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:244199105",
+      "formation_ticker_hint": "DE",
+      "issuer_cik_hint": "0000315189",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:25470M109",
+      "formation_ticker_hint": "DISH",
+      "issuer_cik_hint": "0001001082",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:25490A309",
+      "formation_ticker_hint": "DTV",
+      "issuer_cik_hint": "0001465112",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:30231G102",
+      "formation_ticker_hint": "XOM",
+      "issuer_cik_hint": "0000034088",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:369604103",
+      "formation_ticker_hint": "GE",
+      "issuer_cik_hint": "0000040545",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:37045V100",
+      "formation_ticker_hint": "GM",
+      "issuer_cik_hint": "0001467858",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:459200101",
+      "formation_ticker_hint": "IBM",
+      "issuer_cik_hint": "0000051143",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:478160104",
+      "formation_ticker_hint": "JNJ",
+      "issuer_cik_hint": "0000200406",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:50076Q106",
+      "formation_ticker_hint": "KRFT",
+      "issuer_cik_hint": "0001545158",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:523768109",
+      "formation_ticker_hint": "LEE",
+      "issuer_cik_hint": "0000058361",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:531229102",
+      "formation_ticker_hint": "LMCA",
+      "issuer_cik_hint": "0001560385",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:55261F104",
+      "formation_ticker_hint": "MTB",
+      "issuer_cik_hint": "0000036270",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:57636Q104",
+      "formation_ticker_hint": "MA",
+      "issuer_cik_hint": "0001141391",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:584404107",
+      "formation_ticker_hint": "MEG",
+      "issuer_cik_hint": "0000216539",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:609207105",
+      "formation_ticker_hint": "MDLZ",
+      "issuer_cik_hint": "0001103982",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:615369105",
+      "formation_ticker_hint": "MCO",
+      "issuer_cik_hint": "0001059556",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:637071101",
+      "formation_ticker_hint": "NOV",
+      "issuer_cik_hint": "0001021860",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:718546104",
+      "formation_ticker_hint": "PSX",
+      "issuer_cik_hint": "0001534701",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:740189105",
+      "formation_ticker_hint": "PCP",
+      "issuer_cik_hint": "0000079958",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:742718109",
+      "formation_ticker_hint": "PG",
+      "issuer_cik_hint": "0000080424",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:85571Q102",
+      "formation_ticker_hint": "STRZA",
+      "issuer_cik_hint": "0001507934",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:891027104",
+      "formation_ticker_hint": "TMK",
+      "issuer_cik_hint": "0000320335",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:902973304",
+      "formation_ticker_hint": "USB",
+      "issuer_cik_hint": "0000036104",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:903293405",
+      "formation_ticker_hint": "USG",
+      "issuer_cik_hint": "0000757011",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:911312106",
+      "formation_ticker_hint": "UPS",
+      "issuer_cik_hint": "0001090727",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:92343E102",
+      "formation_ticker_hint": "VRSN",
+      "issuer_cik_hint": "0001014473",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:92345Y106",
+      "formation_ticker_hint": "VRSK",
+      "issuer_cik_hint": "0001442145",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:92553P201",
+      "formation_ticker_hint": "VIAB",
+      "issuer_cik_hint": "0001339947",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:92826C839",
+      "formation_ticker_hint": "V",
+      "issuer_cik_hint": "0001403161",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:92927K102",
+      "formation_ticker_hint": "WBC",
+      "issuer_cik_hint": "0001390844",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:931142103",
+      "formation_ticker_hint": "WMT",
+      "issuer_cik_hint": "0000104169",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:939640108",
+      "formation_ticker_hint": "WPO",
+      "issuer_cik_hint": "0000104889",
+      "hint_is_not_formation_approval": true
+    },
+    {
+      "security_id": "CUSIP:949746101",
+      "formation_ticker_hint": "WFC",
+      "issuer_cik_hint": "0000072971",
+      "hint_is_not_formation_approval": true
+    }
+  ]
+}

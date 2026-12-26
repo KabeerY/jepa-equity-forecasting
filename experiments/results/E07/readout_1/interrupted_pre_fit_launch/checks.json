@@ -1,0 +1,10 @@
+{
+  "hidden_labels_excluded": true,
+  "gru_causal": true,
+  "prefix_causal": true,
+  "attention_causal": true,
+  "teacher_stop_gradient_and_ema": true,
+  "proper_score_scipy": true,
+  "bocpd_zero_hazard_matches_bayes_max_error": 4.91098273158741e-11,
+  "future_packets_disjoint_and_direct_labels_shared": true
+}

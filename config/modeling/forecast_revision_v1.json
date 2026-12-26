@@ -1,0 +1,45 @@
+{
+  "study_id": "forecast_revision_v1",
+  "status": "retrospective_exploratory_baseline",
+  "source": "data/processed/prices/market_context.parquet",
+  "calendar": "XNYS",
+  "calendar_start": "2009-01-01",
+  "snapshot_cutoff": "2026-08-27",
+  "issue_time_local": "18:00",
+  "issue_timezone": "America/New_York",
+  "target_assets": ["SPY", "QQQ", "IWM", "TLT", "GLD", "HYG", "LQD", "IYR"],
+  "update_assets": ["DIA", "XLE", "XLK", "XLF", "XLU", "^VIX", "^VIX3M"],
+  "level_assets": ["^VIX", "^VIX3M"],
+  "history_sessions": 512,
+  "target_sessions": 5,
+  "revision_lag_sessions": 1,
+  "splits": {
+    "fit": ["2010-01-01", "2018-12-31"],
+    "selection": ["2019-01-01", "2020-12-31"],
+    "calibration": ["2021-01-01", "2021-12-31"],
+    "diagnostic": ["2022-01-01", "2026-08-27"]
+  },
+  "baseline": {
+    "models": ["ewma", "factor_ewma", "summary_initial", "summary_updated", "summary_interaction", "summary_shuffled", "pca_initial", "pca_updated", "pca_interaction", "raw_initial", "raw_updated"],
+    "ridge_penalty_per_sample": [0.01, 0.1, 1.0],
+    "pca_components": 32,
+    "summary_windows": [1, 5, 20, 60, 252],
+    "ewma_span": 63,
+    "factor_rank": 2,
+    "quantiles": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "bootstrap_blocks_sessions": [20, 60, 120],
+    "bootstrap_repetitions": 1000,
+    "practical_improvement_fraction": 0.01,
+    "seed": 29092026
+  },
+  "limitations": [
+    "Vendor-adjusted historical prices are a retrospective snapshot, not certified point-in-time vintages.",
+    "Observation availability by 18:00 New York is an assumption; retrieved_at records ingestion, not historical publication.",
+    "The eight surviving ETFs form a fixed case-study universe, not a historical investable-market claim.",
+    "Target-ETF prices at the update session are deliberately withheld from the updater.",
+    "All historical diagnostics are exploratory. No date in this snapshot is a new untouched confirmation sample.",
+    "Calibration 2021 is reserved from fitting, model selection, and this runner's diagnostic scoring.",
+    "Conditional Gaussian simple-return laws are approximate baselines and do not enforce the minus-one return bound.",
+    "Forecasts issued at 18:00 cannot support an assumed execution at that day's close."
+  ]
+}

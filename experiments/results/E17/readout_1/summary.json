@@ -1,0 +1,382 @@
+{
+  "all_declared_cases_retained": true,
+  "at_utc": "2026-11-15T06:03:37.785464+00:00",
+  "candidate_coder_updates": 16000,
+  "capacity": {
+    "16": {
+      "financial": {
+        "common_function_mse": 0.28854095640902716,
+        "mean_coverage80_supported": 0.48347607895499073,
+        "supported_fraction": 0.9144083658854166
+      },
+      "synthetic": {
+        "common_function_mse": 0.19731524493545294,
+        "mean_coverage80_supported": 0.6478603123869312,
+        "supported_fraction": 0.9186503092447916
+      }
+    },
+    "8": {
+      "financial": {
+        "common_function_mse": 0.2797489388224979,
+        "mean_coverage80_supported": 0.48727069754724495,
+        "supported_fraction": 0.9024556477864584
+      },
+      "synthetic": {
+        "common_function_mse": 0.2769186558822791,
+        "mean_coverage80_supported": 0.6350341517493105,
+        "supported_fraction": 0.9235738118489584
+      }
+    }
+  },
+  "coders": {
+    "b16_151151": {
+      "financial": {
+        "codec_return_activity_r2": [
+          0.9847793579101562,
+          0.9799989461898804
+        ],
+        "effective_rank": 1.905847169166018,
+        "learned_coordinate_std_min": 0.07942530512809753,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.5026031034552426,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 82.65689530696714,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 77.99315282228655,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.027994791666666668,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      },
+      "synthetic": {
+        "codec_return_activity_r2": [
+          0.9972245097160339,
+          0.9941412806510925
+        ],
+        "effective_rank": 2.04671984414244,
+        "learned_coordinate_std_min": 0.09277098625898361,
+        "learned_health_screen_pass": true,
+        "mean_coverage80_supported": 0.6597364332595727,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 94.01146970512384,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 80.67738192819503,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.042724609375,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      }
+    },
+    "b16_151152": {
+      "financial": {
+        "codec_return_activity_r2": [
+          0.9879106283187866,
+          0.970298707485199
+        ],
+        "effective_rank": 1.9865013603494615,
+        "learned_coordinate_std_min": 0.05264468863606453,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.4643490544547387,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 77.96391437656699,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 74.7201322075234,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.019287109375,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      },
+      "synthetic": {
+        "codec_return_activity_r2": [
+          0.996934711933136,
+          0.9927863478660583
+        ],
+        "effective_rank": 2.4182467896446194,
+        "learned_coordinate_std_min": 0.06619639694690704,
+        "learned_health_screen_pass": true,
+        "mean_coverage80_supported": 0.6359841915142899,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 94.27719087297118,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 78.77853524276406,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.042724609375,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      }
+    },
+    "b8_151151": {
+      "financial": {
+        "codec_return_activity_r2": [
+          0.9926992058753967,
+          0.991471529006958
+        ],
+        "effective_rank": 1.837998187399014,
+        "learned_coordinate_std_min": 0.10705147683620453,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.5110274372803237,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 86.86182851954581,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 77.9247471068969,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.0023600260416666665,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      },
+      "synthetic": {
+        "codec_return_activity_r2": [
+          0.9976944327354431,
+          0.9953291416168213
+        ],
+        "effective_rank": 1.8374569651879007,
+        "learned_coordinate_std_min": 0.06737475842237473,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.6307799959722211,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 90.49038993025592,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 79.10617023663357,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.041666666666666664,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      }
+    },
+    "b8_151152": {
+      "financial": {
+        "codec_return_activity_r2": [
+          0.9905516505241394,
+          0.9704428911209106
+        ],
+        "effective_rank": 1.7695532786222996,
+        "learned_coordinate_std_min": 0.05259234830737114,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.4635139578141662,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 77.01929336175294,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 75.12839870032903,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.013427734375,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      },
+      "synthetic": {
+        "codec_return_activity_r2": [
+          0.9980363845825195,
+          0.9899144172668457
+        ],
+        "effective_rank": 1.8761849973274638,
+        "learned_coordinate_std_min": 0.07252772152423859,
+        "learned_health_screen_pass": false,
+        "mean_coverage80_supported": 0.6392883075264,
+        "point_competence": {
+          "familiar": {
+            "gain_over_pooled_percent": 84.89798127407389,
+            "pass": true
+          },
+          "unseen": {
+            "gain_over_pooled_percent": 78.89490541874073,
+            "pass": true
+          }
+        },
+        "remote_query_support_fraction": 0.045817057291666664,
+        "remote_support_screen_pass": true,
+        "uncertainty_screen_pass": false
+      }
+    }
+  },
+  "common_function_controls": {
+    "KERNEL": 0.17975573249613963,
+    "POOLED": 0.5968283226598099,
+    "QUADRATIC": 0.24329939326083924,
+    "RANDOM16": 0.29258208902564,
+    "TREE": 0.4590978570607005
+  },
+  "discarded_profile_updates": 120,
+  "financial": {
+    "16": {
+      "equal_date_query_mse": 7.51901639332722,
+      "vs_pooled": {
+        "calendar_blocks": 8,
+        "dates": 22,
+        "gain_percent": 7.9947025242599885,
+        "scope": "exploratory two-seed pilot, paired60-session blocks, not confirmation",
+        "seed_and_calendar_percentile95": [
+          0.7773736698406197,
+          21.892565945135647
+        ],
+        "seeds": 2
+      },
+      "vs_quadratic": {
+        "calendar_blocks": 8,
+        "dates": 22,
+        "gain_percent": 0.47064969132075696,
+        "scope": "exploratory two-seed pilot, paired60-session blocks, not confirmation",
+        "seed_and_calendar_percentile95": [
+          -1.5557062490826223,
+          1.7176539994626365
+        ],
+        "seeds": 2
+      }
+    },
+    "8": {
+      "equal_date_query_mse": 7.528130825295941,
+      "vs_pooled": {
+        "calendar_blocks": 8,
+        "dates": 22,
+        "gain_percent": 7.883175167390732,
+        "scope": "exploratory two-seed pilot, paired60-session blocks, not confirmation",
+        "seed_and_calendar_percentile95": [
+          0.4963234736607032,
+          22.157199181568476
+        ],
+        "seeds": 2
+      },
+      "vs_quadratic": {
+        "calendar_blocks": 8,
+        "dates": 22,
+        "gain_percent": 0.35000179739085313,
+        "scope": "exploratory two-seed pilot, paired60-session blocks, not confirmation",
+        "seed_and_calendar_percentile95": [
+          -0.999443100748843,
+          1.5208237883949485
+        ],
+        "seeds": 2
+      }
+    }
+  },
+  "financial_controls": {
+    "KERNEL": 8.081840640694224,
+    "POOLED": 8.1723733302529,
+    "QUADRATIC": 7.554571962951456,
+    "RANDOM16": 8.206024309750823,
+    "TREE": 8.347617220007105
+  },
+  "main_financial_student_campaign_started": false,
+  "posthoc_diagnosis": [
+    {
+      "correlation_shift_alert_fraction": 0.162109375,
+      "function_mse": 0.3382195263790588,
+      "mean_coverage80_supported": 0.6116505046560622,
+      "penalty": 0.1,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "financial_basis"
+    },
+    {
+      "correlation_shift_alert_fraction": 0.16796875,
+      "function_mse": 0.2999437058654924,
+      "mean_coverage80_supported": 0.5945649652551666,
+      "penalty": 1.0,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "financial_basis"
+    },
+    {
+      "correlation_shift_alert_fraction": 0.24609375,
+      "function_mse": 0.28414494761576253,
+      "mean_coverage80_supported": 0.4853733882511178,
+      "penalty": 10.0,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "financial_basis"
+    },
+    {
+      "correlation_shift_alert_fraction": 0.068359375,
+      "function_mse": 0.3176824167215576,
+      "mean_coverage80_supported": 0.6655110246165974,
+      "penalty": 0.1,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "synthetic_basis_swap"
+    },
+    {
+      "correlation_shift_alert_fraction": 0.064453125,
+      "function_mse": 0.237116950408866,
+      "mean_coverage80_supported": 0.6414472320681209,
+      "penalty": 1.0,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "synthetic_basis_swap"
+    },
+    {
+      "correlation_shift_alert_fraction": 0.1484375,
+      "function_mse": 0.24460106389597058,
+      "mean_coverage80_supported": 0.523251407411681,
+      "penalty": 10.0,
+      "qualifies_no_model": true,
+      "uses_inspected_audit": true,
+      "variant": "synthetic_basis_swap"
+    }
+  ],
+  "qualification": "not_passed",
+  "reason": "Mean-function estimation is useful, but uncertainty reliability and some representation-health screens fail; financially adapted functions give elevated environmental-shift alerts.",
+  "single_window_stability": {
+    "b16_financial": {
+      "base": 0.078125,
+      "correlation_shift": 0.28515625,
+      "mechanism_change": 0.9609375,
+      "volatility_shift": 0.1640625,
+      "weak_excitation": 0.0
+    },
+    "b16_synthetic": {
+      "base": 0.05078125,
+      "correlation_shift": 0.05859375,
+      "mechanism_change": 0.98828125,
+      "volatility_shift": 0.078125,
+      "weak_excitation": 0.0
+    },
+    "b8_financial": {
+      "base": 0.05859375,
+      "correlation_shift": 0.20703125,
+      "mechanism_change": 0.98828125,
+      "volatility_shift": 0.19140625,
+      "weak_excitation": 0.0
+    },
+    "b8_synthetic": {
+      "base": 0.0703125,
+      "correlation_shift": 0.0703125,
+      "mechanism_change": 0.99609375,
+      "volatility_shift": 0.12890625,
+      "weak_excitation": 0.0
+    }
+  },
+  "unit_optimizer_updates": 17
+}

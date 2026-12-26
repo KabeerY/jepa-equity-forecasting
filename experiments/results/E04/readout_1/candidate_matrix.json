@@ -1,0 +1,109 @@
+{
+  "status": "proposed_not_run",
+  "candidates": [
+    {
+      "id": "raw_pca_linear",
+      "role": "control",
+      "mechanism": "Mature-target linear/quantile readouts of raw or training-fitted PCA history",
+      "output": "Marginal forecasts; residual/copula extension specified separately",
+      "limitation": "Must precede representation-specific credit",
+      "priority": "first"
+    },
+    {
+      "id": "temporal_no_jepa",
+      "role": "custom reference",
+      "mechanism": "Shared entity/context GRU or TCN trained on future observable scores",
+      "output": "Marginal quantiles plus a separately specified joint decoder",
+      "limitation": "Equal inputs, skip paths and heads to JEPA variant",
+      "priority": "first"
+    },
+    {
+      "id": "temporal_forward_jepa",
+      "role": "hypothesis",
+      "mechanism": "Same encoder and output objective plus forward-block latent prediction",
+      "output": "Same outputs as no-JEPA control",
+      "limitation": "Online/EMA, bypass and head-repair controls; no measured gain",
+      "priority": "first"
+    },
+    {
+      "id": "timesfm3",
+      "role": "frozen baseline",
+      "mechanism": "Multivariate time/variate attention",
+      "output": "Nine marginal quantiles and median; no joint path output in audited interface",
+      "limitation": "32-variable wrapper policy and non-commercial weights; pretraining overlap unresolved",
+      "priority": "first"
+    },
+    {
+      "id": "chronos2",
+      "role": "frozen baseline",
+      "mechanism": "Time/group attention",
+      "output": "Marginal quantiles",
+      "limitation": "External pretraining is not an architecture-matched comparison",
+      "priority": "first"
+    },
+    {
+      "id": "tirex2",
+      "role": "secondary baseline",
+      "mechanism": "Recurrent xLSTM and cross-variate conditioning",
+      "output": "Marginal quantiles",
+      "limitation": "Dependency-mask and availability audit required",
+      "priority": "secondary"
+    },
+    {
+      "id": "kronos",
+      "role": "finance baseline",
+      "mechanism": "Autoregressive tokenized candlesticks",
+      "output": "Generated financial time series",
+      "limitation": "Sampled per-asset paths do not identify cross-asset dependence; target adapters need auditing",
+      "priority": "secondary"
+    },
+    {
+      "id": "factor_copula",
+      "role": "joint reference",
+      "mechanism": "Past risk estimates with shrinkage or low rank",
+      "output": "Coherent multivariate scenarios with explicit marginal choices",
+      "limitation": "Limited tails, stationarity and rank choices remain testable",
+      "priority": "first_joint"
+    },
+    {
+      "id": "tactis2",
+      "role": "joint alternative",
+      "mechanism": "Specialized marginal and dependence representations",
+      "output": "Conditional joint law via copula",
+      "limitation": "Compare on fixed marginal inputs before attributing dependence gains",
+      "priority": "second_joint"
+    },
+    {
+      "id": "conditional_flow",
+      "role": "joint path hypothesis",
+      "mechanism": "Conditional transport of a declared base path law",
+      "output": "Joint stochastic paths if all assets/time points are modeled jointly",
+      "limitation": "Additional capacity, prior and sampling compute controls; no financial validation here",
+      "priority": "later"
+    },
+    {
+      "id": "branch_jepa",
+      "role": "latent uncertainty hypothesis",
+      "mechanism": "Weighted alternative latent futures with observable decoder",
+      "output": "Finite alternative outcomes",
+      "limitation": "Finite branch support and latent metric do not ensure tail fidelity",
+      "priority": "later"
+    },
+    {
+      "id": "mamba3",
+      "role": "operator alternative",
+      "mechanism": "Recurrent temporal memory, optional attention hybrid",
+      "output": "Determined by the unchanged attached output head",
+      "limitation": "Not itself a future distribution or a finance accuracy result",
+      "priority": "matched_operator_stage"
+    },
+    {
+      "id": "tree_correction",
+      "role": "correction reference",
+      "mechanism": "Tree-based point/quantile residual adjustment using mature labels",
+      "output": "Corrected marginal forecast; dependence specified separately",
+      "limitation": "Out-of-fold or chronological residual fitting; essential prior-art control",
+      "priority": "correction_stage"
+    }
+  ]
+}

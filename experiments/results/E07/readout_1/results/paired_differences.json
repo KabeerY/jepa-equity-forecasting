@@ -1,0 +1,2382 @@
+[
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": 3.653220921775306e-05,
+    "ci_low": -4.318639259316829e-06,
+    "ci_high": 8.100813706169531e-05,
+    "seed_differences": [
+      0.00011076780034601298,
+      -0.00012059683586320551,
+      -8.577143923204839e-05,
+      3.425540017667727e-05,
+      0.00024400612066132895
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": 0.00012002193024030213,
+    "ci_low": 7.076500491229764e-05,
+    "ci_high": 0.00016684003221954747,
+    "seed_differences": [
+      0.00011628724281060041,
+      -0.0003243608734333403,
+      0.0001030936938411368,
+      0.0003269788821918816,
+      0.000378110705791232
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": 1.846262605361863e-05,
+    "ci_low": -3.267598050340672e-05,
+    "ci_high": 6.994055224572453e-05,
+    "seed_differences": [
+      0.00014155922683140327,
+      -0.00025381290511184855,
+      -0.00011340423010742717,
+      1.2456402354677425e-06,
+      0.00031672539842049783
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": 1.722137766601555e-05,
+    "ci_low": -3.1220932381314824e-05,
+    "ci_high": 6.347772542488744e-05,
+    "seed_differences": [
+      4.606372029654846e-05,
+      -0.0002861559283866873,
+      -3.3503661868126503e-07,
+      -4.547617786194419e-05,
+      0.00037201031090084206
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": 7.391262393362501e-05,
+    "ci_low": 2.2303286762831657e-05,
+    "ci_high": 0.00012853616442101053,
+    "seed_differences": [
+      0.0001446804539100872,
+      0.0001781783259089194,
+      -0.00014357505097003674,
+      0.00014699673815650826,
+      4.328265266264693e-05
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": -3.3126972277414213e-05,
+    "ci_low": -0.00016858368566238826,
+    "ci_high": 9.540846535139506e-05,
+    "seed_differences": [
+      0.0006415585774428481,
+      0.0006822694682563055,
+      -0.0007255870419164393,
+      1.1016114144607267e-05,
+      -0.0007748919793143923
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": 0.00019985285595621399,
+    "ci_low": -1.255879671329787e-05,
+    "ci_high": 0.00041064236404343794,
+    "seed_differences": [
+      0.0003046252866329886,
+      -0.0017781531263858774,
+      0.0024487178347350697,
+      0.0031167686248915545,
+      -0.003092694340092666
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.0006871371953959359,
+    "ci_low": -0.0007840466995159883,
+    "ci_high": -0.0005898140763109885,
+    "seed_differences": [
+      0.0014869595672554036,
+      -0.00029816592492118736,
+      -0.0014054582519062969,
+      -0.0026385211009676062,
+      -0.0005805002664399918
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": 0.0002332782887730106,
+    "ci_low": 0.00016645438543534357,
+    "ci_high": 0.0003016130011036325,
+    "seed_differences": [
+      -3.166066534433209e-06,
+      -0.0002598804564943835,
+      -2.2913351153600137e-05,
+      -0.0007418183561162829,
+      0.0021941696741637528
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -6.743925366537037e-05,
+    "ci_low": -0.00012742289751537436,
+    "ci_high": -9.083226297094432e-06,
+    "seed_differences": [
+      0.000223133368897965,
+      4.380343741002747e-05,
+      -7.967280543861151e-05,
+      -0.00021160880068602563,
+      -0.00031285146851020714
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": 0.00012518368839158742,
+    "ci_low": 7.623101862110258e-05,
+    "ci_high": 0.00017104835056326988,
+    "seed_differences": [
+      8.322856229556716e-05,
+      -9.418963124138633e-05,
+      -3.084779384270251e-05,
+      0.0005581337605662469,
+      0.00010959354418021205
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": 0.00011561962152148576,
+    "ci_low": 6.439292153866024e-05,
+    "ci_high": 0.00017203040917233793,
+    "seed_differences": [
+      -2.45427567826237e-05,
+      -0.00036810792271266463,
+      5.128294408613078e-05,
+      0.0005652741100240265,
+      0.0003541917329925598
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": 8.964104169343677e-05,
+    "ci_low": 3.7019625520407734e-05,
+    "ci_high": 0.00014326186607019947,
+    "seed_differences": [
+      8.690768659889098e-05,
+      -0.0002502448123038984,
+      -6.53130773502331e-05,
+      0.00048482983508962233,
+      0.00019202557643280223
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": 5.162391261669349e-05,
+    "ci_low": 6.922751473632324e-07,
+    "ci_high": 0.00010250269113051835,
+    "seed_differences": [
+      2.028977139498941e-05,
+      -0.00029888974697368315,
+      1.2362564889364643e-05,
+      0.0003065777996181783,
+      0.00021777917415461827
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": 0.000234286110864632,
+    "ci_low": 0.00016928217499796326,
+    "ci_high": 0.00029803628939134764,
+    "seed_differences": [
+      0.00014248822889282111,
+      0.0002665656655534226,
+      -3.959286906723908e-05,
+      0.0008829936469909398,
+      -8.102411804678435e-05
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.0011188481986423489,
+    "ci_low": 0.0009659360773861024,
+    "ci_high": 0.0012898109158064127,
+    "seed_differences": [
+      0.00037030983271256013,
+      0.001108271496441918,
+      5.04567737273332e-06,
+      0.004544331923809965,
+      -0.0004337179371254326
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": 0.00042895240631863295,
+    "ci_low": 0.0002306347526556246,
+    "ci_high": 0.0006359142559082269,
+    "seed_differences": [
+      -2.6445739774726403e-05,
+      -0.001704005560070007,
+      0.0017673387667658154,
+      0.0025475609594246117,
+      -0.00043968639475252874
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.0005438601788575776,
+    "ci_low": 0.0004511784494899221,
+    "ci_high": 0.000634363536426552,
+    "seed_differences": [
+      0.0004090743723569204,
+      6.772209630791131e-05,
+      -0.0003903405134491651,
+      0.0025551094099316423,
+      7.773552914057878e-05
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": 0.0004767737936126914,
+    "ci_low": 0.0003966590494826775,
+    "ci_high": 0.000564686339281977,
+    "seed_differences": [
+      0.00011877747898853814,
+      2.553748489927029e-05,
+      -0.0005370596604040462,
+      -0.002318245946649944,
+      0.005094859611229638
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_response_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -9.704370776664442e-05,
+    "ci_low": -0.00016487444211717736,
+    "ci_high": -2.8827169272308637e-05,
+    "seed_differences": [
+      4.42938507812963e-05,
+      1.301130468017825e-06,
+      -6.136165922870991e-05,
+      -0.0002456988580257103,
+      -0.000223753002828116
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -6.350262142657397e-05,
+    "ci_low": -0.00015082557642507986,
+    "ci_high": 2.6134518804209114e-05,
+    "seed_differences": [
+      9.640597717843127e-05,
+      0.00028280557742943555,
+      -0.0002087712736970114,
+      9.665139859867038e-05,
+      -0.0005846047866423956
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": -4.175305625613721e-05,
+    "ci_low": -0.00013248537374168103,
+    "ci_high": 5.169967490637284e-05,
+    "seed_differences": [
+      -4.710404014499261e-05,
+      0.0005031172025736749,
+      -0.00012876384984207117,
+      0.0003417351726370929,
+      -0.0008777497665043901
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": -9.78058168403535e-05,
+    "ci_low": -0.00020805585725416656,
+    "ci_high": 8.173743117779877e-06,
+    "seed_differences": [
+      5.681371216526865e-05,
+      0.0003315124762072547,
+      -0.00027952661931397065,
+      7.384633333154254e-05,
+      -0.0006716749865918626
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": 1.931580540995997e-05,
+    "ci_low": -8.056757407076953e-05,
+    "ci_high": 0.00011145160219978415,
+    "seed_differences": [
+      3.935746172861554e-05,
+      0.00045521593013461475,
+      -5.444837707929497e-06,
+      2.965102418410889e-05,
+      -0.00042220055128960985
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": -0.00011201785284932837,
+    "ci_low": -0.0002241026345006191,
+    "ci_high": -1.3599932571311191e-06,
+    "seed_differences": [
+      0.00019304675764140973,
+      6.168832594643722e-05,
+      -0.0003413423640691341,
+      0.00018645683828035967,
+      -0.0006599388220457146
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.0012674897654157608,
+    "ci_low": -0.0015489704918648746,
+    "ci_high": -0.0010007573663735393,
+    "seed_differences": [
+      0.0013759980456382686,
+      -0.0013221000689039803,
+      -0.0017819421662578264,
+      -0.0010040867488992754,
+      -0.0036053178886559906
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": 0.0018750356082707174,
+    "ci_low": 0.0014096531958332104,
+    "ci_high": 0.0023631992006275713,
+    "seed_differences": [
+      0.0008859333327188352,
+      0.000715935780989934,
+      0.000891211370552637,
+      0.0034573288923816937,
+      0.0034247686647104884
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.0019743997957662037,
+    "ci_low": -0.002167383413134806,
+    "ci_high": -0.00178794945081695,
+    "seed_differences": [
+      0.0008120754201044736,
+      -0.000796745967409573,
+      -0.00229303449167497,
+      -0.004473873770609014,
+      -0.003120420169241937
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": 9.177733424636058e-05,
+    "ci_low": -6.414509787644244e-05,
+    "ci_high": 0.00023997768534012474,
+    "seed_differences": [
+      -0.0006888700935141791,
+      6.0073844272710966e-05,
+      -0.001212132254938797,
+      -0.0013668987951053644,
+      0.0036667139705174323
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -7.226767679749305e-05,
+    "ci_low": -0.0002013562739726569,
+    "ci_high": 5.103824073665829e-05,
+    "seed_differences": [
+      0.0004293960015973792,
+      -0.00014300182968061576,
+      -0.00021571906566569395,
+      -0.00032863055259264667,
+      -0.00010338293764588809
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -4.3904615731382505e-05,
+    "ci_low": -0.00015539254423265226,
+    "ci_high": 6.205127089936519e-05,
+    "seed_differences": [
+      0.00017352381383477819,
+      0.00021359495166593781,
+      -0.00014359727177326934,
+      0.0007684591234400652,
+      -0.0012315036958244247
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": -9.439729252932086e-05,
+    "ci_low": -0.0002134020446734417,
+    "ci_high": 2.5947047105189308e-05,
+    "seed_differences": [
+      -0.00028230508156768365,
+      0.0006967382705118369,
+      2.4837453389017698e-05,
+      0.0005953907349898449,
+      -0.0015066478399696202
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": -0.00010802287613961088,
+    "ci_low": -0.00023298322523683355,
+    "ci_high": 1.3571539821628592e-05,
+    "seed_differences": [
+      8.111629744973527e-05,
+      0.00032208041483967247,
+      -0.00020466177260267056,
+      0.0006838437847724494,
+      -0.0014224931051572411
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": -3.598335501393715e-05,
+    "ci_low": -0.0001546297311809953,
+    "ci_high": 7.603268731028679e-05,
+    "seed_differences": [
+      5.846913912618916e-05,
+      0.00045262223171203147,
+      2.311890925419905e-05,
+      0.0004713988059937824,
+      -0.001185525861155888
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": 1.229238395940044e-05,
+    "ci_low": -0.0001321711337661378,
+    "ci_high": 0.0001440990875129668,
+    "seed_differences": [
+      0.0003809860049284102,
+      -0.0001339177915538906,
+      -0.00024924895197133654,
+      0.001150134779553964,
+      -0.001086492121160145
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": -2.8063739537924436e-06,
+    "ci_low": -0.0002827685349511325,
+    "ci_high": 0.00025839169836826986,
+    "seed_differences": [
+      0.0015314250116024997,
+      -0.002025472132741389,
+      -0.0010822740607013823,
+      0.004779443269142859,
+      -0.0032171539570715496
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": 0.004276967625972288,
+    "ci_low": 0.003587977789079893,
+    "ci_high": 0.0049329541167539535,
+    "seed_differences": [
+      0.0013666576590611675,
+      0.001807102441089557,
+      -0.001356141002495809,
+      0.0030974015928553937,
+      0.01646981743935113
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.000537577572409799,
+    "ci_low": -0.0007495796656564687,
+    "ci_high": -0.00035752753267081225,
+    "seed_differences": [
+      -0.0005965297196656414,
+      -5.7038115570236085e-05,
+      -0.0013673072265788099,
+      0.0018075023312274893,
+      -0.0024745151314617972
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": 0.0006708831086655192,
+    "ci_low": 0.0005007173660056496,
+    "ci_high": 0.0008267036721949197,
+    "seed_differences": [
+      0.0003255581916492159,
+      2.802595913211343e-05,
+      -0.001178593428526446,
+      -0.0035382082370453583,
+      0.007717633058118071
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_ema",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 2.4830392039933094e-05,
+    "ci_low": -0.0001262087163398804,
+    "ci_high": 0.00018161244221437834,
+    "seed_differences": [
+      9.422444167022677e-05,
+      8.436180570417954e-05,
+      -9.40753277249098e-05,
+      -0.0004258938285544546,
+      0.00046553486910462353
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.000822250118759537,
+    "ci_low": -0.0010478555864967304,
+    "ci_high": -0.0005955899974504674,
+    "seed_differences": [
+      -0.001658946742278524,
+      -0.0007625696305574647,
+      9.171440203997668e-05,
+      -0.0006793885414465493,
+      -0.001102060081555124
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": -0.0008977063817301445,
+    "ci_low": -0.0011228608106141754,
+    "ci_high": -0.000671220108643856,
+    "seed_differences": [
+      -0.0008807150881257324,
+      -0.0016062255327971733,
+      -5.2599757304819185e-05,
+      -0.0013530288236480582,
+      -0.00059596270677494
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": -0.0008186507910406895,
+    "ci_low": -0.0010693336593386345,
+    "ci_high": -0.0005802276703345485,
+    "seed_differences": [
+      -0.001346715813460959,
+      -0.0009827920268378463,
+      0.00037116924718402333,
+      -0.0008012118895176874,
+      -0.0013337034725709783
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": -0.0010967414416646224,
+    "ci_low": -0.0013326758422918315,
+    "ci_high": -0.0008593376113617278,
+    "seed_differences": [
+      -0.000491951377181969,
+      -0.0014229437228294288,
+      -0.0009080457587131343,
+      -0.0006836452512325177,
+      -0.0019771210983660628
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": -0.0005513581235732992,
+    "ci_low": -0.0008474346823403783,
+    "ci_high": -0.00024776464106952226,
+    "seed_differences": [
+      -0.0031381730361926445,
+      0.00011802685799488082,
+      0.0008120197176490412,
+      -0.000553308483589443,
+      4.644326271669341e-06
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.0012569354953689369,
+    "ci_low": -0.001961296273383047,
+    "ci_high": -0.0005670633564514414,
+    "seed_differences": [
+      -0.01917935697880508,
+      0.0038105571044176763,
+      0.007622693869377404,
+      -0.005116528184970125,
+      0.006577956713135442
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": -0.004362601305251606,
+    "ci_low": -0.00551627607828634,
+    "ci_high": -0.0031751834095807467,
+    "seed_differences": [
+      -0.0038856851134811306,
+      -0.008267322466537263,
+      -0.014177779358219844,
+      -0.005215738152732367,
+      0.009733518564712575
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.005444556541493187,
+    "ci_low": -0.006004097051350344,
+    "ci_high": -0.004886766644861236,
+    "seed_differences": [
+      -0.028926937651751687,
+      0.003375302271444125,
+      0.010237248007110594,
+      -0.0080163210926196,
+      -0.003892074241649367
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.002548596314942809,
+    "ci_low": -0.002936798405913551,
+    "ci_high": -0.0021861332844751256,
+    "seed_differences": [
+      -0.005606662824445744,
+      -0.0019231183517913492,
+      0.0073019909897155,
+      -0.005324106390246665,
+      -0.007191084997945785
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.000823729313601965,
+    "ci_low": 0.0005257085154500446,
+    "ci_high": 0.0011439618647016967,
+    "seed_differences": [
+      -0.0016854097976184278,
+      0.0009855210582330933,
+      0.0010602516948986969,
+      5.725736608204151e-05,
+      0.0037010262464144223
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.000910186616349991,
+    "ci_low": -0.0011329616269550378,
+    "ci_high": -0.0006899240501848961,
+    "seed_differences": [
+      -0.0009139357209112312,
+      -0.001087491174757131,
+      -0.0002497828821222812,
+      -0.0011229471747548569,
+      -0.0011767761292044547
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": -0.0008988179248565987,
+    "ci_low": -0.0011449766181276329,
+    "ci_high": -0.0006772169004114658,
+    "seed_differences": [
+      -0.0006196184317394987,
+      -0.0018425472198113294,
+      -0.0004263991389625296,
+      -0.0009291499543452932,
+      -0.0006763748794243426
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": -0.0009325438084727949,
+    "ci_low": -0.0011830150112047376,
+    "ci_high": -0.0006944588875742987,
+    "seed_differences": [
+      -0.0008013733359359444,
+      -0.001292822652498362,
+      -0.0001158514236865986,
+      -0.0011087452119940752,
+      -0.001343926418248994
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": -0.0011232303822433134,
+    "ci_low": -0.0013587831109983818,
+    "ci_high": -0.0008998763653502888,
+    "seed_differences": [
+      -0.0002567076718348461,
+      -0.0015381659318416962,
+      -0.0010450793172142277,
+      -0.0009918925983637024,
+      -0.001784306391962094
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": -0.0006747856583338648,
+    "ci_low": -0.0009594215521397526,
+    "ci_high": -0.0003825972111811495,
+    "seed_differences": [
+      -0.001683726154962903,
+      -0.0004314849399313351,
+      0.00041158209453398276,
+      -0.0012682037139067934,
+      -0.0004020955774022757
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.002123866034079798,
+    "ci_low": -0.0027323210337097292,
+    "ci_high": -0.0015597647307034111,
+    "seed_differences": [
+      -0.010617417082627228,
+      0.0013808346022165807,
+      0.00020843700530749602,
+      -0.004468830641539336,
+      0.0028776459462434966
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": -0.0018427747257232883,
+    "ci_low": -0.002982878857450499,
+    "ci_high": -0.0006525234538217504,
+    "seed_differences": [
+      -0.000635129479505908,
+      -0.009197502717527301,
+      -0.0008325077781015809,
+      -0.004731499715270045,
+      0.006182766061788393
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.00525772677228494,
+    "ci_low": -0.005777982472374549,
+    "ci_high": -0.004777686819725474,
+    "seed_differences": [
+      -0.0175436388085247,
+      0.0006173676615503002,
+      0.0009896743728325607,
+      -0.00408955830704094,
+      -0.006262478780241923
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.0058323785663931815,
+    "ci_low": -0.0062398797233894215,
+    "ci_high": -0.005423420181704973,
+    "seed_differences": [
+      -0.0015221058559778755,
+      -0.002307949865776153,
+      0.007213294748973186,
+      -0.0034974363700678492,
+      -0.029047695489117224
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_fixed",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.0006814885610180072,
+    "ci_low": 0.000377434633042027,
+    "ci_high": 0.0009781488712170138,
+    "seed_differences": [
+      -0.0006477743884427565,
+      0.0002649436504134566,
+      0.0004502575703142447,
+      0.0006640559549264374,
+      0.002675960017878654
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.2418510607177188,
+    "ci_low": -0.2513491786789602,
+    "ci_high": -0.2321761294184052,
+    "seed_differences": [
+      -0.24705828438002314,
+      -0.2577687561782602,
+      -0.2497148727876029,
+      -0.23513858704794377,
+      -0.21957480319476413
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": 0.04754976848084348,
+    "ci_low": 0.04539859167208004,
+    "ci_high": 0.04968107518387381,
+    "seed_differences": [
+      0.03775378161247539,
+      0.055235099193532616,
+      0.04662225162072074,
+      0.045461313700763416,
+      0.052676396276725226
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": -0.26701568442116574,
+    "ci_low": -0.2773657801192845,
+    "ci_high": -0.25624230732973236,
+    "seed_differences": [
+      -0.27136867105091045,
+      -0.2933509619574505,
+      -0.2794559868181389,
+      -0.2513371094414744,
+      -0.2395656928378544
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": -0.2656149933810397,
+    "ci_low": -0.2769849610558263,
+    "ci_high": -0.2539211116125655,
+    "seed_differences": [
+      -0.2650889140306705,
+      -0.2859673313966008,
+      -0.27650052468370356,
+      -0.2639025560271685,
+      -0.23661564076705516
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": -0.19292250435095107,
+    "ci_low": -0.2028530391941166,
+    "ci_high": -0.1834855315527538,
+    "seed_differences": [
+      -0.20471726805848842,
+      -0.19398797518072952,
+      -0.1931881068609662,
+      -0.1901760956751883,
+      -0.18254307597938285
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.14851830524826165,
+    "ci_low": -0.1562289209812943,
+    "ci_high": -0.14118996068384432,
+    "seed_differences": [
+      -0.209769368482898,
+      -0.1285402887108257,
+      -0.15706892304998693,
+      -0.1065944932735172,
+      -0.14061845272408047
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": -0.046144612137663354,
+    "ci_low": -0.055793798633791455,
+    "ci_high": -0.03663528167183732,
+    "seed_differences": [
+      -0.031005933472480884,
+      -0.03245426337823803,
+      -0.0367938596520071,
+      -0.09587463980821141,
+      -0.034594364377379325
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.06635263544328782,
+    "ci_low": -0.07050330855787322,
+    "ci_high": -0.06233366025799704,
+    "seed_differences": [
+      -0.14455541716283896,
+      -0.02424439580732079,
+      -0.06264375217006365,
+      -0.06771915651658987,
+      -0.03260045555962576
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.12584355212288142,
+    "ci_low": -0.13176385327304432,
+    "ci_high": -0.11968180618183975,
+    "seed_differences": [
+      -0.10324503639276172,
+      -0.11666570833548529,
+      -0.1133470025952017,
+      -0.16166289055066613,
+      -0.13429712274029226
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -0.0024868806708358013,
+    "ci_low": -0.005721008582591933,
+    "ci_high": 0.0004948326207192633,
+    "seed_differences": [
+      -0.004731468845598235,
+      -0.004283116164659338,
+      -0.0024626431891817207,
+      -0.0016243761010252124,
+      0.0006672009462855002
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.11742341041746214,
+    "ci_low": -0.12211506397220837,
+    "ci_high": -0.11251821766897957,
+    "seed_differences": [
+      -0.10954487320462122,
+      -0.12203032289859539,
+      -0.13094077763110684,
+      -0.11313045642608296,
+      -0.11147062192690431
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": 0.0029184829803309636,
+    "ci_low": 0.0006776256435929902,
+    "ci_high": 0.0052249368019241325,
+    "seed_differences": [
+      -0.000380504139466088,
+      0.002839513288495032,
+      -0.003034850525970104,
+      0.005578132642115827,
+      0.009590123636480149
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": -0.1330331621098836,
+    "ci_low": -0.1386002039900205,
+    "ci_high": -0.1275488659692407,
+    "seed_differences": [
+      -0.12123139130348157,
+      -0.14213400414393834,
+      -0.15343952751129236,
+      -0.1235930227657678,
+      -0.12476786482493804
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": -0.13825620082616363,
+    "ci_low": -0.14424478822812845,
+    "ci_high": -0.13243038352926603,
+    "seed_differences": [
+      -0.12453945743456368,
+      -0.14565984354759642,
+      -0.15681870979126375,
+      -0.13441201490306182,
+      -0.12985097845433252
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": -0.08098086831633919,
+    "ci_low": -0.08551159774211924,
+    "ci_high": -0.07629491350734567,
+    "seed_differences": [
+      -0.08286377087581845,
+      -0.07829712100425142,
+      -0.08256409559076444,
+      -0.08138633160941929,
+      -0.07979302250144235
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.051224204347691905,
+    "ci_low": 0.04718839266150749,
+    "ci_high": 0.055200128680543484,
+    "seed_differences": [
+      0.004381901250239657,
+      0.06573858156688064,
+      0.04964421586411592,
+      0.09205367208052874,
+      0.04430265097669456
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": -0.04528651979963308,
+    "ci_low": -0.05108523989996704,
+    "ci_high": -0.03913472329744073,
+    "seed_differences": [
+      -0.06550564931287389,
+      -0.1662824640535313,
+      0.05707813805300843,
+      -0.023413454297180832,
+      -0.028309169387587832
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.09727401198159187,
+    "ci_low": 0.09403522650934285,
+    "ci_high": 0.10056664520482113,
+    "seed_differences": [
+      0.03503588836280446,
+      0.12151968847953643,
+      0.10174309147939256,
+      0.11251757396614707,
+      0.11555381762007884
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.053413016700564045,
+    "ci_low": -0.05702739096431809,
+    "ci_high": -0.049789914530137216,
+    "seed_differences": [
+      -0.0475672977269106,
+      -0.0737327525040351,
+      -0.033547232598190216,
+      -0.07936040623939852,
+      -0.03285739443428574
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "adaptive_direct",
+    "reference": "static_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.012521186788831722,
+    "ci_low": 0.009588919130588241,
+    "ci_high": 0.015309978040302706,
+    "seed_differences": [
+      0.008314029782145974,
+      0.0003587347890368483,
+      0.025148722882866847,
+      0.015803952872211837,
+      0.012980493617897111
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.0006095064254350926,
+    "ci_low": -0.0007698607393720634,
+    "ci_high": -0.00044363683267303037,
+    "seed_differences": [
+      -0.0015659230117158185,
+      -0.0009765635168225767,
+      1.034750565320308e-06,
+      -0.0006615657248805488,
+      0.00015548537567816015
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": 0.0005034667690056077,
+    "ci_low": 0.0003061854326698047,
+    "ci_high": 0.0007026974098922518,
+    "seed_differences": [
+      -0.0004767105349727409,
+      0.00013104803995236258,
+      0.0007844809199138295,
+      -0.00011056394510813874,
+      0.0021890793652427263
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": -0.000636509851628965,
+    "ci_low": -0.0008141766028468393,
+    "ci_high": -0.0004460946211106262,
+    "seed_differences": [
+      -0.0020067347680935215,
+      -0.0010258205241367563,
+      -9.506800480691723e-05,
+      -0.0005683487833155925,
+      0.0005134228222079622
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": -0.0005045572748721184,
+    "ci_low": -0.0006928404145492997,
+    "ci_high": -0.0003147022621493211,
+    "seed_differences": [
+      -0.0015534025980286346,
+      -0.0008447102037577737,
+      -0.00029003676017486904,
+      -0.0004396552238620518,
+      0.0006050184114627371
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": -0.0006874521498041947,
+    "ci_low": -0.0008779795038019153,
+    "ci_high": -0.00047748358105242043,
+    "seed_differences": [
+      -0.001137631669025299,
+      -0.0010591598225732001,
+      0.00038820901667774706,
+      -0.0009766931674640023,
+      -0.0006519851066362188
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.0012341466132008876,
+    "ci_low": 0.0008787793237376332,
+    "ci_high": 0.0015969805351293948,
+    "seed_differences": [
+      0.00021931247567444416,
+      0.0014570348480903283,
+      0.0035905786538660725,
+      0.0004222228688979521,
+      0.0004815842194756427
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": -0.0009913220787384682,
+    "ci_low": -0.0017454331900945475,
+    "ci_high": -0.0002520542237179679,
+    "seed_differences": [
+      -0.005453476303731601,
+      -0.0008193120802916273,
+      0.0009450930732617546,
+      -0.002745702725660636,
+      0.0031167876427297685
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.0024153571038320674,
+    "ci_low": 0.002042621492034378,
+    "ci_high": 0.0027844059353120012,
+    "seed_differences": [
+      0.004478268934767058,
+      0.001123056432383964,
+      0.005025651683530108,
+      0.0008205573399375514,
+      0.0006292511285416573
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.0027520154673296203,
+    "ci_low": -0.003093060136351855,
+    "ci_high": -0.0024208810272183297,
+    "seed_differences": [
+      -0.001290935016221825,
+      0.0008473893605508085,
+      -0.016671941011477107,
+      0.0025441353125651893,
+      0.0008112740179348311
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.0003118082138841344,
+    "ci_low": 9.347902055391925e-05,
+    "ci_high": 0.0005398958838381607,
+    "seed_differences": [
+      0.0003224182713239856,
+      -0.00026419388187527335,
+      0.00021160451716332955,
+      -0.0001753737294991672,
+      0.0014645858923077971
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.0004282945759868999,
+    "ci_low": -0.0005982844043568306,
+    "ci_high": -0.000265514276829142,
+    "seed_differences": [
+      -0.001176277424425097,
+      -0.00010308322811944464,
+      -0.0002164394079181311,
+      -0.00010621739284224794,
+      -0.0005394554266295787
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": 0.0005559655404385175,
+    "ci_low": 0.000353342519622306,
+    "ci_high": 0.0007463998288031354,
+    "seed_differences": [
+      0.00021114506003602323,
+      0.0005050740450462172,
+      0.000667660306849171,
+      3.7952414559728917e-06,
+      0.001392153048805203
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": -0.0005139836830814271,
+    "ci_low": -0.0007130706110283371,
+    "ci_high": -0.00030669636929327485,
+    "seed_differences": [
+      -0.0016750899056484387,
+      -0.00014529947050246782,
+      -0.00027129633732903935,
+      -0.00013675313081685335,
+      -0.0003414795711103371
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": -0.0004041622134980582,
+    "ci_low": -0.0005898370220845758,
+    "ci_high": -0.0002155621974514847,
+    "seed_differences": [
+      -0.001234283034905741,
+      2.042355639160134e-05,
+      -0.0004591828904292343,
+      -0.00018793211347809994,
+      -0.00015983658506881705
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": -0.00036673783138121415,
+    "ci_low": -0.00057423208917586,
+    "ci_high": -0.0001551251203240082,
+    "seed_differences": [
+      -0.000619459332721111,
+      -0.00018437377024746752,
+      8.116100400388024e-05,
+      6.033065768209524e-06,
+      -0.0011170501237095817
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.0013391867320671062,
+    "ci_low": 0.0009835616711104576,
+    "ci_high": 0.0017073008525393188,
+    "seed_differences": [
+      0.00047259519104746265,
+      0.0002498074100453489,
+      0.0025195366816383223,
+      0.002781866504748952,
+      0.0006721278728554454
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": -0.004205001133487896,
+    "ci_low": -0.005293885969664838,
+    "ci_high": -0.0032132685450328245,
+    "seed_differences": [
+      -0.023123861539316046,
+      -0.006270964238989162,
+      -0.0011076845162393697,
+      -0.0007520619788806593,
+      0.01022956660598576
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.003283069768958126,
+    "ci_low": 0.0029332383135161747,
+    "ci_high": 0.0036425181046388943,
+    "seed_differences": [
+      0.005960174318481348,
+      -0.002491779197340662,
+      0.005595206236427438,
+      0.0030687494917881015,
+      0.004282997995434404
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.0011932144170655932,
+    "ci_low": -0.0014618443489794004,
+    "ci_high": -0.0009115892207454501,
+    "seed_differences": [
+      -0.0006878404591379413,
+      0.0010114756121205068,
+      -0.00792655620792205,
+      0.00033581204571321794,
+      0.0013010369238983025
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_response_ema",
+    "reference": "attention_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.0007312020404979877,
+    "ci_low": 0.0004962980514578895,
+    "ci_high": 0.0009676094904471249,
+    "seed_differences": [
+      0.0010352108147091022,
+      0.000740528805840623,
+      0.0001316271038849526,
+      0.00037827847672571854,
+      0.0013703650013295425
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.010114295814811164,
+    "ci_low": -0.01204752802519226,
+    "ci_high": -0.00823626312062803,
+    "seed_differences": [
+      -0.010273629515843544,
+      -0.02316620101136044,
+      -0.006179445346616938,
+      0.004658027522654418,
+      -0.015610230722889315
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": 0.002672519800249055,
+    "ci_low": 0.0007617161049898238,
+    "ci_high": 0.004609386406582522,
+    "seed_differences": [
+      0.005576638913394111,
+      -0.019428572169850465,
+      0.019429366291258025,
+      0.02544791340470188,
+      -0.01766274743825828
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": -0.019720576967833855,
+    "ci_low": -0.021837602844803412,
+    "ci_high": -0.017664808897072583,
+    "seed_differences": [
+      -0.019620852409985276,
+      -0.03610369971880628,
+      -0.014710318620463127,
+      0.0009070315247722257,
+      -0.029075045614686823
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": -0.011899995832594584,
+    "ci_low": -0.01390576455638711,
+    "ci_high": -0.00996888282191609,
+    "seed_differences": [
+      -0.011629814727013866,
+      -0.022365720410247106,
+      -0.005852336391064593,
+      0.0008919127502989188,
+      -0.020544020384946272
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": 0.001277685355994946,
+    "ci_low": -0.0012779527798867307,
+    "ci_high": 0.0039787055761881145,
+    "seed_differences": [
+      0.00042977858946851135,
+      -0.01102918290502794,
+      0.002024318971676905,
+      0.012175138292892112,
+      0.002788373830965145
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.0463488894456933,
+    "ci_low": -0.052288639981395914,
+    "ci_high": -0.040453234596696114,
+    "seed_differences": [
+      -0.08477453495562305,
+      -0.1366744858683119,
+      0.023273322444338555,
+      0.06683837494529074,
+      -0.10040712379416081
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": -0.03270014046194194,
+    "ci_low": -0.03833779023272721,
+    "ci_high": -0.02728107810031234,
+    "seed_differences": [
+      0.013737703975982181,
+      0.03351682016061019,
+      -0.14108430665023433,
+      -0.01765257554547062,
+      -0.05201834425059709
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.05313550219181499,
+    "ci_low": -0.05776967161785158,
+    "ci_high": -0.04826120392333448,
+    "seed_differences": [
+      -0.07692679673097774,
+      -0.1771147048870165,
+      0.043210331414764214,
+      0.12922757460278447,
+      -0.18407391535862938
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.010216773880582723,
+    "ci_low": -0.012391615798625511,
+    "ci_high": -0.008200300858170268,
+    "seed_differences": [
+      -0.005069411073267496,
+      -0.010748050171088255,
+      0.018467499634860572,
+      -0.006901970057333227,
+      -0.04683193773608521
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -0.010967609914035292,
+    "ci_low": -0.01350193666733605,
+    "ci_high": -0.008527724808077793,
+    "seed_differences": [
+      -0.006755623389560251,
+      -0.01170892791009875,
+      -0.017583641304926123,
+      -0.005209650806831172,
+      -0.013580206158760166
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": -0.01513467880164702,
+    "ci_low": -0.016997945655300557,
+    "ci_high": -0.013298757245761633,
+    "seed_differences": [
+      -0.011559990673759037,
+      -0.027859076231797276,
+      -0.009453030248583663,
+      -0.005527613183092841,
+      -0.021273683671002276
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": -0.0018018886971264934,
+    "ci_low": -0.0038184693238953378,
+    "ci_high": 0.00038846722143461823,
+    "seed_differences": [
+      0.0008695582657337557,
+      -0.024705702491603157,
+      0.017527960623598487,
+      0.016452750431768734,
+      -0.019154010315130292
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": -0.024864735714978905,
+    "ci_low": -0.027020596983412967,
+    "ci_high": -0.02262657838917323,
+    "seed_differences": [
+      -0.02097014920693403,
+      -0.041142474695988196,
+      -0.017867892420246348,
+      -0.008882494889786985,
+      -0.03546066736193895
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": -0.016422326999394193,
+    "ci_low": -0.018463089726434807,
+    "ci_high": -0.014443197234127868,
+    "seed_differences": [
+      -0.012354882655668996,
+      -0.027904663078697,
+      -0.009239345185132298,
+      -0.006414652928815238,
+      -0.026198091148657433
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": -0.004116973690567962,
+    "ci_low": -0.006603989504759707,
+    "ci_high": -0.0017146636516049355,
+    "seed_differences": [
+      -0.0013549401586740893,
+      -0.014530090920706621,
+      -0.0012518531403723496,
+      -0.0012856917306763001,
+      -0.002162292502410447
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": -0.07279062871488903,
+    "ci_low": -0.0791193224741447,
+    "ci_high": -0.06664760276132238,
+    "seed_differences": [
+      -0.11348922230550493,
+      -0.15256688904569154,
+      0.008063793646809179,
+      0.004057907096655222,
+      -0.11001873296671308
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": 0.000498555176446723,
+    "ci_low": -0.004854010107249809,
+    "ci_high": 0.005586388347259532,
+    "seed_differences": [
+      0.06337290565209706,
+      0.018181417190010978,
+      -0.08746660714404961,
+      -0.012494724447361112,
+      0.02089978463153628
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": -0.09869053126281921,
+    "ci_low": -0.10349319616303196,
+    "ci_high": -0.09418361371687249,
+    "seed_differences": [
+      -0.14654007696164284,
+      -0.21289565994387666,
+      0.028996414210976623,
+      0.02516956554773041,
+      -0.1881828991672836
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": -0.02030514449343745,
+    "ci_low": -0.02240439153083746,
+    "ci_high": -0.018216255427678508,
+    "seed_differences": [
+      -0.00250744361375215,
+      -0.013168497539697042,
+      0.017661992972866046,
+      -0.03047033407278677,
+      -0.07304144021381737
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "attention_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": -0.012204416173575577,
+    "ci_low": -0.014535184209155021,
+    "ci_high": -0.009717067968278691,
+    "seed_differences": [
+      -0.007055969245248619,
+      -0.01435738568880355,
+      -0.017014557785698346,
+      -0.011225282572138695,
+      -0.011368885575988677
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "primary_adaptation",
+    "mean_nll_difference": 0.18088979684403983,
+    "ci_low": 0.1745328034573929,
+    "ci_high": 0.18773203774140493,
+    "seed_differences": [
+      0.20082136603493872,
+      0.1649244942663105,
+      0.18015178604872228,
+      0.1935101017435336,
+      0.16504123612669402
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "stable",
+    "mean_nll_difference": 0.13421236250754082,
+    "ci_low": 0.12812365601986733,
+    "ci_high": 0.14039289712020253,
+    "seed_differences": [
+      0.15532378697868482,
+      0.10813440713917621,
+      0.13639338063663553,
+      0.15167435381022693,
+      0.11953588397298062
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "abrupt",
+    "mean_nll_difference": 0.17051883642862248,
+    "ci_low": 0.16282748535617364,
+    "ci_high": 0.1785886333793934,
+    "seed_differences": [
+      0.18924313253785452,
+      0.15393346909165243,
+      0.17083475647779417,
+      0.1838195884224218,
+      0.15476323561338953
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "gradual",
+    "mean_nll_difference": 0.1717254851002037,
+    "ci_low": 0.16450794242879258,
+    "ci_high": 0.17935893890130275,
+    "seed_differences": [
+      0.18813257073841094,
+      0.15611932124072686,
+      0.17222938329985354,
+      0.18457246007245226,
+      0.15757369014957484
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "reversal",
+    "mean_nll_difference": 0.2004250690032933,
+    "ci_low": 0.19266770544737266,
+    "ci_high": 0.2081993376000174,
+    "seed_differences": [
+      0.22508839482855067,
+      0.18472069246655226,
+      0.1973912183685191,
+      0.21213825673572678,
+      0.18278678261711767
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.13535696745085052,
+    "ci_low": 0.12835563036858325,
+    "ci_high": 0.1426692402319021,
+    "seed_differences": [
+      0.20470944039624583,
+      0.0813522971208934,
+      0.1510838137194933,
+      0.1310263191569626,
+      0.10861296686065741
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "news_shift",
+    "mean_nll_difference": 0.5715856482590091,
+    "ci_low": 0.5508856026817306,
+    "ci_high": 0.5938142179135532,
+    "seed_differences": [
+      0.6731647347035962,
+      0.5463338179770836,
+      0.41918202458222087,
+      0.7505105405150354,
+      0.46873712351710983
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.06924706255293023,
+    "ci_low": 0.06197436395107874,
+    "ci_high": 0.07595028028375696,
+    "seed_differences": [
+      0.1634601530499715,
+      -0.0067590895620442785,
+      0.06493504179955345,
+      0.12766222189756807,
+      -0.0030630144203976405
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "weak_excitation",
+    "mean_nll_difference": 0.07138110487618199,
+    "ci_low": 0.06633977831609993,
+    "ci_high": 0.07638528421332111,
+    "seed_differences": [
+      0.08485127253220884,
+      0.07629441734435766,
+      0.06756143469725097,
+      0.08421693251457986,
+      0.04398146729251261
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "native",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.1449218529262305,
+    "ci_low": 0.13686024279241954,
+    "ci_high": 0.15271240997711802,
+    "seed_differences": [
+      0.1653467806699006,
+      0.11237329929598645,
+      0.14964214300407602,
+      0.15832826224575103,
+      0.1389187794154384
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "primary_adaptation",
+    "mean_nll_difference": 0.17598365377726724,
+    "ci_low": 0.16940758823257013,
+    "ci_high": 0.18261562234498777,
+    "seed_differences": [
+      0.19021986362396548,
+      0.16481328998083689,
+      0.17310299253174719,
+      0.18717965968855044,
+      0.16460246306123616
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "stable",
+    "mean_nll_difference": 0.13308544581996692,
+    "ci_low": 0.1264715528077769,
+    "ci_high": 0.13963681369112121,
+    "seed_differences": [
+      0.14689561375752055,
+      0.10784324704609703,
+      0.13835949325824115,
+      0.14858609627187525,
+      0.12374277876610076
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "abrupt",
+    "mean_nll_difference": 0.16643531974474923,
+    "ci_low": 0.15903325635038865,
+    "ci_high": 0.17419202293678532,
+    "seed_differences": [
+      0.17915809166992255,
+      0.15374383087263793,
+      0.16484712708158666,
+      0.17767412639119123,
+      0.1567534227084078
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "gradual",
+    "mean_nll_difference": 0.16778255222298916,
+    "ci_low": 0.15989354093269129,
+    "ci_high": 0.17530827224701542,
+    "seed_differences": [
+      0.1797488842122003,
+      0.15442517062386527,
+      0.16607894922592945,
+      0.1797556126518257,
+      0.15890414440112507
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "reversal",
+    "mean_nll_difference": 0.19373308936406333,
+    "ci_low": 0.18604090463516612,
+    "ci_high": 0.20182430883467914,
+    "seed_differences": [
+      0.21175261498977355,
+      0.18627086844600746,
+      0.18838290128772545,
+      0.20410924002263442,
+      0.17814982207417568
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "fast_cycle",
+    "mean_nll_difference": 0.10745250404794766,
+    "ci_low": 0.09972635907195751,
+    "ci_high": 0.11494230361461719,
+    "seed_differences": [
+      0.16248044001523623,
+      0.08341051592510193,
+      0.11962034447073865,
+      0.07967771923731404,
+      0.09207350059134749
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "news_shift",
+    "mean_nll_difference": 0.5634562311735654,
+    "ci_low": 0.5449472000040374,
+    "ci_high": 0.5815750583079667,
+    "seed_differences": [
+      0.7066756503183667,
+      0.522787512910982,
+      0.485276527765624,
+      0.6633649782921841,
+      0.43917648658066966
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "noise_shift",
+    "mean_nll_difference": 0.03541276386847543,
+    "ci_low": 0.0284068396042437,
+    "ci_high": 0.0421327411462627,
+    "seed_differences": [
+      0.09509007992043342,
+      -0.011007969097956897,
+      0.04888664568481843,
+      0.04144077004720452,
+      0.0026542927878776554
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "weak_excitation",
+    "mean_nll_difference": 0.05901013638938257,
+    "ci_low": 0.05390745989470066,
+    "ci_high": 0.0639200786306029,
+    "seed_differences": [
+      0.08983410018692892,
+      0.073805072991104,
+      0.06130053509980632,
+      0.0648426236322368,
+      0.0052683500368368545
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  },
+  {
+    "candidate": "prefix_direct",
+    "reference": "adaptive_direct",
+    "head": "repaired",
+    "world": "cubic_misspecification",
+    "mean_nll_difference": 0.14395603920572958,
+    "ci_low": 0.13571408569059423,
+    "ci_high": 0.15245931385172307,
+    "seed_differences": [
+      0.15631514631872434,
+      0.11614188359555308,
+      0.14991752955275978,
+      0.15812796755925534,
+      0.13927766900235536
+    ],
+    "interpretation": "negative favors candidate; episode bootstrap conditional on these fitted seeds"
+  }
+]

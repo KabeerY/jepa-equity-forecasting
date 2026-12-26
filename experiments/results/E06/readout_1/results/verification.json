@@ -1,0 +1,11 @@
+{
+  "checkpoints_replayed": 60,
+  "score_rows_verified": 675,
+  "max_forecast_error": 0.0,
+  "max_score_error": 0.0,
+  "max_training_normalization_error": 0.0,
+  "protocol_and_source_hashes_match": true,
+  "baseline_rows_verified": 75,
+  "all_seeds_and_arms_retained": true,
+  "audit_source_sha256": "2699d62d626a8ab094a58874960b2bf048794d24ccbd5f52b94e7d809b229707"
+}

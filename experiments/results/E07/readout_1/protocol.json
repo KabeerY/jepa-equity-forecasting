@@ -1,0 +1,70 @@
+{
+  "name": "sequential_adaptation_v1",
+  "date": "2026-10-04",
+  "status": "specified before full fitting; synthetic exploratory continuation",
+  "question": "Does future predictive embedding improve a sequentially adaptive response state beyond matched direct supervision, fixed response targets, full-prefix re-encoding and Bayesian change-point regression?",
+  "seeds": [20261041, 20261042, 20261043, 20261044, 20261045],
+  "length": 64,
+  "burn_in": 8,
+  "train_episodes": 4096,
+  "test_episodes": 512,
+  "state_width": 12,
+  "steps": 1600,
+  "repair_steps": 600,
+  "batch_size": 64,
+  "repair_batch_size": 2048,
+  "learning_rate": 0.002,
+  "auxiliary_weight": 0.1,
+  "variance_weight": 0.005,
+  "variance_floor": 0.2,
+  "ema_decay": 0.99,
+  "student_df": 8,
+  "threads": 1,
+  "future_packet_length": 8,
+  "origins": [7, 15, 23, 31, 39, 47, 55],
+  "arms": ["static_direct", "adaptive_direct", "adaptive_ema", "adaptive_response_ema", "adaptive_fixed", "prefix_direct", "attention_direct", "attention_response_ema"],
+  "pre_fit_amendment": "User requested a wider AI-method view before any fitting. Add a one-layer causal attention encoder, direct and response-EMA arms, with the same observation contract and 12-dimensional readout. Report its full-context memory and parameter count; it is not a 12-coordinate recurrent memory. No results had been inspected when this amendment was made.",
+  "observation_contract": {
+    "episode": "Independent synthetic entity history; not a market day or identified investor.",
+    "time": "At index t, observe new U_t, issue conditional forecast of Y_t using only completed pairs before t, then assimilate Y_t and N_t. Future U, Y, N never enter that issued forecast.",
+    "state": "GRU with 12 hidden coordinates; its entire recurrent memory is the reported state. No unreported larger recurrent state. Prefix MLP re-encodes every completed prefix, padded and masked to 64; it is a capacity-reported information-rescue comparator, not a matched-backbone claim.",
+    "features": "Completed tokens (U,Y,N), with training-only normalization. N is a persistent irrelevant episode signal plus small noise.",
+    "law": "Y_t = theta_t dot [1,U_t,(U_t^2-1)/sqrt(2)] + sigma_t epsilon_t. Initial and replacement theta independently Normal with scales [0.35,0.8,0.25]; sigma Uniform(0.3,0.7). Hidden theta and sigma are diagnostic-only.",
+    "forecast": "Student-t(df=8). Location is three learned response coefficients times the declared basis; scale squared is a positive learned weighted sum of squared basis values. This favors a known quadratic family and is not discovery of arbitrary financial mechanisms.",
+    "training_laws": "Adaptive arms use an equal mixture of stable, one abrupt change, and a 16-observation gradual transition. Change starts vary within the episode. Static control receives matched base draws with constant theta. All adaptive objectives receive identical samples and all next-response labels.",
+    "normalization": "Means and standard deviations fitted on adaptive training tokens only and shared by all arms within seed. No test fitting.",
+    "targets": "EMA teacher is a stopped-gradient moving copy of the same GRU, reset on each disjoint future eight-token packet. Response EMA zeros the normalized nuisance channel in teacher input; that exclusion uses declared synthetic knowledge, not an inferred market fact. Fixed targets are observable ridge response coefficients and log residual variance in the same packet. Every packet outcome is also included in direct proper-score training.",
+    "teacher_boundary": "Teachers are training-only. The future packet begins after the represented origin. Hidden generator coefficients never train any neural objective. No causal or strategic real-market claim is implied."
+  },
+  "evaluation_worlds": ["stable", "abrupt", "gradual", "reversal", "fast_cycle", "news_shift", "noise_shift", "weak_excitation", "cubic_misspecification"],
+  "worlds": {
+    "stable": "Constant response, unchanged observation law.",
+    "abrupt": "Independent replacement response at t=32.",
+    "gradual": "Linear transition from t=24 over 16 observations.",
+    "reversal": "Response A to B at t=20 and back to A at t=40; two-change recurrence unseen in training.",
+    "fast_cycle": "Sinusoidal interpolation/extrapolation of responses with period 24; unseen change pattern.",
+    "news_shift": "Response unchanged; U becomes 1.2+1.8*Normal from t=32.",
+    "noise_shift": "Response unchanged; observation noise scale multiplied by 2.5 from t=32.",
+    "weak_excitation": "Response unchanged; U scale 0.08 for the first 40 observations, then 1. Parameters may be poorly identified from history.",
+    "cubic_misspecification": "Constant quadratic response plus unmodeled random signed 0.2*(U^3-3U); outside every forecast head's stipulated family."
+  },
+  "baselines": {
+    "family": "Normal-inverse-gamma quadratic regression; prior mean zero, covariance diag(1,1,0.5), shape 3, scale 0.5. Fixed disclosed priors, not true test-parameter access.",
+    "variants": ["full_history", "recent_8", "recent_16", "discount_0.9", "bocpd"],
+    "bocpd": "Run-length mixture with constant per-step reset hazard 1/32; exact Student-t mixture log score and numerically inverted mixture quantiles. Programmed abrupt-change prior is misspecified for gradual/cyclic worlds.",
+    "selection": "All baseline variants reported; no selection using evaluation scores. Bayesian recursion is established prior art, not a claimed invention."
+  },
+  "evaluation": {
+    "primary": "Paired adaptive_response_ema minus adaptive_direct negative log score, averaged equally over abrupt, gradual and reversal worlds, all t>=8. Negative means EMA better. Show per-world and per-seed results as well.",
+    "secondary": "Unmasked EMA and fixed targets; adaptation versus static training; information-rescue prefix model; mean squared error, 80% interval coverage/width, oracle-mean error for diagnosis, post-change time profiles.",
+    "head_repair": "Freeze every encoder and fit the same fresh 12->32->6 head for 600 steps, using the same adaptive training observations and all matured next-response labels. Static-trained states also receive this head repair; label it so adaptation via decoder is visible.",
+    "uncertainty": "Independent episodes are replication units; time steps within an episode are dependent. Report paired episode bootstrap conditional on the five trained seeds, and all seed means/ranges. These are synthetic—not market or training-algorithm population—intervals.",
+    "selection": "Last-step checkpoints; no test-based model/weight changes; every seed/condition retained. Smoke checks precede full runs and use separate seeds/output directories.",
+    "attribution": "A response-mask gain needs comparison with the fixed response target and equally informed direct model; no general JEPA claim. A gain removed by head repair is not evidence of uniquely retained state information. Unseen-pattern success in this generator is not real-market transfer.",
+    "checks": "Causality under future-token replacement; teacher stop-gradient and exact EMA update; shared adaptive initialization/minibatches; normalizer excludes evaluation; hidden-parameter deletion leaves train inputs unchanged; Student-t score matches SciPy; BOCPD hazard zero equals full-history Bayes; every checkpoint replays forecasts/scores."
+  },
+  "references": [
+    "https://arxiv.org/abs/0710.3742",
+    "https://proceedings.mlr.press/v206/bishop23a.html"
+  ]
+}

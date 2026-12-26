@@ -1,0 +1,684 @@
+{
+  "comparisons": {
+    "126": {
+      "M_k1_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.0013256021045608025,
+            0.00150135912090451
+          ],
+          "CI97_5": [
+            -0.001477317052382862,
+            0.0016288920290945723
+          ],
+          "point": 0.0009098500553286204,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "M_k1_Gaussian",
+        "control_score": 1.1586242741315607,
+        "relative_gain": {
+          "CI95": [
+            -0.0011108545781687617,
+            0.0013576381947621276
+          ],
+          "CI97_5": [
+            -0.0012292076211347235,
+            0.0014770127779156286
+          ],
+          "point": 0.000785284820664225,
+          "units": "fraction of control score"
+        }
+      },
+      "O_k0_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.001075302442926318,
+            0.003252249234861981
+          ],
+          "CI97_5": [
+            -0.0012734757059964714,
+            0.003400391169178381
+          ],
+          "point": 0.0022249187766303358,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "O_k0",
+        "candidate_score": 1.193886360773263,
+        "control": "O_k0_Gaussian",
+        "control_score": 1.1961112795498934,
+        "relative_gain": {
+          "CI95": [
+            -0.0008619118187327913,
+            0.0028675113716948087
+          ],
+          "CI97_5": [
+            -0.001018169951594239,
+            0.003017130470233601
+          ],
+          "point": 0.0018601269084826215,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            0.001986820807261752,
+            0.015552269446163901
+          ],
+          "CI97_5": [
+            0.0016504609426872235,
+            0.016149754970876926
+          ],
+          "point": 0.003098649543859855,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "PCA_SOURCE",
+        "control_score": 1.160813073620092,
+        "relative_gain": {
+          "CI95": [
+            0.0016809908183172406,
+            0.013658114347572605
+          ],
+          "CI97_5": [
+            0.001393175810284518,
+            0.014334236873255895
+          ],
+          "point": 0.002669378571173789,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_original": {
+        "absolute_gain": {
+          "CI95": [
+            0.013774915014229977,
+            0.04466666536643682
+          ],
+          "CI97_5": [
+            0.01312106169176333,
+            0.0457209710731127
+          ],
+          "point": 0.036047246533501776,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "JEPA_ORIGINAL",
+        "control_score": 1.1937616706097338,
+        "relative_gain": {
+          "CI95": [
+            0.012238129081549724,
+            0.03585696417548689
+          ],
+          "CI97_5": [
+            0.011644561852602518,
+            0.0367016104823079
+          ],
+          "point": 0.030196351098364584,
+          "units": "fraction of control score"
+        }
+      },
+      "mean_at_fixed_scale": {
+        "CI95": [
+          0.014794459357593293,
+          0.04597103962202131
+        ],
+        "CI97_5": [
+          0.014105698096976937,
+          0.04709610113239155
+        ],
+        "point": 0.03728259859212124,
+        "units": "normalized CRPS units"
+      },
+      "scale_after_mean": {
+        "CI95": [
+          -0.002196165961716595,
+          -0.0003092236661021819
+        ],
+        "CI97_5": [
+          -0.002356085089192714,
+          -0.00024849324162342436
+        ],
+        "point": -0.001110661895090237,
+        "units": "normalized CRPS units"
+      },
+      "source_and_original_center_scale": {
+        "CI95": [
+          -0.00012487839423390158,
+          2.1881873170093158e-05
+        ],
+        "CI97_5": [
+          -0.0001252749952231902,
+          2.2015994660484756e-05
+        ],
+        "point": -0.00012469016352922857,
+        "units": "normalized CRPS units"
+      }
+    },
+    "21": {
+      "M_k1_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.001738797091868044,
+            0.0027252805695802576
+          ],
+          "CI97_5": [
+            -0.002073180852793649,
+            0.0030763500696552267
+          ],
+          "point": 0.0009098500553286204,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "M_k1_Gaussian",
+        "control_score": 1.1586242741315607,
+        "relative_gain": {
+          "CI95": [
+            -0.0014434158882672724,
+            0.002389710652654137
+          ],
+          "CI97_5": [
+            -0.0017145954033502759,
+            0.00277471642914617
+          ],
+          "point": 0.000785284820664225,
+          "units": "fraction of control score"
+        }
+      },
+      "O_k0_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.0008376852755106023,
+            0.004293973780640314
+          ],
+          "CI97_5": [
+            -0.0011788080458268512,
+            0.004794330873820888
+          ],
+          "point": 0.0022249187766303358,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "O_k0",
+        "candidate_score": 1.193886360773263,
+        "control": "O_k0_Gaussian",
+        "control_score": 1.1961112795498934,
+        "relative_gain": {
+          "CI95": [
+            -0.000665695376443669,
+            0.0036921255225369058
+          ],
+          "CI97_5": [
+            -0.0009614192637038218,
+            0.004113518080531473
+          ],
+          "point": 0.0018601269084826215,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            -0.009212718542077619,
+            0.01408297485886353
+          ],
+          "CI97_5": [
+            -0.011124931886132816,
+            0.015471209045367968
+          ],
+          "point": 0.003098649543859855,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "PCA_SOURCE",
+        "control_score": 1.160813073620092,
+        "relative_gain": {
+          "CI95": [
+            -0.0076676462965332105,
+            0.012229666944749184
+          ],
+          "CI97_5": [
+            -0.009343580909576425,
+            0.013515110502228006
+          ],
+          "point": 0.002669378571173789,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_original": {
+        "absolute_gain": {
+          "CI95": [
+            0.018557602663650134,
+            0.05523164287049458
+          ],
+          "CI97_5": [
+            0.016497458963135182,
+            0.058294919562358674
+          ],
+          "point": 0.036047246533501776,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "JEPA_ORIGINAL",
+        "control_score": 1.1937616706097338,
+        "relative_gain": {
+          "CI95": [
+            0.015986237066228603,
+            0.04407449056462291
+          ],
+          "CI97_5": [
+            0.014403913868457793,
+            0.04586640593807513
+          ],
+          "point": 0.030196351098364584,
+          "units": "fraction of control score"
+        }
+      },
+      "mean_at_fixed_scale": {
+        "CI95": [
+          0.0199350219066572,
+          0.05657262538131487
+        ],
+        "CI97_5": [
+          0.017538263688459035,
+          0.059562814955666586
+        ],
+        "point": 0.03728259859212124,
+        "units": "normalized CRPS units"
+      },
+      "scale_after_mean": {
+        "CI95": [
+          -0.002505856900193537,
+          9.293018704833975e-05
+        ],
+        "CI97_5": [
+          -0.002672667936142703,
+          0.00024830397930787883
+        ],
+        "point": -0.001110661895090237,
+        "units": "normalized CRPS units"
+      },
+      "source_and_original_center_scale": {
+        "CI95": [
+          -0.00017070681764610462,
+          3.08853052356061e-05
+        ],
+        "CI97_5": [
+          -0.00023171606394252475,
+          4.010487778856317e-05
+        ],
+        "point": -0.00012469016352922857,
+        "units": "normalized CRPS units"
+      }
+    },
+    "63": {
+      "M_k1_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.002257151937268875,
+            0.0023532374830797153
+          ],
+          "CI97_5": [
+            -0.002589321088513363,
+            0.0026426071030484226
+          ],
+          "point": 0.0009098500553286204,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "M_k1_Gaussian",
+        "control_score": 1.1586242741315607,
+        "relative_gain": {
+          "CI95": [
+            -0.0018640405440519324,
+            0.0021245712645199563
+          ],
+          "CI97_5": [
+            -0.0021416208972951656,
+            0.002356320882190425
+          ],
+          "point": 0.000785284820664225,
+          "units": "fraction of control score"
+        }
+      },
+      "O_k0_mixture_vs_Gaussian": {
+        "absolute_gain": {
+          "CI95": [
+            -0.0017648269702984331,
+            0.004007902809345535
+          ],
+          "CI97_5": [
+            -0.0021640629680610116,
+            0.0044001819558641365
+          ],
+          "point": 0.0022249187766303358,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "O_k0",
+        "candidate_score": 1.193886360773263,
+        "control": "O_k0_Gaussian",
+        "control_score": 1.1961112795498934,
+        "relative_gain": {
+          "CI95": [
+            -0.0013818448355811055,
+            0.0035241979862972927
+          ],
+          "CI97_5": [
+            -0.0016818207698122447,
+            0.003892177914625833
+          ],
+          "point": 0.0018601269084826215,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            -0.006182637162974858,
+            0.017452771331899913
+          ],
+          "CI97_5": [
+            -0.008369053561861475,
+            0.01897588291825422
+          ],
+          "point": 0.003098649543859855,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "PCA_SOURCE",
+        "control_score": 1.160813073620092,
+        "relative_gain": {
+          "CI95": [
+            -0.005105170098442584,
+            0.015492635326691814
+          ],
+          "CI97_5": [
+            -0.006983436129282245,
+            0.016658489652230973
+          ],
+          "point": 0.002669378571173789,
+          "units": "fraction of control score"
+        }
+      },
+      "combined_vs_original": {
+        "absolute_gain": {
+          "CI95": [
+            0.010198387020887534,
+            0.05318587580375306
+          ],
+          "CI97_5": [
+            0.007964661742122178,
+            0.05588163119491809
+          ],
+          "point": 0.036047246533501776,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "M_k1",
+        "candidate_score": 1.157714424076232,
+        "control": "JEPA_ORIGINAL",
+        "control_score": 1.1937616706097338,
+        "relative_gain": {
+          "CI95": [
+            0.0091651784795941,
+            0.04152992254234283
+          ],
+          "CI97_5": [
+            0.007160549673632219,
+            0.043442105236140324
+          ],
+          "point": 0.030196351098364584,
+          "units": "fraction of control score"
+        }
+      },
+      "mean_at_fixed_scale": {
+        "CI95": [
+          0.01126491380828964,
+          0.05422168009434649
+        ],
+        "CI97_5": [
+          0.009146513309790471,
+          0.057229420560684335
+        ],
+        "point": 0.03728259859212124,
+        "units": "normalized CRPS units"
+      },
+      "scale_after_mean": {
+        "CI95": [
+          -0.0023760097518558563,
+          0.0001621894437521695
+        ],
+        "CI97_5": [
+          -0.0025887765999205725,
+          0.00025161239134084923
+        ],
+        "point": -0.001110661895090237,
+        "units": "normalized CRPS units"
+      },
+      "source_and_original_center_scale": {
+        "CI95": [
+          -0.00012503517414820807,
+          2.1496630318601488e-05
+        ],
+        "CI97_5": [
+          -0.00012527499522363428,
+          2.1899930100968688e-05
+        ],
+        "point": -0.00012469016352922857,
+        "units": "normalized CRPS units"
+      }
+    }
+  },
+  "dates_per_horizon": [
+    663,
+    651,
+    606
+  ],
+  "folds": {
+    "annual_2024": {
+      "alpha": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bridge_absolute": [
+        0.0,
+        0.006266290130033436,
+        -0.002102945200981976
+      ],
+      "bridge_additive_percent_original_denominator": [
+        0.0,
+        0.6213419673723669,
+        -0.20852020594958412
+      ],
+      "bridge_order": [
+        "source plus original-center calibration",
+        "location at fixed k0",
+        "component-width recalibration at shifted mean"
+      ],
+      "fold": "annual_2024",
+      "horizons": [
+        1,
+        5,
+        20
+      ],
+      "k0": [
+        0.927944693231747,
+        1.0625814261379105,
+        1.3378778561777571
+      ],
+      "k1": [
+        0.9020868973267937,
+        0.9711254414943217,
+        1.0891017569866703
+      ],
+      "role": "issuer_holdout",
+      "scores": {
+        "JEPA_ORIGINAL": 1.0085090753700985,
+        "M_1": 1.0043636478624804,
+        "M_k0": 1.002242785240065,
+        "M_k1": 1.004345730441047,
+        "M_k1_Gaussian": 1.003209989254561,
+        "O_1": 1.0111748073074045,
+        "O_k0": 1.0085090753700985,
+        "O_k0_Gaussian": 1.0101839737638036,
+        "O_k1": 1.011095459493496,
+        "PCA_SOURCE": 1.0116101458585591
+      },
+      "seed_treatment": "one frozen annual neural seed 161165",
+      "shape_variance_2024": {
+        "PCA_minus_hybrid": 0.0072644154175121045,
+        "all_horizons_exactly_common_center": true,
+        "scope": "preidentified single-year diagnostic",
+        "shape_credit": -0.0011357411864860723,
+        "variance_credit": 0.008400156603998177
+      },
+      "study": "annual qualified-source six-cell attribution",
+      "units": "fit-normalized CRPS, equal issue dates and horizons"
+    },
+    "annual_2025": {
+      "alpha": [
+        0.4299209540533143,
+        0.3594178151432033,
+        0.277170713631964
+      ],
+      "bridge_absolute": [
+        0.0,
+        0.07410498319535685,
+        -1.6398611408785513e-06
+      ],
+      "bridge_additive_percent_original_denominator": [
+        0.0,
+        5.906689322837863,
+        -0.00013070848779803726
+      ],
+      "bridge_order": [
+        "source plus original-center calibration",
+        "location at fixed k0",
+        "component-width recalibration at shifted mean"
+      ],
+      "fold": "annual_2025",
+      "horizons": [
+        1,
+        5,
+        20
+      ],
+      "k0": [
+        1.0427647090025056,
+        1.1742167155217313,
+        1.233201827350421
+      ],
+      "k1": [
+        1.0414932233154695,
+        1.1671534536220356,
+        1.203677617340934
+      ],
+      "role": "issuer_holdout",
+      "scores": {
+        "JEPA_ORIGINAL": 1.2545942260554375,
+        "M_1": 1.1835316406108032,
+        "M_k0": 1.1804892428600806,
+        "M_k1": 1.1804908827212215,
+        "M_k1_Gaussian": 1.1838182544249332,
+        "O_1": 1.263146417903732,
+        "O_k0": 1.2545942260554375,
+        "O_k0_Gaussian": 1.256967320955605,
+        "O_k1": 1.255120875081134,
+        "PCA_SOURCE": 1.1853385421675438
+      },
+      "seed_treatment": "one frozen annual neural seed 161165",
+      "shape_variance_2024": null,
+      "study": "annual qualified-source six-cell attribution",
+      "units": "fit-normalized CRPS, equal issue dates and horizons"
+    },
+    "annual_2026": {
+      "alpha": [
+        0.23599690648672275,
+        0.09098634107862322,
+        0.07915636007414509
+      ],
+      "bridge_absolute": [
+        -0.0005079735098987292,
+        0.02858211029531077,
+        -0.0012992887656964047
+      ],
+      "bridge_additive_percent_original_denominator": [
+        -0.036551983074179506,
+        2.0566678997627483,
+        -0.0934922393525493
+      ],
+      "bridge_order": [
+        "source plus original-center calibration",
+        "location at fixed k0",
+        "component-width recalibration at shifted mean"
+      ],
+      "fold": "annual_2026",
+      "horizons": [
+        1,
+        5,
+        20
+      ],
+      "k0": [
+        1.0619127392595407,
+        1.0682391323139893,
+        1.1703166712447204
+      ],
+      "k1": [
+        1.057918532841189,
+        1.0421967805031889,
+        1.0921512627329217
+      ],
+      "role": "issuer_holdout",
+      "scores": {
+        "JEPA_ORIGINAL": 1.389729002850092,
+        "M_1": 1.367072783875088,
+        "M_k0": 1.36165486606468,
+        "M_k1": 1.3629541548303763,
+        "M_k1_Gaussian": 1.3633217153402954,
+        "O_1": 1.3976994332916064,
+        "O_k0": 1.3902369763599907,
+        "O_k0_Gaussian": 1.393113741949609,
+        "O_k1": 1.3924048093157821,
+        "PCA_SOURCE": 1.3567861231380647
+      },
+      "seed_treatment": "one frozen annual neural seed 161165",
+      "shape_variance_2024": null,
+      "study": "annual qualified-source six-cell attribution",
+      "units": "fit-normalized CRPS, equal issue dates and horizons"
+    }
+  },
+  "interval_interpretation": "95 percent descriptive intervals; 97.5 percent intervals implement Bonferroni only for the two prespecified common-mean objective comparisons; other 97.5 percent intervals are extra descriptive summaries.",
+  "pooled_bridge_absolute": [
+    -0.00012469016352922857,
+    0.03728259859212124,
+    -0.001110661895090237
+  ],
+  "pooled_bridge_additive_percent_original_denominator": [
+    -0.01044514718465881,
+    3.1231190873366312,
+    -0.09303883031551413
+  ],
+  "pooled_scores": {
+    "JEPA_ORIGINAL": 1.1937616706097338,
+    "M_1": 1.1598764137279574,
+    "M_k0": 1.1566037621811418,
+    "M_k1": 1.157714424076232,
+    "M_k1_Gaussian": 1.1586242741315607,
+    "O_1": 1.199941494605271,
+    "O_k0": 1.193886360773263,
+    "O_k0_Gaussian": 1.1961112795498934,
+    "O_k1": 1.1955881147169254,
+    "PCA_SOURCE": 1.160813073620092
+  },
+  "replication_precision": "new float64 normalized-law geometry agrees with legacy reproduction to displayed precision",
+  "role": "issuer_holdout",
+  "seed_treatment": "calendar uncertainty only; one annual seed",
+  "study": "annual location, component scale and distribution shape",
+  "units": "fit-normalized CRPS"
+}

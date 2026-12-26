@@ -1,0 +1,106 @@
+{
+  "version": "response_function_repair_2026-11-15_v3",
+  "dtype": "float64",
+  "seeds": [
+    151151,
+    151152
+  ],
+  "basis_sizes_stage_a": [
+    8,
+    16
+  ],
+  "basis_size_stage_b": 16,
+  "rank_relative_tolerance": 1e-10,
+  "rank_sensitivity_tolerances": [
+    1e-12,
+    1e-08
+  ],
+  "penalties": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "estimators": [
+    "ridge",
+    "debias"
+  ],
+  "sensitivity_radii": [
+    0.0,
+    1.0,
+    3.0
+  ],
+  "default_sensitivity_radius": 1.0,
+  "radius_scope": "Explicit finite-function-class norm sensitivity assumption, not an unrestricted financial confidence guarantee. No test truth determines S.",
+  "calibration_seed_stage_a": 153151000,
+  "test_seed_stage_a": 154151000,
+  "validation_seed_stage_b": 155151000,
+  "calibration_seed_stage_b": 156151000,
+  "test_seed_stage_b": 157151000,
+  "repeated_sampling_seed": 158151000,
+  "calibration_functions_per_family": 64,
+  "test_functions_per_family": 64,
+  "calibration_families": [
+    "interaction",
+    "saturating"
+  ],
+  "test_families": [
+    "interaction",
+    "sinusoidal",
+    "localized"
+  ],
+  "null_worlds": [
+    "base",
+    "volatility_shift",
+    "correlation_shift",
+    "serial_dependence",
+    "missing_activity",
+    "missing_returns"
+  ],
+  "stress_worlds": [
+    "weak_excitation",
+    "out_of_support",
+    "within_packet_change"
+  ],
+  "lengths": [
+    20,
+    60,
+    126
+  ],
+  "primary_length": 60,
+  "repeat_functions": 8,
+  "repeats_per_function": 64,
+  "mean_coverage_min": 0.7,
+  "support_min": 0.5,
+  "remote_support_max": 0.05,
+  "single_comparison_false_alert_max": 0.1,
+  "single_comparison_power_min": 0.7,
+  "interval_width_caps": [
+    2.0,
+    4.0,
+    4.0,
+    2.0
+  ],
+  "selection": "Observed disjoint validation-query MSE; no test truth or coverage chooses weights, estimator, penalty or radius",
+  "monitoring_calibration": "Report base-only and declared nuisance-class maximum 95th-percentile thresholds; nuisance maximum is the fixed operating rule",
+  "stage_b_variants": [
+    "FROZEN",
+    "FINANCIAL",
+    "REHEARSAL"
+  ],
+  "stage_b_initial_updates": 1000,
+  "stage_b_extensions": [
+    2000,
+    4000
+  ],
+  "extension_rule": "Extend paired adaptive arms together when either seed/arm improves validation composite by at least0.5% over its preceding500updates. Otherwise stop. A still-improving final curve is unresolved, not scientific rejection.",
+  "rehearsal_weight": 1.0,
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "curve_every": 250,
+  "ema": 0.99,
+  "max_parallel_cpu_workers": 2,
+  "extra_financial_control": "Run for both seeds if rehearsal beats ordinary adaptation on the fixed validation composite; this supplies two financial batches per update, matching two loss evaluations",
+  "new_historical_student_updates": 0,
+  "agents": false,
+  "paid_compute": false
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "experiment_name": "worldline_m2_context_state_v1",
+  "module": "m2",
+  "data": {
+    "feature_store": "data/processed/feature_store/worldline_layer2_v1_2026-08-27",
+    "train_split": "train",
+    "train_start": "2010-01-01",
+    "train_end": "2021-12-31",
+    "validation_split": "validation",
+    "validation_start": "2022-01-01",
+    "validation_end": "2023-12-31"
+  },
+  "model": {
+    "token_dim": 64,
+    "latent_dim": 64,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.10,
+    "ema_decay": 0.996
+  },
+  "masking": {
+    "random_min": 0.15,
+    "random_max": 0.25,
+    "recipes": ["random", "lineage", "family", "cross_family", "slow_state"]
+  },
+  "regularization": {
+    "kind": "none",
+    "projection_dim": 64,
+    "num_slices": 128,
+    "weight": 0.0,
+    "view_weight": 0.10
+  },
+  "screening": {
+    "candidates": ["none", "sigreg"],
+    "candidate_weights": {
+      "none": 0.0,
+      "sigreg": 0.000007
+    },
+    "max_steps": 150,
+    "fit_end": "2018-12-31",
+    "diagnostic_start": "2019-01-01",
+    "diagnostic_end": "2021-12-31",
+    "probe_train_end": "2020-12-31"
+  },
+  "probes": {
+    "enabled": true,
+    "horizon_sessions": 5,
+    "train_end": "2022-12-31",
+    "selection_weight": 0.02
+  },
+  "training": {
+    "seed": 2701,
+    "device": "cpu",
+    "batch_size": 256,
+    "workers": 0,
+    "epochs": 80,
+    "max_steps": 800,
+    "event_batch_fraction": 0.25,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "mixed_precision": false,
+    "log_every_steps": 20,
+    "evaluate_every_steps": 100,
+    "checkpoint_every_steps": 200,
+    "validation_batches": 10,
+    "output_dir": "artifacts/models/m2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "9c2299e4494010d9559496691e13260f9afda7c9a4c2ea16f6ea90dfdde3b6ab",
+  "source_sha256": "ea5e7b6aa62dddf9043dd83690376ca570acbaa4ec884820ad17fcea93445bb1",
+  "started_utc": "2026-10-03T22:17:40.995377+00:00",
+  "python": "3.12.13",
+  "torch": "2.11.0",
+  "device": "cpu",
+  "smoke": true
+}

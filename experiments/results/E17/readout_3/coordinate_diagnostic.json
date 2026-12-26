@@ -1,0 +1,1250 @@
+{
+  "cases": [
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 3.785416424761934e-12,
+      "official_prediction_agreement": 2.2426505097428162e-13,
+      "parent": "b16_151151",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 2.066723804542921,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.1297743385486508,
+            0.16847719860930702,
+            0.2210862401086722,
+            0.07024367020493312
+          ],
+          "rmse_by_coordinate": [
+            0.11444224351825237,
+            0.14612893328369872,
+            0.2029779181261475,
+            0.04507896289580417
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.8004875077870821,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.08459918493454345,
+            0.10342325564936392,
+            0.11869115429761759,
+            0.06659056200626243
+          ],
+          "rmse_by_coordinate": [
+            0.07460427563724495,
+            0.08970430509006538,
+            0.10896961921953077,
+            0.04273457615658921
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 7.150902092689648e-11,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            5.937944889418168e-12,
+            1.5385703859403946e-11,
+            1.2465862326251616e-11,
+            3.747834680948811e-12
+          ],
+          "rmse_by_coordinate": [
+            5.236410700548479e-12,
+            1.334481170954955e-11,
+            1.1444831579685792e-11,
+            2.405177577270649e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 4.121147867408581e-13,
+      "official_prediction_agreement": 2.506606033847447e-13,
+      "parent": "b16_151151",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.2934522742257641,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.1557554588538198,
+            0.26129879742165235,
+            0.2789772416449476,
+            0.0745085312983637
+          ],
+          "rmse_by_coordinate": [
+            0.09432139813568671,
+            0.1594018861054748,
+            0.18377406695455506,
+            0.03642473132322695
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.5583130423929816,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.15575085613286566,
+            0.22752206073928438,
+            0.2547714870827138,
+            0.08348046116827786
+          ],
+          "rmse_by_coordinate": [
+            0.09431861084926467,
+            0.13879683324344702,
+            0.16782871623929166,
+            0.04081080804850572
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 7.572964477731148e-11,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            7.551427587477275e-12,
+            1.9038289143148217e-11,
+            1.509098474386804e-11,
+            4.287510749329595e-12
+          ],
+          "rmse_by_coordinate": [
+            4.572945392814298e-12,
+            1.1614057269242288e-11,
+            9.941067681281954e-12,
+            2.0960207424355397e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 5.25091081726714e-12,
+      "official_prediction_agreement": 7.975842208907125e-13,
+      "parent": "b16_151151",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 2.803257448301821,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.10124286197216568,
+            0.15221118115360455,
+            0.11961096156537677,
+            0.12358460078382037
+          ],
+          "rmse_by_coordinate": [
+            0.07963321773750509,
+            0.16339673349785205,
+            0.16716443153199362,
+            0.053497920716180335
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.5675836357467574,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.08049281288070376,
+            0.16369675343715323,
+            0.13566550912827133,
+            0.11072951406006251
+          ],
+          "rmse_by_coordinate": [
+            0.06331213450085584,
+            0.175726346731662,
+            0.18960175066839854,
+            0.04793314641594036
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 2.5275426196458284e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.2571570365592261e-11,
+            3.721810905864382e-11,
+            3.796589119287141e-11,
+            5.028415781005704e-12
+          ],
+          "rmse_by_coordinate": [
+            9.888248719211508e-12,
+            3.995315850687888e-11,
+            5.3059908020160725e-11,
+            2.176725798150183e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 1.2505552149377763e-12,
+      "official_prediction_agreement": 8.79296635503124e-13,
+      "parent": "b16_151151",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 0.899526939468501,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.05104690685184645,
+            0.0817883633475552,
+            0.0682347029406218,
+            0.06394298128170277
+          ],
+          "rmse_by_coordinate": [
+            0.03867236361424067,
+            0.09028078872926244,
+            0.09972549535218637,
+            0.026876392687622045
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.2607059156261755,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.07050362104733142,
+            0.1431864600520203,
+            0.11976849742194728,
+            0.0986556125570905
+          ],
+          "rmse_by_coordinate": [
+            0.053412475650606604,
+            0.15805410476200504,
+            0.1750424962410177,
+            0.041466740067075784
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 2.1029222807555925e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.0400537692840347e-11,
+            2.8800314010605037e-11,
+            2.8938209935510624e-11,
+            4.079089626777401e-12
+          ],
+          "rmse_by_coordinate": [
+            7.879289858021807e-12,
+            3.1790770203810084e-11,
+            4.229339611745162e-11,
+            1.7145152199627885e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 6.902922677909373e-12,
+      "official_prediction_agreement": 6.696865284538944e-13,
+      "parent": "b16_151152",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 4.259754877195412,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.21690792810547174,
+            0.30835579772026733,
+            0.31781567869840877,
+            0.13868722876696868
+          ],
+          "rmse_by_coordinate": [
+            0.1826574607390689,
+            0.3069240506121889,
+            0.3249949720857867,
+            0.09072231167707474
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 2.833228961390901,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.22418795032120842,
+            0.28306564643936777,
+            0.26124102635576224,
+            0.13620267409984285
+          ],
+          "rmse_by_coordinate": [
+            0.18878794376781224,
+            0.2817513256979314,
+            0.2671423273258995,
+            0.08909703914914457
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 1.1502265806484502e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.459590544902008e-11,
+            2.1304798512635653e-11,
+            1.7622557125520974e-12,
+            1.7956753760481477e-11
+          ],
+          "rmse_by_coordinate": [
+            1.2291164503720568e-11,
+            2.1205876799847455e-11,
+            1.802064166420102e-12,
+            1.1746418367794831e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 1.0871303857129533e-12,
+      "official_prediction_agreement": 8.382738947432244e-13,
+      "parent": "b16_151152",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.2515773816486657,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.17135179609358445,
+            0.22934443209201638,
+            0.22338068805786382,
+            0.1280338303396414
+          ],
+          "rmse_by_coordinate": [
+            0.10656900043672585,
+            0.1665927368034523,
+            0.170038615799705,
+            0.06289768214303297
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.5353148671173926,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.20175344077023877,
+            0.234584992632162,
+            0.2147530217925274,
+            0.1289168556340761
+          ],
+          "rmse_by_coordinate": [
+            0.12547672687254383,
+            0.17039941008870896,
+            0.16347118849838163,
+            0.06333147565015743
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 1.0245315706924885e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.799315044246074e-11,
+            2.6518653360021544e-11,
+            2.1467508439981104e-12,
+            2.1679994559810244e-11
+          ],
+          "rmse_by_coordinate": [
+            1.1190498734623217e-11,
+            1.926279613282943e-11,
+            1.6341186212378878e-12,
+            1.0650477323597095e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 9.389822253069724e-12,
+      "official_prediction_agreement": 8.206768598029157e-13,
+      "parent": "b16_151152",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.5900109689999447,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.07722045741695997,
+            0.04915567279422503,
+            0.03526319351894293,
+            0.1105931257371456
+          ],
+          "rmse_by_coordinate": [
+            0.10261661485715134,
+            0.1898497274575777,
+            0.1760416725148478,
+            0.05560445117683691
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.8744050873419056,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.08839226648934015,
+            0.06956349346149203,
+            0.05036394104848353,
+            0.09744187905374493
+          ],
+          "rmse_by_coordinate": [
+            0.11746259307569369,
+            0.2686690980702599,
+            0.25142794885697056,
+            0.04899221511562145
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 8.892442338037654e-11,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.217923859641242e-12,
+            4.849155283171354e-12,
+            4.150699484766779e-12,
+            4.0788574374181e-12
+          ],
+          "rmse_by_coordinate": [
+            1.6184729773782886e-12,
+            1.8728475404322224e-11,
+            2.0721211169156883e-11,
+            2.0507841488742305e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 7.72715225139109e-13,
+      "official_prediction_agreement": 5.933031843596837e-13,
+      "parent": "b16_151152",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.4564786186795082,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.042153853361978605,
+            0.06470576626046391,
+            0.049632678073145885,
+            0.07695982972448817
+          ],
+          "rmse_by_coordinate": [
+            0.05564282213931451,
+            0.2599190439877427,
+            0.26005921888699324,
+            0.03715612753759742
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.7101476048459787,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.052815615361836515,
+            0.07809557000149388,
+            0.056534064300565644,
+            0.07559490506461002
+          ],
+          "rmse_by_coordinate": [
+            0.06971628113143807,
+            0.31370505393224585,
+            0.2962202559540482,
+            0.03649714329967483
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 8.220979452744359e-11,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.0482859256173163e-12,
+            3.982206411173522e-12,
+            3.3919480431726318e-12,
+            3.676599356432004e-12
+          ],
+          "rmse_by_coordinate": [
+            1.383730849215374e-12,
+            1.5996275806202942e-11,
+            1.777271331828476e-11,
+            1.7750584308890203e-12
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 1.035616037370346e-12,
+      "official_prediction_agreement": 7.003286839335487e-13,
+      "parent": "b8_151151",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.3057552289075698,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.0902236325480846,
+            0.12444250580233757,
+            0.12529331174594938,
+            0.08439272887768184
+          ],
+          "rmse_by_coordinate": [
+            0.07269295442878247,
+            0.12922101649496737,
+            0.130711043966785,
+            0.05227349293617334
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.5762364845759436,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.042727785827624584,
+            0.05981739063420303,
+            0.05980858726609913,
+            0.04345973221300277
+          ],
+          "rmse_by_coordinate": [
+            0.034425669863768195,
+            0.06211433924438911,
+            0.06239473417050228,
+            0.026919285998407545
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 4.021671884402167e-12,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            8.487169643071349e-14,
+            2.587048594148319e-13,
+            2.661457039803332e-13,
+            5.851632958104331e-14
+          ],
+          "rmse_by_coordinate": [
+            6.838091292370928e-14,
+            2.686389565223963e-13,
+            2.7765394919947874e-13,
+            3.624545599703188e-14
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 1.7674750552032492e-13,
+      "official_prediction_agreement": 1.389999226830696e-13,
+      "parent": "b8_151151",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 0.586656331801418,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.13417152174013464,
+            0.13860250801984936,
+            0.11962339294115651,
+            0.08290755089700637
+          ],
+          "rmse_by_coordinate": [
+            0.07811092759750211,
+            0.08738375426027864,
+            0.08521807484431548,
+            0.038443919098769215
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.4210263465681141,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.09278322327539179,
+            0.0978681822976938,
+            0.08677098019299737,
+            0.06920954898831375
+          ],
+          "rmse_by_coordinate": [
+            0.05401581156367772,
+            0.06170226869615574,
+            0.06181446373151148,
+            0.032092207204073984
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 3.019806626980426e-13,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            3.309950521996762e-14,
+            5.118142171161427e-14,
+            3.716283098937121e-14,
+            1.2413809032799554e-14
+          ],
+          "rmse_by_coordinate": [
+            1.926961118289721e-14,
+            3.226799313688387e-14,
+            2.6474294323324556e-14,
+            5.756236494759956e-15
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 6.927791673660977e-14,
+      "official_prediction_agreement": 3.490541189421492e-13,
+      "parent": "b8_151151",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 3.2113385308977347,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.05938179401254763,
+            0.13842051811737074,
+            0.12350814492077547,
+            0.09608990396040216
+          ],
+          "rmse_by_coordinate": [
+            0.0631846940058148,
+            0.18758613850292274,
+            0.23682291273399053,
+            0.037797095996217216
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 1.0938821702402235,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.02026780192479063,
+            0.04578748729845958,
+            0.04064165835386245,
+            0.036337203180547166
+          ],
+          "rmse_by_coordinate": [
+            0.021565782645734163,
+            0.06205075700400652,
+            0.07792907840916337,
+            0.014293288891361304
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 3.552713678800501e-13,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.2405691011558103e-14,
+            2.314493365868174e-14,
+            1.3891608959474871e-14,
+            1.800731184806605e-14
+          ],
+          "rmse_by_coordinate": [
+            1.3200170246293924e-14,
+            3.1365788757249164e-14,
+            2.6636715323145042e-14,
+            7.083200903558521e-15
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 3.952393967665557e-14,
+      "official_prediction_agreement": 4.085620730620576e-14,
+      "parent": "b8_151151",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 0.9376900639221724,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.040328481176161446,
+            0.06729456988779468,
+            0.058950994910807325,
+            0.09859739900581471
+          ],
+          "rmse_by_coordinate": [
+            0.04859017957259369,
+            0.13649535597484463,
+            0.16981293678291462,
+            0.033438245582430304
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.4865312097318828,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.02289324968527629,
+            0.0331618145214442,
+            0.02889997136354838,
+            0.05693882958772503
+          ],
+          "rmse_by_coordinate": [
+            0.027583164075748574,
+            0.0672629854893725,
+            0.08324862061465546,
+            0.019310190594563403
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 1.8829382497642655e-13,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            5.881576662206505e-15,
+            1.541548411397654e-14,
+            1.3880849763944688e-14,
+            8.513474667881278e-15
+          ],
+          "rmse_by_coordinate": [
+            7.086477294749242e-15,
+            3.126763415191129e-14,
+            3.9984869924998416e-14,
+            2.887253209261888e-15
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 2.7391422463551862e-12,
+      "official_prediction_agreement": 1.8474111129762605e-13,
+      "parent": "b8_151152",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 0.6476786615192225,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.042828194242945,
+            0.05089895754475138,
+            0.052184497133435155,
+            0.025048929886633656
+          ],
+          "rmse_by_coordinate": [
+            0.04333652360263963,
+            0.07571181788786006,
+            0.07453589568985833,
+            0.015885810671604113
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.20882456574215702,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.012796767020388754,
+            0.0318237186370782,
+            0.012266670968701382,
+            0.018595965465660003
+          ],
+          "rmse_by_coordinate": [
+            0.01294865230298404,
+            0.047337542971219844,
+            0.01752066912606375,
+            0.01179339748165441
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 2.908482343855212e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            1.772097777981595e-11,
+            4.005588805084965e-11,
+            1.5698751867021238e-11,
+            2.3607208556788916e-11
+          ],
+          "rmse_by_coordinate": [
+            1.7931308694934103e-11,
+            5.958283327857992e-11,
+            2.2422761469355142e-11,
+            1.4971483704712485e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "synthetic",
+      "independent_solver_agreement": 2.9309887850104133e-13,
+      "official_prediction_agreement": 4.48696635402257e-13,
+      "parent": "b8_151152",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 1.4048343136777213,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.10934386228851531,
+            0.16609722335929836,
+            0.13302503892261322,
+            0.03699204685802645
+          ],
+          "rmse_by_coordinate": [
+            0.07280557594574881,
+            0.14068043500615163,
+            0.11444702035610212,
+            0.017783469279763993
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.6603572034492764,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.04787530262346676,
+            0.08445291788296425,
+            0.05651815429496276,
+            0.02371549463766181
+          ],
+          "rmse_by_coordinate": [
+            0.031877317191169104,
+            0.07152963177243327,
+            0.0486249386391674,
+            0.011400930907173024
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 2.6778579353958776e-10,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            2.4350176736659417e-11,
+            6.359337825422509e-11,
+            2.355660507410746e-11,
+            2.8155512673364678e-11
+          ],
+          "rmse_by_coordinate": [
+            1.6213334745899755e-11,
+            5.3862093148676954e-11,
+            2.0266735362546384e-11,
+            1.353541469614962e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 1.4626522215621662e-11,
+      "official_prediction_agreement": 3.339550858072471e-13,
+      "parent": "b8_151152",
+      "penalty": 1.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 6.246961886620465,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.10453098994804524,
+            0.46707054816697485,
+            0.44791851947750033,
+            0.2982985434492094
+          ],
+          "rmse_by_coordinate": [
+            0.11159687456751051,
+            0.9180730545510776,
+            1.1421956935505015,
+            0.12297640504280767
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 6.985441592170645,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.10405740623803071,
+            0.486754202210031,
+            0.48851063240807846,
+            0.35259477351834423
+          ],
+          "rmse_by_coordinate": [
+            0.11109127845759156,
+            0.9567632105948599,
+            1.2457058958870917,
+            0.14536054109681526
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 1.5283347920558299e-09,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            3.627592327978973e-11,
+            1.3363547348575345e-10,
+            1.1007005828968155e-10,
+            4.588512710341623e-11
+          ],
+          "rmse_by_coordinate": [
+            3.872803330464424e-11,
+            2.6267365352179157e-10,
+            2.80679501070824e-10,
+            1.8916579044815922e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    },
+    {
+      "domain": "financial",
+      "independent_solver_agreement": 1.119992987241858e-12,
+      "official_prediction_agreement": 8.673062268371723e-13,
+      "parent": "b8_151152",
+      "penalty": 10.0,
+      "transforms": [
+        {
+          "maximum_absolute_difference": 5.7596569924595045,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.09271925512057506,
+            0.4128898075882143,
+            0.38769993443682604,
+            0.3129900187962796
+          ],
+          "rmse_by_coordinate": [
+            0.10521237942015459,
+            0.8562035843094971,
+            1.065919507935425,
+            0.11624567226133109
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rmse_by_coordinate": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.5
+        },
+        {
+          "maximum_absolute_difference": 6.335410917730044,
+          "mode": "original_identity_jitter",
+          "relative_rms_by_coordinate": [
+            0.08979393909340658,
+            0.43283625001446774,
+            0.4250364315142983,
+            0.3736156123265607
+          ],
+          "rmse_by_coordinate": [
+            0.10189290215112277,
+            0.8975662316447244,
+            1.1685702877212454,
+            0.13876224612293023
+          ],
+          "scale": 2.0
+        },
+        {
+          "maximum_absolute_difference": 1.4469776488112984e-09,
+          "mode": "transformed_metric_control",
+          "relative_rms_by_coordinate": [
+            3.2394834612936054e-11,
+            1.2028933167746866e-10,
+            9.701989806559139e-11,
+            4.846170728791897e-11
+          ],
+          "rmse_by_coordinate": [
+            3.675976070037528e-11,
+            2.494422362664843e-10,
+            2.6674082923496425e-10,
+            1.7998860680227392e-11
+          ],
+          "scale": 2.0
+        }
+      ]
+    }
+  ],
+  "exact_bias": {
+    "driver_sums_of_squares": [
+      40.0,
+      10.0
+    ],
+    "estimated_slopes": [
+      0.8,
+      0.5
+    ],
+    "noiseless_fixed_slope": 1.0,
+    "penalty": 10.0,
+    "prior_slope": 0.0,
+    "ridge_bias_identity_max_error": 2.42861286636753e-16
+  }
+}

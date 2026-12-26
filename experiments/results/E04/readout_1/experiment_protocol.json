@@ -1,0 +1,261 @@
+{
+  "protocol_id": "worldline_temporal_accuracy_draft_2026_09_26",
+  "status": "draft_not_run_not_preregistered",
+  "purpose": "Test future-useful temporal representations separately from stronger heads, dependence models, sequence backbones and external pretraining.",
+  "research_claim_candidate": "Forward-trained temporal representations improve reserved joint financial queries beyond matched no-JEPA and output-only correction controls.",
+  "data": {
+    "development_path": "data/processed/prices/market_context.parquet",
+    "snapshot_last_session": "2026-08-27",
+    "development_targets": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "TLT",
+      "GLD",
+      "HYG",
+      "LQD",
+      "IYR"
+    ],
+    "optional_past_context": [
+      "DIA",
+      "XLE",
+      "XLK",
+      "XLF",
+      "XLU",
+      "^VIX",
+      "^VIX3M"
+    ],
+    "universe_claim": "Eight explicitly named surviving ETFs; not a historical S&P 500 sample.",
+    "observed_schema": [
+      "date",
+      "ticker",
+      "open",
+      "high",
+      "low",
+      "close",
+      "adj_close",
+      "volume",
+      "dividends",
+      "stock_splits",
+      "retrieved_at"
+    ],
+    "limitations": [
+      "Current vendor snapshot does not establish original per-session availability or unrevised historical prices.",
+      "Exchange calendar and corporate-action/total-return conventions must be validated in the adapter.",
+      "Equity M1 trained on 56 features is not automatically an in-domain ETF checkpoint."
+    ],
+    "source_hash_before_execution": null
+  },
+  "information": {
+    "forecast_time": "18:00 America/New_York on exchange session t; operational forecasts require an archived available-at snapshot.",
+    "historical_approximation": "Daily bars are retrospectively available; treat retrospective runs as approximate and exploratory.",
+    "target": "Terminal total-return index relative to completed close t, at exchange sessions t+1/t+5/t+20. This is not a claim of execution at close t.",
+    "known_future_inputs": "Only deterministic calendar information fixed before origin; no realized future rates, surprises, prices or filings.",
+    "event_extension": "Separate post-release impulse-conditioned task with a new cutoff; pre-announcement model cannot see the realized impulse.",
+    "context_sessions_primary": 512,
+    "context_sessions_sensitivity": 64,
+    "comparison_support": "Both lookbacks evaluated on origins with complete 512-session support, without filling pre-inception history."
+  },
+  "target_adapter": {
+    "primary_horizons_sessions": [
+      1,
+      5,
+      20
+    ],
+    "primary_endpoint_horizon": 5,
+    "input_coordinate": "Log total-return index centered at origin for targets; documented transformations for past-only context.",
+    "endpoint_transform": "If predicted log-index displacement quantile is q, cumulative simple-return quantile is exp(q)-1.",
+    "prohibited_transform": "Do not sum daily quantiles or stock quantiles to construct horizon or portfolio quantiles.",
+    "timesfm3_make_positive": false,
+    "teacher_future_blocks": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        6,
+        20
+      ]
+    ],
+    "target_receptive_field": "Teacher restricted to each declared block; no accesses after session t+20.",
+    "joint_target": "Path of daily log returns for all eight targets across 20 sessions.",
+    "joint_queries": "Transform coherent paths to fixed-position simple returns, pair spreads, co-loss indicators and drawdowns; distinguish mathematical spread payoffs from executable strategies."
+  },
+  "chronology": {
+    "training_organization": [
+      "2010-01-01",
+      "2018-12-31"
+    ],
+    "selection_organization": [
+      "2019-01-01",
+      "2021-12-31"
+    ],
+    "exploratory_diagnostics": [
+      "2022-01-01",
+      "2026-08-27"
+    ],
+    "minimum_history_rule": "Effective start is the first origin meeting actual 512-session availability.",
+    "historical_label": "All intervals have been available during research design and are exploratory.",
+    "purge": "Every row used for training/selection must have the entire 20-session target block observed within its allowed interval.",
+    "normalization": "Training-only fitted parameters; origin-local normalization uses only declared history.",
+    "prequential_refits": "If used, every 20 exchange sessions; fixed algorithm and hyperparameters, only fully matured target rows.",
+    "confirmation_start": "First eligible origin strictly after an actual future freeze timestamp covering code, model weights, adapters, selection rules and protocol. No freeze has occurred.",
+    "confirmation_horizon_sessions": 252,
+    "confirmation_reporting": "Archive predictions before outcomes; scheduled descriptive reporting cannot select winners or modify the frozen primary rule.",
+    "automatic_scheduling": false
+  },
+  "stages": [
+    {
+      "id": "availability_adapter",
+      "action": "Validate sessions, total-return transformations, missingness, covariate timing, shape/group manifests, checkpoint/corpus provenance and target maturity before any model score is interpreted."
+    },
+    {
+      "id": "reference_forecasts",
+      "models": [
+        "zero_return_with_empirical_uncertainty",
+        "ewma_scaled_historical",
+        "raw_pca_linear_quantile",
+        "timesfm3_frozen",
+        "chronos2_frozen"
+      ],
+      "comparisons": [
+        "eight targets only",
+        "same eight targets plus seven past context series"
+      ]
+    },
+    {
+      "id": "representation",
+      "fixed_backbone": "small_shared_GRU",
+      "fixed_outputs": "Same direct horizon quantile head and, separately, the same factor Gaussian path decoder.",
+      "objectives": [
+        "direct_future_supervision",
+        "direct_future_supervision_plus_past_masked_latent",
+        "direct_future_supervision_plus_forward_block_latent",
+        "forward_latent_only_pretraining_then_frozen_matched_readout"
+      ],
+      "controls": [
+        "same recent-observation bypass on/off",
+        "same input fields and histories",
+        "online versus EMA frozen encoder readouts",
+        "state-only head repair",
+        "history-rescue head with matched fitting budgets",
+        "single-session engineered-feature control"
+      ],
+      "gradient_control": "Compare joint observable-loss gradients with a frozen JEPA encoder/readout fit; charge pretraining and head fitting to the same declared development budget."
+    },
+    {
+      "id": "operator",
+      "fixed_objective": "Chosen only from development selection; final performance attribution remains provisional.",
+      "candidates": [
+        "GRU",
+        "TCN",
+        "causal_patch_attention",
+        "Mamba3"
+      ],
+      "fairness": "Same information, output law and search allocation; report parameter, memory and runtime differences."
+    },
+    {
+      "id": "joint_law",
+      "candidates": [
+        "scaled historical paths",
+        "factor/shrinkage Gaussian copula",
+        "conditional factor Gaussian path",
+        "TACTiS2-style copula"
+      ],
+      "controls": [
+        "identical marginals where dependence is compared",
+        "shared versus specialized marginal/dependence encoders",
+        "equal scenario counts and common random draws where applicable"
+      ]
+    },
+    {
+      "id": "correction_and_transfer",
+      "candidates": [
+        "tree point/quantile correction",
+        "matched neural output-only correction",
+        "history-aware representation refinement"
+      ],
+      "query_controls": [
+        "fixed query bank",
+        "equal-budget random query bank",
+        "adaptive development-only query bank"
+      ],
+      "confirmation": "New query compositions and genuinely later outcomes; no repeated use of the confirmation labels."
+    }
+  ],
+  "selection_budget": {
+    "development_configs_per_custom_family": 8,
+    "development_seeds_per_config": 2,
+    "finalist_training_seeds": 5,
+    "note": "Draft allocation, to freeze before execution. Frozen-model repeated inference seeds do not count as independent model-training seeds. Do not run every stage as a Cartesian product."
+  },
+  "scores": {
+    "marginal_primary": "Equal-asset mean of twice the mean pinball loss over q=0.1,...,0.9 at horizon 5; per-asset scale fixed from mature training outcomes.",
+    "marginal_other_horizons": "Report horizon 1 and 20 separately; no post-hoc horizon selection.",
+    "point": "MAE for native medians; MSE only for explicitly constructed mean predictions or labeled non-optimal point outputs.",
+    "calibration": [
+      "80 percent central interval coverage and width",
+      "predeclared volatility/context groups",
+      "reliability with dependence-aware intervals"
+    ],
+    "joint": [
+      "query CRPS from genuine scenarios",
+      "co-loss Brier scores",
+      "path drawdown distribution scores",
+      "energy and variogram diagnostics"
+    ],
+    "disallowed_claims": [
+      "Nine deciles identify exact CRPS or 99 percent tail risk.",
+      "Better price-level error establishes alpha.",
+      "Marginal calibration proves joint calibration."
+    ]
+  },
+  "uncertainty": {
+    "unit": "Whole forecast date across all assets and queries; event-family extensions cluster by event.",
+    "block_lengths_sessions": [
+      20,
+      60,
+      120
+    ],
+    "paired": true,
+    "seed_uncertainty": "Report separately from date/block sampling uncertainty.",
+    "common_support": "Compare identical origins, asset sets and target maturity; report forecast failures and coverage rather than hiding them.",
+    "multiplicity": "One primary contrast per frozen claim; all additional models, subgroups and queries labeled exploratory unless separately reserved."
+  },
+  "reserved_queries": {
+    "status": "Not generated or evaluated in this pass.",
+    "rule": "Fix generator, seed and held-out composition/threshold families on development data before training. Hash reserved definitions and keep confirmation outcomes unavailable.",
+    "existing_queries": "The prior 19 baskets and 28 pair spreads are development diagnostics, not new confirmation questions."
+  },
+  "kill_conditions": [
+    "Matched no-JEPA training explains the gain.",
+    "Output-only correction or a direct recent-observation bypass explains the gain.",
+    "Simple dependence with identical marginals explains the joint-score gain.",
+    "External pretraining or additional data explains an alleged architecture advantage.",
+    "Results disappear on mature, common, later support or deteriorate on previously adequate queries."
+  ],
+  "open_execution_items": [
+    "Data hashes and target-adapter code",
+    "Pinned model weights and pretraining-overlap register",
+    "Hardware feasibility, including Mamba kernels",
+    "Exact encoder/head dimensions and fixed search grid",
+    "Query generator and primary contrast",
+    "Future freeze manifest"
+  ],
+  "work_performed_this_pass": [
+    "Primary-source research",
+    "TimesFM wrapper and interface source inspection",
+    "Existing market-context schema/ticker inventory",
+    "Research design artifacts"
+  ],
+  "work_not_performed": [
+    "Foundation-model inference",
+    "Neural training",
+    "Operational model changes",
+    "New financial performance estimates"
+  ]
+}

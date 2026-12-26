@@ -1,0 +1,422 @@
+[
+  {
+    "coverage80": 0.7576923076923077,
+    "events": 52,
+    "model": "zero",
+    "mse": 3.059662911087402,
+    "nll": 2.0102272957496865,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.333003070408963
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "zero",
+    "mse": 1.0653482717061336,
+    "nll": 1.4187429297247207,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.5949017198398665
+  },
+  {
+    "coverage80": 0.7135135135135136,
+    "events": 37,
+    "model": "zero",
+    "mse": 3.8681688459716996,
+    "nll": 2.2500182549489973,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.6322333476667032
+  },
+  {
+    "coverage80": 0.7423076923076923,
+    "events": 52,
+    "model": "history_mean",
+    "mse": 3.0787075927248564,
+    "nll": 2.0130354837791176,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.332004478879707
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "history_mean",
+    "mse": 1.095132776106153,
+    "nll": 1.4307361060283668,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.6199378780039937
+  },
+  {
+    "coverage80": 0.6918918918918919,
+    "events": 37,
+    "model": "history_mean",
+    "mse": 3.882859545408116,
+    "nll": 2.249102799083476,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.6206801278833742
+  },
+  {
+    "coverage80": 0.7269230769230769,
+    "events": 52,
+    "model": "own_market_update",
+    "mse": 3.2195991689248333,
+    "nll": 2.0696182496249644,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.2875155782240353
+  },
+  {
+    "coverage80": 0.8266666666666667,
+    "events": 15,
+    "model": "own_market_update",
+    "mse": 1.1605901864385313,
+    "nll": 1.4657291988992664,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.4695804536346135
+  },
+  {
+    "coverage80": 0.6864864864864865,
+    "events": 37,
+    "model": "own_market_update",
+    "mse": 4.054332540203064,
+    "nll": 2.314438135054301,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.6191108990035303
+  },
+  {
+    "coverage80": 0.7423076923076923,
+    "events": 52,
+    "model": "rate_update",
+    "mse": 3.310619884183517,
+    "nll": 2.054369668719291,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.3759696295117623
+  },
+  {
+    "coverage80": 0.84,
+    "events": 15,
+    "model": "rate_update",
+    "mse": 1.1357820036579689,
+    "nll": 1.465428022515482,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.63098479573007
+  },
+  {
+    "coverage80": 0.7027027027027027,
+    "events": 37,
+    "model": "rate_update",
+    "mse": 4.19231091682901,
+    "nll": 2.293129795558673,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.6779905080719075
+  },
+  {
+    "coverage80": 0.7153846153846154,
+    "events": 52,
+    "model": "all_declared_updates",
+    "mse": 3.249642502417715,
+    "nll": 2.063984016664091,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.253890046220611
+  },
+  {
+    "coverage80": 0.8,
+    "events": 15,
+    "model": "all_declared_updates",
+    "mse": 1.2031734223871828,
+    "nll": 1.493609774784508,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.4833181189896525
+  },
+  {
+    "coverage80": 0.6810810810810811,
+    "events": 37,
+    "model": "all_declared_updates",
+    "mse": 4.079292129457121,
+    "nll": 2.295216817426084,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.566284070773702
+  },
+  {
+    "coverage80": 0.75,
+    "events": 52,
+    "model": "shuffled_rate_update",
+    "mse": 3.2462473425382936,
+    "nll": 2.0354546975982166,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.3756145094117125
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "shuffled_rate_update",
+    "mse": 1.0543954901793906,
+    "nll": 1.4019007491252524,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.6617116512638352
+  },
+  {
+    "coverage80": 0.7027027027027027,
+    "events": 37,
+    "model": "shuffled_rate_update",
+    "mse": 4.134835931332443,
+    "nll": 2.2923008929250948,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.6650345870392314
+  },
+  {
+    "coverage80": 0.7653846153846153,
+    "events": 52,
+    "model": "rate_scale_update",
+    "mse": 3.0787075927248564,
+    "nll": 1.9748663882589719,
+    "period": "all",
+    "recency": "expanding",
+    "width80": 3.452197151684573
+  },
+  {
+    "coverage80": 0.8933333333333333,
+    "events": 15,
+    "model": "rate_scale_update",
+    "mse": 1.095132776106153,
+    "nll": 1.3827485933506185,
+    "period": "2019-2020",
+    "recency": "expanding",
+    "width80": 2.5750840088877966
+  },
+  {
+    "coverage80": 0.7135135135135136,
+    "events": 37,
+    "model": "rate_scale_update",
+    "mse": 3.882859545408116,
+    "nll": 2.2149141429515478,
+    "period": "2022-2026",
+    "recency": "expanding",
+    "width80": 3.807783560926509
+  },
+  {
+    "coverage80": 0.7807692307692308,
+    "events": 52,
+    "model": "zero",
+    "mse": 3.059662911087402,
+    "nll": 1.9403386541736618,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.6680758145215813
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "zero",
+    "mse": 1.0653482717061336,
+    "nll": 1.4039167801352412,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.612344173857391
+  },
+  {
+    "coverage80": 0.745945945945946,
+    "events": 37,
+    "model": "zero",
+    "mse": 3.8681688459716996,
+    "nll": 2.157806981486535,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.096075128304361
+  },
+  {
+    "coverage80": 0.7653846153846153,
+    "events": 52,
+    "model": "history_mean",
+    "mse": 3.093817216741209,
+    "nll": 1.9486377540425701,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.674367685126823
+  },
+  {
+    "coverage80": 0.8533333333333334,
+    "events": 15,
+    "model": "history_mean",
+    "mse": 1.120929845171171,
+    "nll": 1.4267768677038843,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.6648920855642912
+  },
+  {
+    "coverage80": 0.7297297297297297,
+    "events": 37,
+    "model": "history_mean",
+    "mse": 3.893636421431765,
+    "nll": 2.1602029782339294,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.083614549814335
+  },
+  {
+    "coverage80": 0.7692307692307693,
+    "events": 52,
+    "model": "own_market_update",
+    "mse": 3.197338441643097,
+    "nll": 1.9690179384397866,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.675873697073377
+  },
+  {
+    "coverage80": 0.8533333333333334,
+    "events": 15,
+    "model": "own_market_update",
+    "mse": 1.1688292400470015,
+    "nll": 1.4496606842638182,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.576169530285926
+  },
+  {
+    "coverage80": 0.7351351351351352,
+    "events": 37,
+    "model": "own_market_update",
+    "mse": 4.019707036884758,
+    "nll": 2.179568176619233,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.121699710635857
+  },
+  {
+    "coverage80": 0.7692307692307693,
+    "events": 52,
+    "model": "rate_update",
+    "mse": 3.2919956455259127,
+    "nll": 1.969374456252514,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.7628533086732827
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "rate_update",
+    "mse": 1.1609044177703893,
+    "nll": 1.461046484145384,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.7143774549369017
+  },
+  {
+    "coverage80": 0.7297297297297297,
+    "events": 37,
+    "model": "rate_update",
+    "mse": 4.155951548670044,
+    "nll": 2.1754533638635127,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.187911087215059
+  },
+  {
+    "coverage80": 0.7615384615384615,
+    "events": 52,
+    "model": "all_declared_updates",
+    "mse": 3.304030034144307,
+    "nll": 1.9737868633615852,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.756936296214419
+  },
+  {
+    "coverage80": 0.8266666666666667,
+    "events": 15,
+    "model": "all_declared_updates",
+    "mse": 1.2166797039934707,
+    "nll": 1.4849253437865773,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.647539449793929
+  },
+  {
+    "coverage80": 0.7351351351351352,
+    "events": 37,
+    "model": "all_declared_updates",
+    "mse": 4.150253140962214,
+    "nll": 2.171973965891993,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.206691774492995
+  },
+  {
+    "coverage80": 0.7884615384615384,
+    "events": 52,
+    "model": "shuffled_rate_update",
+    "mse": 3.2897714005474357,
+    "nll": 1.9543293820061252,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.836948133145567
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "shuffled_rate_update",
+    "mse": 1.0334041618877814,
+    "nll": 1.3930634841910625,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.745220988683394
+  },
+  {
+    "coverage80": 0.7567567567567568,
+    "events": 37,
+    "model": "shuffled_rate_update",
+    "mse": 4.2045148756797275,
+    "nll": 2.181869610850069,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.27954021873834
+  },
+  {
+    "coverage80": 0.7884615384615384,
+    "events": 52,
+    "model": "rate_scale_update",
+    "mse": 3.093817216741209,
+    "nll": 1.9193879054807557,
+    "period": "all",
+    "recency": "half_life_16_meetings",
+    "width80": 3.7212864499476916
+  },
+  {
+    "coverage80": 0.8666666666666667,
+    "events": 15,
+    "model": "rate_scale_update",
+    "mse": 1.120929845171171,
+    "nll": 1.4030193230454129,
+    "period": "2019-2020",
+    "recency": "half_life_16_meetings",
+    "width80": 2.62306217937779
+  },
+  {
+    "coverage80": 0.7567567567567568,
+    "events": 37,
+    "model": "rate_scale_update",
+    "mse": 3.893636421431765,
+    "nll": 2.1287265199815697,
+    "period": "2022-2026",
+    "recency": "half_life_16_meetings",
+    "width80": 4.166512505584138
+  }
+]

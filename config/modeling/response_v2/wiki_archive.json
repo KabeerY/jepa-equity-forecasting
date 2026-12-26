@@ -1,0 +1,31 @@
+{
+  "scope": "Pinned retrospective candidate archive; not an approved financial training panel",
+  "archive_url": "https://www.kaggle.com/api/v1/datasets/download/marketneutral/quandl-wiki-prices-us-equites",
+  "archive_sha256": "adfd226694c6f3ec2c56b585d973764180a39a3ec516601721e90096dc1de94f",
+  "publisher_notice_url": "https://web.archive.org/web/20150411011214id_/https://www.quandl.com/data/WIKI",
+  "publisher_notice_sha256": "0e0b9a19b08c0b035c3a839585589bc2ee02db76fc08291d438da5f28a4681a1",
+  "candidate_aliases_not_verified_lineage": {
+    "939640108": {
+      "formation_ticker": "WPO",
+      "archive_ticker": "GHC",
+      "published_date": "2013-11-18",
+      "announced_effective_date": "2013-11-29",
+      "primary_source": "https://www.ghco.com/news-releases/news-release-details/washington-post-company-renamed-graham-holdings/",
+      "scope": "Issuer name/ticker announcement checked via web; class/CUSIP lineage still pending"
+    }
+  },
+  "audited_exit_boundaries": {
+    "DTV": {
+      "date": "2015-07-24",
+      "source": "https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/directv",
+      "verified_consideration_only": {"cash_per_share": 28.5, "successor_ratio": 1.892},
+      "successor_quote_ledger_qualified": false
+    },
+    "PCP": {
+      "date": "2016-01-29",
+      "source": "https://www.berkshirehathaway.com/news/jan2916.pdf",
+      "verified_consideration_only": {"cash_per_share": 235},
+      "original_security_and_action_ledger_qualified": false
+    }
+  }
+}

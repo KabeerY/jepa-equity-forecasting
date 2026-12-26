@@ -1,0 +1,429 @@
+{
+  "PCA_common_center_calibration": [
+    {
+      "dates": 252,
+      "horizon": 1,
+      "k": 1.2646696232572288,
+      "rows": 93240,
+      "unbounded_k": 1.2646696232572288
+    },
+    {
+      "dates": 248,
+      "horizon": 5,
+      "k": 1.3385910595938881,
+      "rows": 91756,
+      "unbounded_k": 1.3385910595938881
+    },
+    {
+      "dates": 233,
+      "horizon": 20,
+      "k": 1.947864090727947,
+      "rows": 86191,
+      "unbounded_k": 1.947864090727947
+    }
+  ],
+  "PCA_horizon_metrics": {
+    "1": {
+      "CRPS": 0.010402065320355775,
+      "NLL": -2.55168803634727,
+      "dates": 915,
+      "outcomes": 263332
+    },
+    "20": {
+      "CRPS": 0.05229993797253395,
+      "NLL": -0.8918188744575686,
+      "dates": 896,
+      "outcomes": 257823
+    },
+    "5": {
+      "CRPS": 0.023935236446002518,
+      "NLL": -1.7409070537814832,
+      "dates": 911,
+      "outcomes": 262172
+    }
+  },
+  "comparisons": {
+    "126": {
+      "JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022710475563807574,
+            0.006371715845354834
+          ],
+          "CI97_5": [
+            -0.02434409831922139,
+            0.00902463676976167
+          ],
+          "point": -0.008422987051955655,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__FF",
+        "control_score": 1.3354805134458527,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.017270173678071835,
+            0.004774945941614161
+          ],
+          "CI97_5": [
+            -0.018549945153624462,
+            0.006694573083048163
+          ],
+          "point": -0.0063070834558434504,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            -0.08227023147244739,
+            -0.04671598369149696
+          ],
+          "CI97_5": [
+            -0.08452330680451736,
+            -0.044148995381618754
+          ],
+          "point": -0.06795772894419949,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__PP",
+        "control_score": 1.2759457715536089,
+        "relative_gain": {
+          "CI95": [
+            -0.06571135865820196,
+            -0.03630361260227125
+          ],
+          "CI97_5": [
+            -0.06732117405460693,
+            -0.034111650429069745
+          ],
+          "point": -0.05326067177718159,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.015132037388403774,
+            0.0052610218389191775
+          ],
+          "CI97_5": [
+            -0.016608273237671452,
+            0.006205179555684938
+          ],
+          "point": -0.0037913372623066266,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__SS",
+        "control_score": 1.3401121632355018,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.011388515417356521,
+            0.0039615077243873465
+          ],
+          "CI97_5": [
+            -0.012557350286806103,
+            0.004625990196280996
+          ],
+          "point": -0.002829119357556614,
+          "units": "fraction of control score"
+        }
+      },
+      "credit_closure_max_absolute_error": 0.0,
+      "shape_credit": {
+        "CI95": [
+          -0.0010399768959088174,
+          0.005213781355346261
+        ],
+        "CI97_5": [
+          -0.0012192187143337378,
+          0.00564600725341336
+        ],
+        "point": 0.0017493833848136742,
+        "units": "normalized CRPS units"
+      },
+      "spread_credit": {
+        "CI95": [
+          -0.014906566040850295,
+          0.0013503895030334407
+        ],
+        "CI97_5": [
+          -0.016451079099539946,
+          0.0018582785320368086
+        ],
+        "point": -0.005540720647120301,
+        "units": "normalized CRPS units"
+      }
+    },
+    "21": {
+      "JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.022019789029837124,
+            0.00713842618219943
+          ],
+          "CI97_5": [
+            -0.024085261062934536,
+            0.009422295897421738
+          ],
+          "point": -0.008422987051955655,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__FF",
+        "control_score": 1.3354805134458527,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.016650433338270765,
+            0.005267275750977538
+          ],
+          "CI97_5": [
+            -0.01810523528644299,
+            0.0068966255907109
+          ],
+          "point": -0.0063070834558434504,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            -0.08427617164999554,
+            -0.04876824911756441
+          ],
+          "CI97_5": [
+            -0.08686817249844701,
+            -0.04632152568429001
+          ],
+          "point": -0.06795772894419949,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__PP",
+        "control_score": 1.2759457715536089,
+        "relative_gain": {
+          "CI95": [
+            -0.06644223189222875,
+            -0.037684619213767985
+          ],
+          "CI97_5": [
+            -0.0682558692792847,
+            -0.035934480638453
+          ],
+          "point": -0.05326067177718159,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.014427984875001553,
+            0.005608494857937174
+          ],
+          "CI97_5": [
+            -0.016470302975990895,
+            0.006478697333690615
+          ],
+          "point": -0.0037913372623066266,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__SS",
+        "control_score": 1.3401121632355018,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.010788781527191635,
+            0.004128762766078494
+          ],
+          "CI97_5": [
+            -0.012310975528779536,
+            0.004792366300584608
+          ],
+          "point": -0.002829119357556614,
+          "units": "fraction of control score"
+        }
+      },
+      "credit_closure_max_absolute_error": 0.0,
+      "shape_credit": {
+        "CI95": [
+          -0.0013262312381040946,
+          0.005040182216203528
+        ],
+        "CI97_5": [
+          -0.0015898698489077365,
+          0.005357076694678908
+        ],
+        "point": 0.0017493833848136742,
+        "units": "normalized CRPS units"
+      },
+      "spread_credit": {
+        "CI95": [
+          -0.014395316779138018,
+          0.0019141245019747002
+        ],
+        "CI97_5": [
+          -0.015771170313344754,
+          0.002853784557887531
+        ],
+        "point": -0.005540720647120301,
+        "units": "normalized CRPS units"
+      }
+    },
+    "63": {
+      "JEPA_vs_FIXED": {
+        "absolute_gain": {
+          "CI95": [
+            -0.021943671430101064,
+            0.007860395398353547
+          ],
+          "CI97_5": [
+            -0.02328948275218024,
+            0.010115955622797207
+          ],
+          "point": -0.008422987051955655,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__FF",
+        "control_score": 1.3354805134458527,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.01663003956061142,
+            0.005800297252437587
+          ],
+          "CI97_5": [
+            -0.017693229332585943,
+            0.007569306845102921
+          ],
+          "point": -0.0063070834558434504,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_PCA": {
+        "absolute_gain": {
+          "CI95": [
+            -0.08280229222692356,
+            -0.04565661828839957
+          ],
+          "CI97_5": [
+            -0.0858051872509881,
+            -0.04290531471626176
+          ],
+          "point": -0.06795772894419949,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__PP",
+        "control_score": 1.2759457715536089,
+        "relative_gain": {
+          "CI95": [
+            -0.06543589190832336,
+            -0.0349246621342281
+          ],
+          "CI97_5": [
+            -0.06782533820289703,
+            -0.033066700946948
+          ],
+          "point": -0.05326067177718159,
+          "units": "fraction of control score"
+        }
+      },
+      "JEPA_vs_SUP": {
+        "absolute_gain": {
+          "CI95": [
+            -0.013823248738796473,
+            0.006264980073058182
+          ],
+          "CI97_5": [
+            -0.01585392741599748,
+            0.007564107692868111
+          ],
+          "point": -0.0037913372623066266,
+          "units": "normalized CRPS units"
+        },
+        "candidate": "swap__JJ",
+        "candidate_score": 1.3439035004978084,
+        "control": "swap__SS",
+        "control_score": 1.3401121632355018,
+        "material_1pct_and_positive_adjusted_lower": false,
+        "relative_gain": {
+          "CI95": [
+            -0.010431562550043613,
+            0.0046153465931507145
+          ],
+          "CI97_5": [
+            -0.01202135044781278,
+            0.005524879969906616
+          ],
+          "point": -0.002829119357556614,
+          "units": "fraction of control score"
+        }
+      },
+      "credit_closure_max_absolute_error": 0.0,
+      "shape_credit": {
+        "CI95": [
+          -0.0010695905289596352,
+          0.005190294934694095
+        ],
+        "CI97_5": [
+          -0.0013022273340988293,
+          0.005585189298572491
+        ],
+        "point": 0.0017493833848136742,
+        "units": "normalized CRPS units"
+      },
+      "spread_credit": {
+        "CI95": [
+          -0.014037252350310048,
+          0.0024229027400337524
+        ],
+        "CI97_5": [
+          -0.015834292463995328,
+          0.0033006576861284217
+        ],
+        "point": -0.005540720647120301,
+        "units": "normalized CRPS units"
+      }
+    }
+  },
+  "dates_per_horizon": [
+    915,
+    911,
+    896
+  ],
+  "fold": "development",
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "interval_interpretation": "95 percent descriptive intervals; 97.5 percent intervals implement Bonferroni only for the two prespecified common-mean objective comparisons; other 97.5 percent intervals are extra descriptive summaries.",
+  "material_objective_advantage": false,
+  "point_scores": {
+    "swap__FF": 1.3354805134458527,
+    "swap__JJ": 1.3439035004978084,
+    "swap__JS": 1.3459548196015578,
+    "swap__PP": 1.2759457715536089,
+    "swap__SJ": 1.3386647155696239,
+    "swap__SS": 1.3401121632355018
+  },
+  "role": "fit",
+  "seed_treatment": "five paired training seeds; average scores, not forecasts",
+  "study": "E21 common-center uncertainty",
+  "units": "fit-normalized CRPS; equal dates within horizon, equal horizons"
+}

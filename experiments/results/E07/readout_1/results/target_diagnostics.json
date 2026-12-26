@@ -1,0 +1,327 @@
+{
+  "status": "post-fit exploratory diagnostic, no model selection or neural update",
+  "source_sha256": "65d7e1a4a148f1c383b9105ad3ffcd68614c65370d0edd5a69e03c75eb96fd0e",
+  "scope": "Fresh synthetic train-law episodes; hidden response coefficients fit only separate diagnostic linear probes, never the representation or its deployed head. Probe accuracy is not sufficiency. Gradient ratios are local endpoint diagnostics, not a causal attribution experiment.",
+  "rows": [
+    {
+      "seed": 20261041,
+      "arm": "static_direct",
+      "state_response_probe_r2": 0.5773792899565607,
+      "state_nuisance_probe_r2": 0.7871258152498088
+    },
+    {
+      "seed": 20261041,
+      "arm": "adaptive_direct",
+      "state_response_probe_r2": 0.6216884655439,
+      "state_nuisance_probe_r2": 0.4268080256248937
+    },
+    {
+      "seed": 20261041,
+      "arm": "adaptive_ema",
+      "state_response_probe_r2": 0.6207116370240868,
+      "state_nuisance_probe_r2": 0.5730264735966848,
+      "future_target_prediction_r2": 0.26895453132209834,
+      "target_mean_square_error": 0.057320207357406616,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.0069891983876004815,
+      "gradient_cosine_mean": 0.34646421764045954
+    },
+    {
+      "seed": 20261041,
+      "arm": "adaptive_response_ema",
+      "state_response_probe_r2": 0.6216213790262515,
+      "state_nuisance_probe_r2": 0.427638736939692,
+      "future_target_prediction_r2": 0.26714327412616656,
+      "target_mean_square_error": 0.05709223076701164,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.006032532837707549,
+      "gradient_cosine_mean": 0.4183647856116295
+    },
+    {
+      "seed": 20261041,
+      "arm": "adaptive_fixed",
+      "state_response_probe_r2": 0.6215042314593465,
+      "state_nuisance_probe_r2": 0.4350481817416202,
+      "future_target_prediction_r2": 0.30002780891290814,
+      "target_mean_square_error": 0.7159411311149597,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.1592704802751541,
+      "gradient_cosine_mean": 0.7009703069925308
+    },
+    {
+      "seed": 20261041,
+      "arm": "prefix_direct",
+      "state_response_probe_r2": 0.33650567392679287,
+      "state_nuisance_probe_r2": 0.031970786495186254
+    },
+    {
+      "seed": 20261041,
+      "arm": "attention_direct",
+      "state_response_probe_r2": 0.6201348042781647,
+      "state_nuisance_probe_r2": 0.06003459170322745
+    },
+    {
+      "seed": 20261041,
+      "arm": "attention_response_ema",
+      "state_response_probe_r2": 0.623786079985766,
+      "state_nuisance_probe_r2": 0.053704518689604464,
+      "future_target_prediction_r2": 0.47546443964945995,
+      "target_mean_square_error": 0.35976138710975647,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.0595180494710803,
+      "gradient_cosine_mean": 0.5447335131466389
+    },
+    {
+      "seed": 20261042,
+      "arm": "static_direct",
+      "state_response_probe_r2": 0.552410501646878,
+      "state_nuisance_probe_r2": 0.6171655911035285
+    },
+    {
+      "seed": 20261042,
+      "arm": "adaptive_direct",
+      "state_response_probe_r2": 0.5735222875778012,
+      "state_nuisance_probe_r2": 0.7272066966000315
+    },
+    {
+      "seed": 20261042,
+      "arm": "adaptive_ema",
+      "state_response_probe_r2": 0.5683805859578686,
+      "state_nuisance_probe_r2": 0.7768688117730482,
+      "future_target_prediction_r2": 0.20846542860704165,
+      "target_mean_square_error": 0.054457586258649826,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.003512115858029574,
+      "gradient_cosine_mean": 0.36776308715343475
+    },
+    {
+      "seed": 20261042,
+      "arm": "adaptive_response_ema",
+      "state_response_probe_r2": 0.5751743404290256,
+      "state_nuisance_probe_r2": 0.7179211694948936,
+      "future_target_prediction_r2": 0.1960802289196384,
+      "target_mean_square_error": 0.05416352301836014,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.0029551591724157333,
+      "gradient_cosine_mean": 0.4253529720008373
+    },
+    {
+      "seed": 20261042,
+      "arm": "adaptive_fixed",
+      "state_response_probe_r2": 0.5855595265552936,
+      "state_nuisance_probe_r2": 0.6370478880360029,
+      "future_target_prediction_r2": 0.3037930588451485,
+      "target_mean_square_error": 0.7077186703681946,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.07664485648274422,
+      "gradient_cosine_mean": 0.7398533895611763
+    },
+    {
+      "seed": 20261042,
+      "arm": "prefix_direct",
+      "state_response_probe_r2": 0.3536416375758178,
+      "state_nuisance_probe_r2": 0.0661683860387382
+    },
+    {
+      "seed": 20261042,
+      "arm": "attention_direct",
+      "state_response_probe_r2": 0.6304922834193643,
+      "state_nuisance_probe_r2": 0.6472397388131361
+    },
+    {
+      "seed": 20261042,
+      "arm": "attention_response_ema",
+      "state_response_probe_r2": 0.6310318164391783,
+      "state_nuisance_probe_r2": 0.7151646174644846,
+      "future_target_prediction_r2": 0.48199098150916875,
+      "target_mean_square_error": 0.3356638550758362,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.07182546192780137,
+      "gradient_cosine_mean": 0.7762950584292412
+    },
+    {
+      "seed": 20261043,
+      "arm": "static_direct",
+      "state_response_probe_r2": 0.5778533961704138,
+      "state_nuisance_probe_r2": 0.6360021393140644
+    },
+    {
+      "seed": 20261043,
+      "arm": "adaptive_direct",
+      "state_response_probe_r2": 0.6387849329551033,
+      "state_nuisance_probe_r2": 0.6883222582068392
+    },
+    {
+      "seed": 20261043,
+      "arm": "adaptive_ema",
+      "state_response_probe_r2": 0.639247470374451,
+      "state_nuisance_probe_r2": 0.7338691358266914,
+      "future_target_prediction_r2": 0.21600156095508716,
+      "target_mean_square_error": 0.05309285596013069,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.0036567554634530097,
+      "gradient_cosine_mean": 0.4358761515468359
+    },
+    {
+      "seed": 20261043,
+      "arm": "adaptive_response_ema",
+      "state_response_probe_r2": 0.6384981078249271,
+      "state_nuisance_probe_r2": 0.6866674935689543,
+      "future_target_prediction_r2": 0.2047732444847985,
+      "target_mean_square_error": 0.05296066403388977,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.0028241691761650145,
+      "gradient_cosine_mean": 0.5750822052359581
+    },
+    {
+      "seed": 20261043,
+      "arm": "adaptive_fixed",
+      "state_response_probe_r2": 0.6418315769040327,
+      "state_nuisance_probe_r2": 0.7157183148600774,
+      "future_target_prediction_r2": 0.3017975316980285,
+      "target_mean_square_error": 0.7078526616096497,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.1312225665897131,
+      "gradient_cosine_mean": 0.700233731418848
+    },
+    {
+      "seed": 20261043,
+      "arm": "prefix_direct",
+      "state_response_probe_r2": 0.3413463348090295,
+      "state_nuisance_probe_r2": 0.060851258790247664
+    },
+    {
+      "seed": 20261043,
+      "arm": "attention_direct",
+      "state_response_probe_r2": 0.5515652170390958,
+      "state_nuisance_probe_r2": 0.4590063569045383
+    },
+    {
+      "seed": 20261043,
+      "arm": "attention_response_ema",
+      "state_response_probe_r2": 0.5523066148296844,
+      "state_nuisance_probe_r2": 0.4597821345140648,
+      "future_target_prediction_r2": 0.49333960540912747,
+      "target_mean_square_error": 0.27788296341896057,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.048625283408910036,
+      "gradient_cosine_mean": 0.6872484646737576
+    },
+    {
+      "seed": 20261044,
+      "arm": "static_direct",
+      "state_response_probe_r2": 0.5677538217662234,
+      "state_nuisance_probe_r2": 0.7540142849123329
+    },
+    {
+      "seed": 20261044,
+      "arm": "adaptive_direct",
+      "state_response_probe_r2": 0.6358237064762448,
+      "state_nuisance_probe_r2": 0.7183678066670531
+    },
+    {
+      "seed": 20261044,
+      "arm": "adaptive_ema",
+      "state_response_probe_r2": 0.6350740212887119,
+      "state_nuisance_probe_r2": 0.7651260036942935,
+      "future_target_prediction_r2": 0.32713882891592294,
+      "target_mean_square_error": 0.04734507203102112,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.003491283132461831,
+      "gradient_cosine_mean": 0.23061849223449826
+    },
+    {
+      "seed": 20261044,
+      "arm": "adaptive_response_ema",
+      "state_response_probe_r2": 0.6356446826035813,
+      "state_nuisance_probe_r2": 0.7163180343805916,
+      "future_target_prediction_r2": 0.32011981650171817,
+      "target_mean_square_error": 0.047385938465595245,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.003081369723076932,
+      "gradient_cosine_mean": 0.34354568738490343
+    },
+    {
+      "seed": 20261044,
+      "arm": "adaptive_fixed",
+      "state_response_probe_r2": 0.6396685020924643,
+      "state_nuisance_probe_r2": 0.7370246225862378,
+      "future_target_prediction_r2": 0.30077286147499815,
+      "target_mean_square_error": 0.7039152383804321,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.12153536826372147,
+      "gradient_cosine_mean": 0.8073130622506142
+    },
+    {
+      "seed": 20261044,
+      "arm": "prefix_direct",
+      "state_response_probe_r2": 0.37350706500340397,
+      "state_nuisance_probe_r2": 0.02858132275944103
+    },
+    {
+      "seed": 20261044,
+      "arm": "attention_direct",
+      "state_response_probe_r2": 0.5502792719127573,
+      "state_nuisance_probe_r2": 0.8739406368109822
+    },
+    {
+      "seed": 20261044,
+      "arm": "attention_response_ema",
+      "state_response_probe_r2": 0.5532200135768877,
+      "state_nuisance_probe_r2": 0.876861376775212,
+      "future_target_prediction_r2": 0.5199451543795237,
+      "target_mean_square_error": 0.2108333706855774,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.04063575388863683,
+      "gradient_cosine_mean": 0.7457361221313477
+    },
+    {
+      "seed": 20261045,
+      "arm": "static_direct",
+      "state_response_probe_r2": 0.5461332495295554,
+      "state_nuisance_probe_r2": 0.7185979182799316
+    },
+    {
+      "seed": 20261045,
+      "arm": "adaptive_direct",
+      "state_response_probe_r2": 0.5868389142797193,
+      "state_nuisance_probe_r2": 0.8428537726926862
+    },
+    {
+      "seed": 20261045,
+      "arm": "adaptive_ema",
+      "state_response_probe_r2": 0.5946119709851357,
+      "state_nuisance_probe_r2": 0.8695433373119544,
+      "future_target_prediction_r2": 0.20309677225099365,
+      "target_mean_square_error": 0.05718586966395378,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.004178770206635818,
+      "gradient_cosine_mean": 0.4875488951802254
+    },
+    {
+      "seed": 20261045,
+      "arm": "adaptive_response_ema",
+      "state_response_probe_r2": 0.5861954523778075,
+      "state_nuisance_probe_r2": 0.8482975482424038,
+      "future_target_prediction_r2": 0.18319726804026049,
+      "target_mean_square_error": 0.05685492977499962,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.003803186264121905,
+      "gradient_cosine_mean": 0.6126162111759186
+    },
+    {
+      "seed": 20261045,
+      "arm": "adaptive_fixed",
+      "state_response_probe_r2": 0.5854926154828118,
+      "state_nuisance_probe_r2": 0.7738280807766502,
+      "future_target_prediction_r2": 0.28733598472546507,
+      "target_mean_square_error": 0.7130862474441528,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.08709346130490303,
+      "gradient_cosine_mean": 0.6551432758569717
+    },
+    {
+      "seed": 20261045,
+      "arm": "prefix_direct",
+      "state_response_probe_r2": 0.33937806872130816,
+      "state_nuisance_probe_r2": 0.08344179048901124
+    },
+    {
+      "seed": 20261045,
+      "arm": "attention_direct",
+      "state_response_probe_r2": 0.6227968980690107,
+      "state_nuisance_probe_r2": 0.6218911982126757
+    },
+    {
+      "seed": 20261045,
+      "arm": "attention_response_ema",
+      "state_response_probe_r2": 0.6219633138277151,
+      "state_nuisance_probe_r2": 0.6729125582062421,
+      "future_target_prediction_r2": 0.48526788477275695,
+      "target_mean_square_error": 0.37922370433807373,
+      "weighted_aux_to_proper_gradient_norm_mean": 0.054948929231613874,
+      "gradient_cosine_mean": 0.6854278892278671
+    }
+  ]
+}

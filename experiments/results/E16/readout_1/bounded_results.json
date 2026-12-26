@@ -1,0 +1,393 @@
+{
+  "scope": "bounded synthetic moment diagnostic; not sequential test or learned JEPA",
+  "protocol_sha256": "def0bd63e9792ef3c62d4b4d560a49c0a5523d02d39e5125899def7a97236aca",
+  "cutoff": 2.638257273476751,
+  "rows": [
+    {
+      "packet_length_per_period": 20,
+      "world": "base",
+      "method": "raw_response_moments",
+      "rejections": 11,
+      "replications": 500,
+      "fraction": 0.022
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "base",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 21,
+      "replications": 500,
+      "fraction": 0.042
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "base",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 37,
+      "replications": 500,
+      "fraction": 0.074
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "base",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 23,
+      "replications": 500,
+      "fraction": 0.046
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "volatility_shift",
+      "method": "raw_response_moments",
+      "rejections": 22,
+      "replications": 500,
+      "fraction": 0.044
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 19,
+      "replications": 500,
+      "fraction": 0.038
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "volatility_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 40,
+      "replications": 500,
+      "fraction": 0.08
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 31,
+      "replications": 500,
+      "fraction": 0.062
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "correlation_shift",
+      "method": "raw_response_moments",
+      "rejections": 24,
+      "replications": 500,
+      "fraction": 0.048
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 13,
+      "replications": 500,
+      "fraction": 0.026
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "correlation_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 36,
+      "replications": 500,
+      "fraction": 0.072
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 22,
+      "replications": 500,
+      "fraction": 0.044
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "mechanism_change",
+      "method": "raw_response_moments",
+      "rejections": 69,
+      "replications": 500,
+      "fraction": 0.138
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 178,
+      "replications": 500,
+      "fraction": 0.356
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "mechanism_change",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 202,
+      "replications": 500,
+      "fraction": 0.404
+    },
+    {
+      "packet_length_per_period": 20,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 336,
+      "replications": 500,
+      "fraction": 0.672
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "base",
+      "method": "raw_response_moments",
+      "rejections": 17,
+      "replications": 500,
+      "fraction": 0.034
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "base",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 24,
+      "replications": 500,
+      "fraction": 0.048
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "base",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 44,
+      "replications": 500,
+      "fraction": 0.088
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "base",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 29,
+      "replications": 500,
+      "fraction": 0.058
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "volatility_shift",
+      "method": "raw_response_moments",
+      "rejections": 106,
+      "replications": 500,
+      "fraction": 0.212
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 27,
+      "replications": 500,
+      "fraction": 0.054
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "volatility_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 45,
+      "replications": 500,
+      "fraction": 0.09
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 21,
+      "replications": 500,
+      "fraction": 0.042
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "correlation_shift",
+      "method": "raw_response_moments",
+      "rejections": 88,
+      "replications": 500,
+      "fraction": 0.176
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 17,
+      "replications": 500,
+      "fraction": 0.034
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "correlation_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 24,
+      "replications": 500,
+      "fraction": 0.048
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 15,
+      "replications": 500,
+      "fraction": 0.03
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "mechanism_change",
+      "method": "raw_response_moments",
+      "rejections": 371,
+      "replications": 500,
+      "fraction": 0.742
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "mechanism_change",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 499,
+      "replications": 500,
+      "fraction": 0.998
+    },
+    {
+      "packet_length_per_period": 60,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "base",
+      "method": "raw_response_moments",
+      "rejections": 14,
+      "replications": 500,
+      "fraction": 0.028
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "base",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 22,
+      "replications": 500,
+      "fraction": 0.044
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "base",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 34,
+      "replications": 500,
+      "fraction": 0.068
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "base",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 13,
+      "replications": 500,
+      "fraction": 0.026
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "volatility_shift",
+      "method": "raw_response_moments",
+      "rejections": 281,
+      "replications": 500,
+      "fraction": 0.562
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 29,
+      "replications": 500,
+      "fraction": 0.058
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "volatility_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 39,
+      "replications": 500,
+      "fraction": 0.078
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "volatility_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 29,
+      "replications": 500,
+      "fraction": 0.058
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "correlation_shift",
+      "method": "raw_response_moments",
+      "rejections": 286,
+      "replications": 500,
+      "fraction": 0.572
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 16,
+      "replications": 500,
+      "fraction": 0.032
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "correlation_shift",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 22,
+      "replications": 500,
+      "fraction": 0.044
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "correlation_shift",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 28,
+      "replications": 500,
+      "fraction": 0.056
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "mechanism_change",
+      "method": "raw_response_moments",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_propensity",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "mechanism_change",
+      "method": "orthogonal_estimated_propensity",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    },
+    {
+      "packet_length_per_period": 126,
+      "world": "mechanism_change",
+      "method": "orthogonal_oracle_outcome",
+      "rejections": 500,
+      "replications": 500,
+      "fraction": 1.0
+    }
+  ],
+  "seconds": 3.6511397499998566,
+  "neural_optimizer_updates": 0
+}
