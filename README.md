@@ -48,8 +48,6 @@ The reference snapshot contains **486 supported companies from 503 candidates**,
 
 Requirements: **Python 3.12+**, **Node.js 22.13+** and Git.
 
-The application source import is in progress. These commands describe the complete source tree.
-
 ```bash
 python3.12 -m venv .venv
 make setup

@@ -1,0 +1,379 @@
+{
+  "checked_on": "2026-12-03",
+  "basis": "Presentation summaries of experiments/studies.json and linked original readouts",
+  "items": [
+    {
+      "id": "E01",
+      "phase": "Foundations",
+      "question": "Can an encoder learn a useful financial state?",
+      "architecture": [
+        "Daily features",
+        "Masked JEPA encoder",
+        "Representation probes"
+      ],
+      "data": "Single-session financial features.",
+      "finding": "Representation quality improved, but future prediction did not establish an advantage.",
+      "compute": "An MPS run failure is recorded; hardware differs by run",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E02",
+      "phase": "Foundations",
+      "question": "What should a learned state preserve?",
+      "architecture": [
+        "Constructed mechanisms",
+        "Competing states",
+        "Observable counterexamples"
+      ],
+      "data": "Analytical and synthetic examples.",
+      "finding": "Rank and latent geometry alone cannot establish predictive usefulness.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E03",
+      "phase": "Foundations",
+      "question": "Does dependence matter for portfolio questions?",
+      "architecture": [
+        "Eight ETF returns",
+        "Fixed marginals",
+        "Copula / joint scenarios",
+        "Portfolio scoring"
+      ],
+      "data": "Eight ETFs; 831 disjoint five-session targets.",
+      "finding": "Dependence mattered, but simpler classical dependence models remained competitive.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E04",
+      "phase": "Foundations",
+      "question": "Can new observations improve a forecast?",
+      "architecture": [
+        "512-session history",
+        "32-wide GRU",
+        "Gaussian revision",
+        "Matched controls"
+      ],
+      "data": "Eight ETFs with a restricted update information stream.",
+      "finding": "The small JEPA gain was below the practical threshold and did not survive stronger controls.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E05",
+      "phase": "Response learning",
+      "question": "Which future target preserves a response mechanism?",
+      "architecture": [
+        "Synthetic shocks",
+        "Alternative future targets",
+        "Response prediction",
+        "Controls"
+      ],
+      "data": "Constructed linear and nonlinear response worlds; 120 trained fits.",
+      "finding": "Target design mattered more than simply attaching a JEPA loss.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E06",
+      "phase": "Response learning",
+      "question": "Does the coordinate system change the answer?",
+      "architecture": [
+        "Past / future packets",
+        "Response-state learner",
+        "Direct / EMA / fixed",
+        "Readout comparison"
+      ],
+      "data": "Affine response worlds; 60 parents and 60 matched heads.",
+      "finding": "Operator coordinates were substantially more useful than poorly aligned raw coordinates.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E07",
+      "phase": "Response learning",
+      "question": "Can a model adapt when the mechanism changes?",
+      "architecture": [
+        "Changing response world",
+        "GRU / attention",
+        "Gradient-calibrated losses",
+        "Recent statistical controls"
+      ],
+      "data": "Stable, abrupt and gradual synthetic changes.",
+      "finding": "Adaptation helped; a consistent additional JEPA advantage was not established.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E08",
+      "phase": "Response learning",
+      "question": "Do real policy events expose a useful signal?",
+      "architecture": [
+        "Monetary-policy events",
+        "Observed market response",
+        "Conditional models",
+        "Continuation tests"
+      ],
+      "data": "Recorded monetary-policy events and financial observations.",
+      "finding": "Event timing and available continuation information limited the forecasting signal.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E09",
+      "phase": "Response learning",
+      "question": "Is an anchor-based teacher invariant to the environment?",
+      "architecture": [
+        "Factor scenarios",
+        "Company response kernel",
+        "Anchor teacher",
+        "Invariance tests"
+      ],
+      "data": "Analytical response examples and sampled packets.",
+      "finding": "The anchor teacher changed when the environment changed, even with an unchanged mechanism.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E10",
+      "phase": "Company models",
+      "question": "Do stock histories support a financial JEPA advantage?",
+      "architecture": [
+        "126-session history",
+        "16D company state",
+        "Direct / fixed / JEPA",
+        "Held-out evaluation"
+      ],
+      "data": "32-name historical pilot; about 49,253 fit cases.",
+      "finding": "The historical pilot did not establish a robust JEPA advantage.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E11",
+      "phase": "Company models",
+      "question": "What changes when market drivers are included?",
+      "architecture": [
+        "Stock + market history",
+        "Scenario-response model",
+        "Intercept diagnostics",
+        "Simple references"
+      ],
+      "data": "Shared-market stock pilot; 24 fits and 48,000 updates.",
+      "finding": "Simple references remained strong; the forecast intercept was a useful weakness to diagnose.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E12",
+      "phase": "Company models",
+      "question": "Can company facts improve the integrated model?",
+      "architecture": [
+        "Company / market encoders",
+        "Dated SEC facts",
+        "Anchored response heads",
+        "Future-packet teacher"
+      ],
+      "data": "Corrected 32-issuer filing cache; 30 parents across six variants.",
+      "finding": "The filing source needed repair; the corrected study still did not qualify the broad claims.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E13",
+      "phase": "Company models",
+      "question": "Do recent exposure estimates persist?",
+      "architecture": [
+        "Past exposures",
+        "Conservative update",
+        "Two future windows",
+        "Persistence detector"
+      ],
+      "data": "Observed company exposures plus planted-change checks.",
+      "finding": "Small gains failed the declared persistence and detection thresholds.",
+      "compute": "Statistical calculations; no neural fitting",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E14",
+      "phase": "Company models",
+      "question": "Was the model missing useful information?",
+      "architecture": [
+        "Core / richer inputs",
+        "Source qualification",
+        "Ridge / tree controls",
+        "Omitted-driver checks"
+      ],
+      "data": "Qualified activity/liquidity inputs and dated cash-flow/capex facts.",
+      "finding": "Richer observations helped activity; missing drivers could create misleading anomaly signals.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E15",
+      "phase": "Company models",
+      "question": "Does richer information help at a larger scale?",
+      "architecture": [
+        "126-session inputs",
+        "64D encoder",
+        "SUP / JEPA / fixed",
+        "Matched head repairs"
+      ],
+      "data": "30 parents; 1,278,540 parent updates; core and richer information views.",
+      "finding": "Richer inputs improved future activity; JEPA-specific risk gains remained uncertain.",
+      "compute": "Two CPU workers for the parent campaign",
+      "duration": "About 1.25 hours elapsed; about 2.44 summed worker hours (parent campaign)"
+    },
+    {
+      "id": "E16",
+      "phase": "Function targets",
+      "question": "Can a conditional function be a better target?",
+      "architecture": [
+        "Short future packets",
+        "Common market queries",
+        "Function estimates",
+        "Nuisance / power tests"
+      ],
+      "data": "Analytical and synthetic function-response tests.",
+      "finding": "Common-query functions helped clarify the object, but short packets and misspecification limited it.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E17",
+      "phase": "Function targets",
+      "question": "Is the learned teacher statistically qualified?",
+      "architecture": [
+        "Financial future packets",
+        "Function coder",
+        "Float64 repairs",
+        "Independent qualification"
+      ],
+      "data": "6,936 financial packets and a synthetic qualification grid.",
+      "finding": "A numerical solve defect was repaired; qualification problems remained after that repair.",
+      "compute": "Corrected qualification uses float64 CPU solves; MPS lacked required precision",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E18",
+      "phase": "Function targets",
+      "question": "Can geometry and shrinkage bias be repaired?",
+      "architecture": [
+        "Common query bank",
+        "Whitened function metric",
+        "Bias / rehearsal repairs",
+        "Frozen-state checks"
+      ],
+      "data": "288 invariance checks; 84 estimator settings; adaptation rehearsal.",
+      "finding": "Coordinate invariance was repaired; sampling uncertainty and variance still mattered.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E19",
+      "phase": "Function targets",
+      "question": "Does the function target help a forecasting student?",
+      "architecture": [
+        "Shared historical encoder",
+        "Direct / fixed / learned targets",
+        "Matched maturity rules",
+        "Student comparison"
+      ],
+      "data": "Matched financial student arms with 60-session function packets.",
+      "finding": "The frozen learned-function branch did not earn continuation; small fixed-target findings were retained.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E20",
+      "phase": "Function targets",
+      "question": "Does pretraining transfer to company cash generation?",
+      "architecture": [
+        "Historical encoder",
+        "Four pretraining starts",
+        "Cash-generation head",
+        "Label-budget controls"
+      ],
+      "data": "Reported cash generation; 45 neural fits and three paired seeds.",
+      "finding": "The JEPA transfer recipe did not establish a reliable benefit over simpler starts.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E21",
+      "phase": "Current build",
+      "question": "Which architecture and objective should be retained?",
+      "architecture": [
+        "252-session history",
+        "Shared attention encoder",
+        "Prior-anchored heads",
+        "Matched objective study"
+      ],
+      "data": "531,853 eligible fit examples; 278 fit issuers; five-seed controls.",
+      "finding": "A coordinated comparison selected the practical recipe without establishing a material JEPA objective advantage.",
+      "compute": "Local runs plus verified Kaggle GPU jobs for selected GRU/TCN and matched objectives",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E22",
+      "phase": "Current build",
+      "question": "Can the retained recipe produce reproducible forecasts?",
+      "architecture": [
+        "Qualified inputs",
+        "One-pass JEPA refits",
+        "PCA-ridge reference",
+        "Annual + serving packages"
+      ],
+      "data": "Three annual folds plus the serving population; four neural and four PCA refits.",
+      "finding": "Separate annual evidence and a working serving package were produced.",
+      "compute": "Local Apple MPS for measured neural fitting",
+      "duration": "About 4\u20135 minutes per annual one-pass neural fit"
+    },
+    {
+      "id": "E23",
+      "phase": "Current build",
+      "question": "Which delivery issues can be fixed without retraining?",
+      "architecture": [
+        "Frozen model outputs",
+        "Source / mean / scale corrections",
+        "Detector audit",
+        "Corrected delivery"
+      ],
+      "data": "Saved annual/serving forecasts and independent delivery checks.",
+      "finding": "The explicit hybrid improved the original JEPA forecast; the detector remained unqualified.",
+      "compute": "Frozen-weight correction and verification; no neural retraining",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E24",
+      "phase": "Verification",
+      "question": "Can portfolio training improve dependence forecasts?",
+      "architecture": [
+        "Fixed individual marginals",
+        "Classical dependence models",
+        "Matched neural queries",
+        "Hedge / basket audit"
+      ],
+      "data": "Retrospective equity portfolios with matched query budgets.",
+      "finding": "The declared gain gates failed; the architecture campaign was closed.",
+      "compute": "Not specified in the retained summary",
+      "duration": "Wall time not recorded in the summary"
+    },
+    {
+      "id": "E25",
+      "phase": "Verification",
+      "question": "What improved the JEPA forecast?",
+      "architecture": [
+        "Frozen forecasts",
+        "Common mean",
+        "Spread / shape swaps",
+        "Attribution + controls"
+      ],
+      "data": "15 matched models and three annual folds; no encoder retraining.",
+      "finding": "The correction gain came mainly from location; material JEPA-specific uncertainty gains were not established.",
+      "compute": "CPU array calculations; zero encoder updates",
+      "duration": "127.25 seconds from first to last computation receipt; excludes development/review"
+    }
+  ]
+}
