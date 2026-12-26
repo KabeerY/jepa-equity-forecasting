@@ -44,6 +44,16 @@ Retain all 25 study records, including negative and superseded findings. Some hi
 
 Keep scientific implementations, configurations and result snapshots in the source release. Replace administrative file references with maintained study records and keep reporting output under the relevant run or documentation directory. Original run seals and their original source snapshots remain separate historical evidence; maintenance of the public source is not a new experiment or a claim that every historical hash seal was rerun. Saved model tensors, inputs and numerical results remain unchanged.
 
+## Cross-platform runtime — December 26, 2026
+
+Temporary input-inspection snapshots own their memory mappings and close them before returning or raising an error. This also supports sealed input classes without changing their forecasting calculations. Export API paths use forward slashes independently of the host filesystem.
+
+Process-memory reporting is optional telemetry. Use native Windows counters or Unix resource counters, normalise new measurements to bytes, and report null when unavailable. Existing archived run metadata is retained as recorded. These changes do not alter model inputs, losses, weights or saved research results.
+
+The launcher uses the active Python interpreter, starts Windows command scripts through their command processor, and stops the process trees it owns using the platform's supported mechanism. Windows directory-redirection tests use junctions to avoid requiring symbolic-link privileges. CI exercises the portable Python suite on Windows and Ubuntu; the documented setup uses Python 3.12.
+
+Revisit these choices if native platform tests expose leaked mappings, incorrect memory units, changed forecast values or export paths escaping the project directory.
+
 ## Recording future decisions
 
 For a scientific change, record the target, information cutoff, controls, selection rule, evaluation population and evidence that would reverse the decision. For an engineering change, record the behaviour and affected contracts. Link the corresponding protocol, tests or readout.

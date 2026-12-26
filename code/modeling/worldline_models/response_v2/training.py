@@ -6,14 +6,14 @@ import copy
 import hashlib
 import os
 import random
-import resource
-import sys
 import time
 from dataclasses import fields
 from pathlib import Path
 
 import numpy as np
 import torch
+
+from worldline_models.runtime_resources import peak_rss_bytes
 from torch import Tensor
 
 from .schema import digest
@@ -172,8 +172,7 @@ def profile_fixture(dates: int = 2, assets: int = 4, warmup: int = 20, steps: in
         "timed_steps": steps,
         "p50_seconds": float(np.median(timings)),
         "p90_seconds": float(np.quantile(timings, 0.9)),
-        "peak_process_rss_bytes": int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
-        * (1 if sys.platform == "darwin" else 1024),
+        "peak_process_rss_bytes": peak_rss_bytes(),
         "final_fixture_loss": losses[-1],
         "source_hash": source_hash(),
         "torch_version": str(torch.__version__),

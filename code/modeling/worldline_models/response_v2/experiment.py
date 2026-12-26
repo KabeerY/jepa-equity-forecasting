@@ -7,8 +7,6 @@ import json
 import os
 import platform
 import random
-import resource
-import sys
 import time
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
@@ -16,6 +14,8 @@ from pathlib import Path
 
 import numpy as np
 import torch
+
+from worldline_models.runtime_resources import peak_rss_bytes
 
 from .artifacts import write_json
 from .cases import CaseBook, OutcomeBook
@@ -397,8 +397,7 @@ def fit(
         ),
         "checkpoint_sha256": hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
         "auxiliary_calibration": calibration,
-        "peak_process_rss_bytes": int(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
-        * (1 if sys.platform == "darwin" else 1024),
+        "peak_process_rss_bytes": peak_rss_bytes(),
     }
     if (output / "fit_result.json").exists():
         previous = json.loads((output / "fit_result.json").read_text())

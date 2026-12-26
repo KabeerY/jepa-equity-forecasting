@@ -2,13 +2,14 @@ from __future__ import annotations
 
 import json
 import platform
-import resource
 import time
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
+
+from worldline_models.runtime_resources import peak_rss_bytes
 
 from worldline_models.revision.baselines import NormalForecast, fit_correlations
 from worldline_models.revision.data import file_hash, load_data, object_hash, write_json
@@ -281,8 +282,8 @@ def train(
         best_epoch=best_epoch,
         best_selection=best_score,
         elapsed_seconds=elapsed + time.monotonic() - started,
-        max_rss_platform_units=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-        rss_units="bytes" if platform.system() == "Darwin" else "KiB",
+        max_rss_platform_units=peak_rss_bytes(),
+        rss_units="bytes",
         best_sha256=file_hash(output / "best.pt"),
         completed_at_utc=pd.Timestamp.now(tz="UTC").isoformat(),
     )

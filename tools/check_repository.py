@@ -35,7 +35,7 @@ def main():
     parser.add_argument("--json", type=Path)
     args = parser.parse_args()
     issues = []
-    ledger = json.loads((ROOT / "experiments/studies.json").read_text())
+    ledger = json.loads((ROOT / "experiments/studies.json").read_text(encoding="utf-8"))
     for study in ledger["studies"]:
         for path in study["code"] + study["readouts"]:
             if not (ROOT / path).exists():
@@ -56,7 +56,7 @@ def main():
         if not document.exists():
             issues.append({"rule": "missing_current_document", "path": str(document.relative_to(ROOT))})
             continue
-        for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", document.read_text()):
+        for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", document.read_text(encoding="utf-8")):
             target = match.group(1).strip("<>").split("#")[0]
             if not target or target.startswith(("http:", "https:", "mailto:")):
                 continue
@@ -85,7 +85,7 @@ def main():
         for document in docs:
             if not document.exists() or not published(document.relative_to(ROOT).as_posix()):
                 continue
-            for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", document.read_text()):
+            for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", document.read_text(encoding="utf-8")):
                 target = match.group(1).strip("<>").split("#")[0]
                 if not target or target.startswith(("http:", "https:", "mailto:")):
                     continue
@@ -117,7 +117,7 @@ def main():
     result = {"status": "passed" if not issues else "needs_attention", "study_records": len(ledger["studies"]), "current_documents_checked": len(docs), "public_candidates": len(public_files), "candidate_bytes": total_bytes, "issues": issues, "note": "Read-only source and navigation checks; original project code uses MIT and external material retains its own terms."}
     if args.json:
         args.json.parent.mkdir(parents=True, exist_ok=True)
-        args.json.write_text(json.dumps(result, indent=2) + "\n")
+        args.json.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2))
     raise SystemExit(0 if not issues else 1)
 

@@ -13,6 +13,4 @@ Checked December 25, 2026.
 | Evidence limits | No established material JEPA-objective advantage or validated identity-migration detector | [Research history](../experiments/HISTORY.md) |
 | Reproduction | Source and compact readouts are versioned; real forecasts need separate model/data assets | [Asset availability](../experiments/RETENTION.md) |
 
-The research source is available. The application source import is in progress; setup instructions describe the complete project.
-
 The dataset date, forecast issue date and horizon end are distinct. Historical replays retain their actual timing. Internal package names, model IDs and seals preserve their original spelling for compatibility.
