@@ -13,3 +13,6 @@
 *.npz binary
 *.parquet binary
 *.pt binary
+
+# Archived research outputs retain their recorded bytes and checksum identities.
+experiments/results/** -text
