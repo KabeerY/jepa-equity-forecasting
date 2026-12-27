@@ -1,0 +1,766 @@
+{
+  "protocol_sha256": "ac4a825a638a02e21deb9f95493f93e0e60024d824c5bb9e92d59a320776c186",
+  "script_sha256": "fdf39e247f49a68283af6d7894dd170cbc6fe6174d59e39bd0abfa290d35a3ef",
+  "python": "3.12.13",
+  "torch": "2.11.0",
+  "numpy": "2.0.0",
+  "config": {
+    "name": "response_target_mechanism_v1",
+    "declared_at": "2026-10-02",
+    "scope": "Synthetic IID target-design diagnostic; not a finance benchmark, temporal-model validation, or a new JEPA algorithm claim.",
+    "worlds": [
+      "linear",
+      "cubic",
+      "quintic",
+      "erased_history"
+    ],
+    "seeds": [
+      20261002,
+      20261003,
+      20261004,
+      20261005,
+      20261006
+    ],
+    "train_n": 4096,
+    "test_n": 8192,
+    "history_dim": 8,
+    "hidden_dim": 32,
+    "latent_dim": 1,
+    "steps": 800,
+    "batch_size": 256,
+    "learning_rate": 0.002,
+    "ridge": 0.001,
+    "response_noise_sd": 0.5,
+    "nuisance_correlation": 0.99,
+    "torch_threads": 2,
+    "primary_outcome": "Held-out revised-response MSE; all learned representations receive the same ridge response head with shock bases of degrees 1, 3 and 5.",
+    "learned_views": [
+      "future_only",
+      "joint_unrestricted",
+      "joint_restricted_13",
+      "fixed_interactions_13",
+      "fixed_interactions_135"
+    ],
+    "controls": [
+      "random_encoder",
+      "direct_conditional",
+      "raw_history_interactions",
+      "zero_mean",
+      "oracle_exposure"
+    ],
+    "information_contract": "History H exists before independent update U. Y is revealed afterward. Encoders at inference consume H only. Revised heads may consume H-derived state and U; teachers consume U/Y only during fitting. No exposure labels train any model; C is used only for oracle and representation diagnostics.",
+    "teacher_objective": "Learned-view arms maximize batch correlation of one-dimensional history and target embeddings. This is a CCA-style joint-predictive-embedding diagnostic, not a reproduction of the EMA temporal JEPA. Fixed-target arms regress observable interaction features from the history state.",
+    "matched_information": "All arms can use exactly the same 4096 completed (H,U,Y,nuisance-future) training episodes. Direct supervision uses all Y labels. No advantage is credited to a method receiving extra episodes.",
+    "designed_biases": "One-dimensional bottleneck and highly predictable nuisance deliberately stress feature selection. All response heads receive a known polynomial basis covering the generator; this is a positive-control construction, not evidence of discovering financial mechanisms.",
+    "expected_failures": "Future-only target has no population exposure information. Adding U does not guarantee finite bottleneck selection of exposure. Restricting interaction basis to degrees 1 and 3 can miss degree 5. Erasing exposure from H makes accurate revision impossible for every lawful method.",
+    "selection": "Fixed steps, architecture, seed list and worlds; no test-based model selection. Report every arm and world, including failures. No market data or reserved calibration observations are accessed.",
+    "decision": "A repaired target beating future-only pretraining demonstrates a target-design mechanism. Matching fixed features or direct supervision supplies no JEPA-specific novelty. Positive synthetic results do not establish financial transfer."
+  },
+  "elapsed_seconds": 30.16470150000532,
+  "checks": [
+    {
+      "world": "linear",
+      "seed": 20261002,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "linear",
+      "seed": 20261003,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "linear",
+      "seed": 20261004,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "linear",
+      "seed": 20261005,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "linear",
+      "seed": 20261006,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "cubic",
+      "seed": 20261002,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "cubic",
+      "seed": 20261003,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "cubic",
+      "seed": 20261004,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "cubic",
+      "seed": 20261005,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "cubic",
+      "seed": 20261006,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "quintic",
+      "seed": 20261002,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "quintic",
+      "seed": 20261003,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "quintic",
+      "seed": 20261004,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "quintic",
+      "seed": 20261005,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "quintic",
+      "seed": 20261006,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "erased_history",
+      "seed": 20261002,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "erased_history",
+      "seed": 20261003,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "erased_history",
+      "seed": 20261004,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "erased_history",
+      "seed": 20261005,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    },
+    {
+      "world": "erased_history",
+      "seed": 20261006,
+      "encoders_history_only": true,
+      "finite_forecasts": true,
+      "support": 8192
+    }
+  ],
+  "checkpoint_files": [
+    {
+      "path": "results/checkpoints/linear_20261002_future_only.pt",
+      "sha256": "3b378fad4a0b3ecd1a729118ce9490d250bb8b3b4c09a8c0ca16b66332fe5a68"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_joint_unrestricted.pt",
+      "sha256": "50515b48f7b836d795b73b9ccd3125487cc4e1f59c8cdf093b06dd4f50e7a638"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_joint_restricted_13.pt",
+      "sha256": "4f38399ee75f6d2013fef0de79d09b41c5f86e4a9df013b1a82a9908aa8fa616"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_fixed_interactions_13.pt",
+      "sha256": "a6fb7d6ca640cf4790f17ef81a7829a26247d643af49e2cf46c62de303aa8d84"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_fixed_interactions_135.pt",
+      "sha256": "9a9052fbfe02eb6f10610f96b3af84ccdaad929d6d8957d2b5e5c50da24934bf"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_random_encoder.pt",
+      "sha256": "2cbcaad82494ebf79fedaf637e14b6727d701894345644add178f54b2b3caf2c"
+    },
+    {
+      "path": "results/checkpoints/linear_20261002_direct_conditional.pt",
+      "sha256": "436a0848f70973be1f81e4dfa8f47afa3728494b9203e7832855ad8bb9945511"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_future_only.pt",
+      "sha256": "542fd686487f9a43918103c000a00a8c9998278504f5ed9969b0333179f1788e"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_joint_unrestricted.pt",
+      "sha256": "6bd897813f944e49b9664b25b8325598f06df02f510a080c3cc273b5ce6bb560"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_joint_restricted_13.pt",
+      "sha256": "2baa5482dc82d42ad88f3202f4cfad1e5b631277427e5119de9fcb5d1fab2b07"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_fixed_interactions_13.pt",
+      "sha256": "66e04a351d3f24ddf6d3d37e2dd2f0d65984a203d1e752bf87e24f090d3bdd05"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_fixed_interactions_135.pt",
+      "sha256": "1375539971b2a36f3ec46c5ee6e1cd63ae184b19ce230e43f78a288f81edbaa2"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_random_encoder.pt",
+      "sha256": "9c3ae086474c2022987ad989dff5c040ce02be9721c382b2ae21ad1de000d9fe"
+    },
+    {
+      "path": "results/checkpoints/linear_20261003_direct_conditional.pt",
+      "sha256": "2438084248770d4a226439ced8fa7e7a1a5ff197a9126d3c4e46a55f6495c8db"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_future_only.pt",
+      "sha256": "22bacc66385c6c8ea2d2af920d9c4c99375ecffbc632d50222a7db68ea6e9127"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_joint_unrestricted.pt",
+      "sha256": "c1be6f8ddf916d0c6e363404cb05a446b871b2e7ac79d9d347119a25be957ae4"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_joint_restricted_13.pt",
+      "sha256": "3f810d3beefbca14470de7341d2f94cc00449aa7f7f91802dfb14afdb015f0ec"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_fixed_interactions_13.pt",
+      "sha256": "8a345959b93bb8430675ecb3690a5ccd0f12260bf9bc767e6c5b7436fb146b67"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_fixed_interactions_135.pt",
+      "sha256": "8528bbe52c19049a5fcadb22f24472c2e50586161df7e9bb33006af8d38d5c62"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_random_encoder.pt",
+      "sha256": "741ef60737859338c0bc094727f0a3027c35af1dc452d4a8ffaeb75494fb8a26"
+    },
+    {
+      "path": "results/checkpoints/linear_20261004_direct_conditional.pt",
+      "sha256": "55cf5fc11bc141e335252432a5cb5e33d48fc63bdea4a25dba310c1815539b47"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_future_only.pt",
+      "sha256": "d907abb56e5d9685a5007a294ebeb3228cae74a251e9a8e53536dc1e349ad751"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_joint_unrestricted.pt",
+      "sha256": "78763349da68a4c4e172c91b828e2ba44a77b98af9bb522d89433127af961409"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_joint_restricted_13.pt",
+      "sha256": "d19a084f11f63a4ce923be392276cdbb863cf36963a6ea738983dbf959d0729f"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_fixed_interactions_13.pt",
+      "sha256": "678791a94602ff5023523d17e869f6d597eaacdfde76c4a01bf34c75c442c8bd"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_fixed_interactions_135.pt",
+      "sha256": "fccf947dbcd7595ab57888d5eb3f9105b85f1567bae8d927a0d7c53182b15960"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_random_encoder.pt",
+      "sha256": "a571cb5a0dc29441367cb1e5f86ecbc68f41d28950c4e2ca3a4796571be98cb0"
+    },
+    {
+      "path": "results/checkpoints/linear_20261005_direct_conditional.pt",
+      "sha256": "cac33c7f14f641beafb43e477da5fd5888bd338b924837ca9b563a37ccb9521a"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_future_only.pt",
+      "sha256": "1be759f794795613ab6404a93be6439af075a2601cad4e4ff87cde944fa5fcb9"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_joint_unrestricted.pt",
+      "sha256": "7cebc0f70ec49a90ea2780b6615161800c430789b33ff685a4c4365e10c06e07"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_joint_restricted_13.pt",
+      "sha256": "f3cedb13a005b58484d75becf6b52fefe438845de56418883ce349dba88acb95"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_fixed_interactions_13.pt",
+      "sha256": "60d41de7f5e57507a4985eebc412f588674a008d0e29eb6eb645ecf45e72db6e"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_fixed_interactions_135.pt",
+      "sha256": "845ff691c9010ad107678b720ecaf24d19bbb52830b9cc48d0d1334fd379ed0b"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_random_encoder.pt",
+      "sha256": "bc063b8e6cbcf0ea7773648aefc4e665f758ea97b4baf7baba11c9ffddf4b22d"
+    },
+    {
+      "path": "results/checkpoints/linear_20261006_direct_conditional.pt",
+      "sha256": "e4f375f982d35a0bcfac44e6366bcfa8a40f5ce1506c7cb9dcad54cbf09f0b41"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_future_only.pt",
+      "sha256": "d34d9d072ed3e66ac88db8af574b0ceb9952c3c5b2222972efea5f31c274a640"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_joint_unrestricted.pt",
+      "sha256": "042f4e6b7c8e73543e82898ed6334477d372ed11777b594f33dbf6617b4b2222"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_joint_restricted_13.pt",
+      "sha256": "2324d6d667109e1a06d5c67bc22f476429f19c0a0d1f7861fbb7fb521146dbe9"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_fixed_interactions_13.pt",
+      "sha256": "f583adb489faab190f5d4ccd78e38381abb0d73e1c93c3427f5db8584d1d6951"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_fixed_interactions_135.pt",
+      "sha256": "42432694b46e04be89b52eafadb2a1e1bd8fcf8ea3a14b41ef26328a5d989e0e"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_random_encoder.pt",
+      "sha256": "6e260c9b1844c804c0716caace37501dc7f478cb389a349cbf3f9d94a4628d5f"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261002_direct_conditional.pt",
+      "sha256": "bd021e415ca8a43c44fa53fcf6a084b1f896544d18f315418928ac63a97e682b"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_future_only.pt",
+      "sha256": "af33c26e74ff7d4ae572f46dc4424a1ca2f72bca300a726710b0b029ec3f0d23"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_joint_unrestricted.pt",
+      "sha256": "98fe6bef3376d4b1e2719d01a5406fe1e0449b44c856b95022e6680ca38c11df"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_joint_restricted_13.pt",
+      "sha256": "94a34b516b8ac31cbba3686cb79e97a12b2418a77ae86fddfa96374b712589a3"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_fixed_interactions_13.pt",
+      "sha256": "30023b44eec71a77d013366336fac48a103f495d4730653ee36f510cb5e03983"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_fixed_interactions_135.pt",
+      "sha256": "105137292b19e288b61d911cee0a9a4b93c5eb39abc96edca2910119e9f10ba8"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_random_encoder.pt",
+      "sha256": "0160d3cd73a863e05aa917ffb2a004824bdad33b7905f88f254cce28ace08c23"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261003_direct_conditional.pt",
+      "sha256": "4fcbb287e2711a9bad3d96ce7e86075799a1a14bbe727792e01c8803d9eb8d14"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_future_only.pt",
+      "sha256": "59c9b64272424c45bdef1398b7fc17b246f2f4b765e5a23a34602a760a4d67ca"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_joint_unrestricted.pt",
+      "sha256": "96e6b639e4e6ac55d1fd064a1577c957f9e0d5297134edbc7e2b3f51c25798fc"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_joint_restricted_13.pt",
+      "sha256": "e28cdef759d61746da181641d1584175aa5364de16674afafe0754a78471e321"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_fixed_interactions_13.pt",
+      "sha256": "8cc1412a98a50368a7896c3cacd7489378ff4934ece64cb51caa63c6dd9b7d89"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_fixed_interactions_135.pt",
+      "sha256": "718ba128d0de7807f92232f7cc9b278f2dc0c3c84bc973ce19186a88ec1ae19d"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_random_encoder.pt",
+      "sha256": "6aecf3922f6a12a63c1e23f8629e34d9ba84cba2d9f87a1b63533d627a4a8060"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261004_direct_conditional.pt",
+      "sha256": "580cf77e1f28ccec4e3bd32fc23f57652ff702778a5f80d508141985f42547af"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_future_only.pt",
+      "sha256": "f5e360191ccb9756d8110b1094f8b4b282a68e692b46b6b67ff84e5b4176f42c"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_joint_unrestricted.pt",
+      "sha256": "f9c0d1f48e0cfd4d1d74ac725a315f33d0a977e545046e36e68dcef82a917425"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_joint_restricted_13.pt",
+      "sha256": "fcf29d480437a680dbba88f94ae3cac1a6423de00812a2ee3f4734d428cfa118"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_fixed_interactions_13.pt",
+      "sha256": "7413cf32cdb3298edc1603d63263fe30f54716156a9b5536c00a5456a1ad67e7"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_fixed_interactions_135.pt",
+      "sha256": "a4815694e48b15f759f3292683657cdc407e7b6f5b80ca229dea6f5ad31058d8"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_random_encoder.pt",
+      "sha256": "88fac0dbd104a3d9f061f3fb345f1f21cb23582bbe4cef3c456ef0ca9381415b"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261005_direct_conditional.pt",
+      "sha256": "9f8a398afc7e178fed7fa33a5ed2d0510c30fbf3cc0e778b69cf8e7bcacd9856"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_future_only.pt",
+      "sha256": "02d1dcd9d9617f55bb54948d61bc1704a98ade34e74a9466416fd9837f0ca885"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_joint_unrestricted.pt",
+      "sha256": "b414b09e40bd3776485892972fdddb86d1613ffaacadb5a6a80302da89275e36"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_joint_restricted_13.pt",
+      "sha256": "6c24cd3a058b65b3f0c8cfb6152ee4ed8e9c1ca869b984c1c5acfe8277e9d6f6"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_fixed_interactions_13.pt",
+      "sha256": "661a965eb0842819d595bb503fd0c5d8ec004e6cb91e80319361c0a6565ed0e7"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_fixed_interactions_135.pt",
+      "sha256": "5a20e3a6ea923b3c6af9106b3920a66ac55287aef2cfaa054023a4fb2a920494"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_random_encoder.pt",
+      "sha256": "7d49df0198ca299cd4af5d48a792d96d24ef364ccd366f2bac63aac04d5d3601"
+    },
+    {
+      "path": "results/checkpoints/cubic_20261006_direct_conditional.pt",
+      "sha256": "6625eea04a5272d022b222f1b3bdace8fa5adb1c215b5b8360997e90c0bf0300"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_future_only.pt",
+      "sha256": "bb3c0d2a7b48112b01b1deae78b3ecd69908a818007c08d3e76ccede10108fae"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_joint_unrestricted.pt",
+      "sha256": "491ca5bc720b169d93f0663c039880fb98acca5ea6eb6ac90d8ee46e72ec673b"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_joint_restricted_13.pt",
+      "sha256": "222e487690ee026ccdf610624c54b9dc61b96a7e2f2475d243c47dd7fd946c0d"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_fixed_interactions_13.pt",
+      "sha256": "f2c67f4f2128480aee3c8b55d0aca9c7170aafc29d913463332623a5650f6fc6"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_fixed_interactions_135.pt",
+      "sha256": "b0461118359f0819ecac906b310114b359c3e42c1b28abd7ff82a04d73789e37"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_random_encoder.pt",
+      "sha256": "02142b65711432c16aa1ce9c428f4be9580a66edb1af44ef8f63edf9e256cbc2"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261002_direct_conditional.pt",
+      "sha256": "acecb3aa12721badeb347e1d9015ff84f82146551e95b122872385794f881947"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_future_only.pt",
+      "sha256": "cb9c12d010f3d65b240b1ba5aa632233754dbcf9050460ca92f89c937d86a466"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_joint_unrestricted.pt",
+      "sha256": "a24d36c112f53f63041b7db8ea506f4984d193d8179b2e269594be443947d624"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_joint_restricted_13.pt",
+      "sha256": "e3e2a53c335f5ac312e9c3700661810c5fb52bcb937527cb0a19cc0c5c7957b4"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_fixed_interactions_13.pt",
+      "sha256": "0ec4b4be160855ecdc19bed6d280a54ff129851555ca1cb16c1f15734350fc8f"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_fixed_interactions_135.pt",
+      "sha256": "155142e2903eefe437c375d77568a7a03b53fb0b29b88f44f880a0ee23369907"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_random_encoder.pt",
+      "sha256": "df7ea731cbf39a3264bfc15575ab75126c1f561afc498e63e1a822a1492d244d"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261003_direct_conditional.pt",
+      "sha256": "e156d1475d84ce201292ed63c3166f173999e48ebcc3fea399faba8fca44f40b"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_future_only.pt",
+      "sha256": "d351479698431eea0a5facdbc3136f9e1649d01bd53e826277eb9094e9d1c94e"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_joint_unrestricted.pt",
+      "sha256": "2e2dc8cffd1ed955f5010ddcc260ae63b85e8c5a064471ef6975788df4a38c47"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_joint_restricted_13.pt",
+      "sha256": "413d6d1a4ea15f513ad1c86f1ad19cf2236b2f1dd098357497f178577cc0ca9c"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_fixed_interactions_13.pt",
+      "sha256": "3a9a1e7c0d0a402b24d0bbc95cf035e547a7f3e3b2bf1c228e87bc8629ebe5e0"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_fixed_interactions_135.pt",
+      "sha256": "d0feef9963695710bd9ff1be8572deb9f37a99d95f8d3e2fbcbdad2d2b8593c3"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_random_encoder.pt",
+      "sha256": "ac59224052c8f51a977b4313f2b286180b501bbf72bfb3d74168813974128f3e"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261004_direct_conditional.pt",
+      "sha256": "5f5261999792dae800c41c670d8c6a41d919b2a9d9672c1082c7f79a3499649d"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_future_only.pt",
+      "sha256": "47ddfc52dbb4749a2385f4a58a42623bc73312319603bf7a50afc0cde644dfb9"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_joint_unrestricted.pt",
+      "sha256": "938d8f3711431e2ebaf8704ce2a5b5540e3238d3e2be389654e22e43baaea1f5"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_joint_restricted_13.pt",
+      "sha256": "69a62c8f8a798df9ddc6a10122518e1ce70b1d589c9aecde3cd23da92bcdcc02"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_fixed_interactions_13.pt",
+      "sha256": "cc171d36718540ef07b03f01a2c97f3a7a3ba9152897d6f53e286ef69c5b8d98"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_fixed_interactions_135.pt",
+      "sha256": "5eca960bb8b41f833ed855cf2fa7473d503b0944921299e705e3cfa9f7cbcb99"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_random_encoder.pt",
+      "sha256": "09947d8e4d660bba9daeae461a82805f9fdec894c8e3bc05fe3a46fd930fbc31"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261005_direct_conditional.pt",
+      "sha256": "ef6ff92cf8636fc938664aefb763c695d670585718ea8c8616357b981fc9c800"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_future_only.pt",
+      "sha256": "eba3df73d508f9d219e46998f83cdd5875c4b6c542ee92017b3bd0e2f85d82dc"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_joint_unrestricted.pt",
+      "sha256": "f2b80dbb97e1627b796794a2a61244856b3ae1cd09533648141411d0ff07dbd3"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_joint_restricted_13.pt",
+      "sha256": "d851205b3be0a64dc3b52946656188dfd1ba0b74b33f0a3b7d0f86c1b8a62b6b"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_fixed_interactions_13.pt",
+      "sha256": "5714dccb6b923481d1a4a288334919e36acb1f6506ef9e0f464766b6a4f3c1cd"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_fixed_interactions_135.pt",
+      "sha256": "9810ea07cff6ca875d4d48dc6b556b05c24d35ed014ff037903d03e270065be2"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_random_encoder.pt",
+      "sha256": "4734eb1f04cc1f8d462e8b503cc470de3f222d238372bcb0b678c386c73b1b14"
+    },
+    {
+      "path": "results/checkpoints/quintic_20261006_direct_conditional.pt",
+      "sha256": "c30611a1c7c2dcb6967743b46647d1afefeefd6f5934b031a81ea7f3ee9d14b3"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_future_only.pt",
+      "sha256": "361598edb7b480a5d81c4626f4476819a937dca92a2bb0a0db7a68251024f8ca"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_joint_unrestricted.pt",
+      "sha256": "e138074b99db994ba1014f5fc4e4ef12818f297bcebea041d06a9aa84d43b5a1"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_joint_restricted_13.pt",
+      "sha256": "b3188eee1ad54e4a31aa8bb2833d03f75bba7bf7cbbaaa934a904b37651c4d9c"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_fixed_interactions_13.pt",
+      "sha256": "d4d748efaa0a15ae0c0277491a6f0ca3a25e88c215997973083c13d66498d17e"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_fixed_interactions_135.pt",
+      "sha256": "609c7bc73c6898975d0c742c70218f4c213abb5290b8322ef877b19d7dfcbc96"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_random_encoder.pt",
+      "sha256": "2acf216194e1a2de0071b698227d3b4631886aee6c4a3b8b9169a21c320ae3c2"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261002_direct_conditional.pt",
+      "sha256": "4821592d1d70089dc8abf49daa534e04ab4723ee2c8cbb597c978565f8233dd0"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_future_only.pt",
+      "sha256": "bcd465c5e7d0257bc59f9dc63905e771d6bf492fe11ae3caa0e4e780d3196993"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_joint_unrestricted.pt",
+      "sha256": "04987ad907511065b4d607e2147edcbb9d97f949a7e77f7c261432b43ccce60b"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_joint_restricted_13.pt",
+      "sha256": "dad766d1e6b09dcb1c1f6bbd52a1e818be2d5964ba6382959b459b3447408cf9"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_fixed_interactions_13.pt",
+      "sha256": "c3e5439b53a8cd4ddfbb09da68621cc097419686770e085284d44ad920dffb58"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_fixed_interactions_135.pt",
+      "sha256": "273331d7b038f60ae5dbf28aa255429511fdae9a778367ed915390d5680221e1"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_random_encoder.pt",
+      "sha256": "490efdb554b662cb47989105572a309fc6d8ff410357ef987db6c2b58831dcd0"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261003_direct_conditional.pt",
+      "sha256": "030702bd74649db55b405e01f38c0652a4dd2639d6b3a683aa3784609c6a9e0c"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_future_only.pt",
+      "sha256": "4c4694f8bcf38675c207b7bb12caf23145011db2263475e86119b032182313c1"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_joint_unrestricted.pt",
+      "sha256": "7f4cfaf08500c83cae60637ad7e88eb202de7645775950bc7ad08cf09ad5b043"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_joint_restricted_13.pt",
+      "sha256": "f7dee72157d1218f3c4e903ed99764c5fd377b869d0dd54ef99fa204f937d065"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_fixed_interactions_13.pt",
+      "sha256": "128de78ecab2166a4da757c23f983f384253dc95f61139b3f217de90d5327c18"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_fixed_interactions_135.pt",
+      "sha256": "6ba9bb3519e5fd7525567f8acd6c8cc59b8e794d3f9b15a6a4ae60fbe5a92629"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_random_encoder.pt",
+      "sha256": "ae134cb3b492747fb854e76d68df705b69631f5210606b9dc10b3e54dbbf04e6"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261004_direct_conditional.pt",
+      "sha256": "6ed07086ffa432900d69c1a80db1a21b8fd990139acddc494de56dcff470c9f9"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_future_only.pt",
+      "sha256": "d2e0952d54ac390d61ef563b1c0c48cedcd9af9f718a9d4d5a1b04e7541ea4a5"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_joint_unrestricted.pt",
+      "sha256": "c8d8b35394597bca3260e3e7ee32b4180f675d63fbbf80cd33e67209a4b9423a"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_joint_restricted_13.pt",
+      "sha256": "141a57866694e3701a982880a95aa8cbd90e8c04cc0dfac7570dd31288ad0a27"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_fixed_interactions_13.pt",
+      "sha256": "3ce3f7f5723d21b3b228032a5419f80d882350a0df0166e4b926c882871fd90d"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_fixed_interactions_135.pt",
+      "sha256": "e59e4bdbad1e85cd59a76e4d669c4da607e8729e46d41728e0c6556c83f5d378"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_random_encoder.pt",
+      "sha256": "b4952eb03fb532fa08fec0e0671cef4657ea9bc28873e58c213812a36e8fea6d"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261005_direct_conditional.pt",
+      "sha256": "0c93e921544c455ca4bb57e448c0542886ce80424853a7bf991254d21cad9ae9"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_future_only.pt",
+      "sha256": "3f5758681e419b8c5bf8c741ca2a395d76b5ce976565904a5c359b2e490a876c"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_joint_unrestricted.pt",
+      "sha256": "3a5657467f92e19d7de6a3b1e9b53b45a180bc5ee651585a24a0572c28a5c9d6"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_joint_restricted_13.pt",
+      "sha256": "9bf4d792be842c94e13a606f9cc4f5dd3404eb845442e127bf777c2fbfdc32c1"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_fixed_interactions_13.pt",
+      "sha256": "c9bc2e8f596d89907d506f8df87f4ae02ff963063fd63001fe883b5d54c4a883"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_fixed_interactions_135.pt",
+      "sha256": "36c2857d9c1eac4c3631b1a0d8b605c4acdeee8ff088bcbdcccdbba9a23e77c4"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_random_encoder.pt",
+      "sha256": "4c235eada3a4eabea1bd2e80f842fc6462d9aeb061a1560dce9e14d73d1779d7"
+    },
+    {
+      "path": "results/checkpoints/erased_history_20261006_direct_conditional.pt",
+      "sha256": "701a47fcf0437f2f466a51958906f0517ebcef87fe7b3d8e5f6e025457d8dc8d"
+    }
+  ],
+  "number_score_rows": 220,
+  "complete": true
+}

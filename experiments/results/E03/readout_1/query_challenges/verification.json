@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "score_rows": 9972,
+  "origins": 831,
+  "first_origin": "2010-02-17",
+  "last_origin": "2026-08-18",
+  "last_target_end": "2026-08-25",
+  "maximum_saved_summary_error": 5.551115123125783e-17,
+  "source_sha256_verified": "4d4df944d2552087e9276e0942019bc96160feaf392a500a8dcdb6bec6a7fdf1",
+  "protocol_and_parent_protocol_hashes_verified": true,
+  "common_support_and_exposure_weights_checked": true,
+  "saved_marginal_and_parent_reproduction_checks_passed": true,
+  "scope": "Checks saved score arithmetic, date support, protocol/source hashes and exposure identities. Does not independently validate vendor history or regenerate forecast draws.",
+  "artifacts_sha256": {
+    "protocol.json": "6ce09b18828b558acacdf91826da0318490ea33d7d5500fc29f835e0af30a24b",
+    "probe.py": "89b345f03c025e7ba024cabdd397c77db46389bb7d3a39051dc5cf4cb374c9de",
+    "results.json": "fd38543e84c996fafd2662f8269b50fad0d07c82b3d67d27a9679f8f0942f76d",
+    "origin_scores.csv": "b2383cb457f2caa9c7646bbce68d7a4f96b12d54507c2af96400e72419c2bcc7",
+    "summary.csv": "54c6556ee6345bf4b22dad9d7f7ce00a5bd3529934e216e795cd540a0dda420e",
+    "summarize.py": "c1f5d1e75af9ee7678156bc261a1acde25d0cc5a0e99a944e8bfede60f89a1af",
+    "exposure_identity_example.json": "369655aabbcf5b21cfaa73d6ba46efc712b9df96e5796d88ad035bf87e7a08d8"
+  }
+}

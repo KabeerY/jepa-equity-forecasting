@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": {
+    "results.json": "exact replay excluding time",
+    "bounded_results.json": "exact replay excluding time",
+    "function_geometry": "invariant to invertible basis change; raw coefficient distance is not",
+    "protocol_scope": "108 aggregate rows, all declared worlds and methods retained",
+    "local_links": 18
+  },
+  "neural_optimizer_updates": 0,
+  "counterfactual_scope": "synthetic constructed worlds only",
+  "protocol_sha256": "ebd33019da3656cc5808dbb26499bdc536842d637b5dcb95634d888155ddb727",
+  "geometry_error": 1.4210854715202004e-14
+}

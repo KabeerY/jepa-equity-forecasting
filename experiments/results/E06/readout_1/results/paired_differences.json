@@ -1,0 +1,1282 @@
+[
+  {
+    "width": 4,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0002246449804298445,
+    "seed_se": 0.0001332754954123894,
+    "all_seed_differences": [
+      -0.000648416178591571,
+      -0.0001343303470332513,
+      -0.00032178538399207923,
+      0.00017143688181486816,
+      -0.0001901298743471891
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0007743641995459516,
+    "seed_se": 0.00023360710880599304,
+    "all_seed_differences": [
+      0.001677480119657404,
+      0.0003351491407479479,
+      0.0007016001045505593,
+      0.0005550387736749096,
+      0.0006025528590989371
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0001473806660465593,
+    "seed_se": 5.374413934222987e-05,
+    "all_seed_differences": [
+      -0.00033722990067230896,
+      -0.00014427372925385207,
+      -8.03652407546096e-05,
+      -0.00015843244710356252,
+      -1.6602012448463377e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -5.150875112671649e-05,
+    "seed_se": 7.080383374987262e-05,
+    "all_seed_differences": [
+      -0.0002721477590317267,
+      -2.9445730365340594e-05,
+      -0.000142355735889943,
+      7.130175534064698e-05,
+      0.00011510371431278088
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.03940974979821608,
+    "seed_se": 0.00537685613789364,
+    "all_seed_differences": [
+      0.030795055813086947,
+      0.03974089687319626,
+      0.04127839728490912,
+      0.05810625559760396,
+      0.02712814342228409
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.012854305317932191,
+    "seed_se": 0.05384640689314081,
+    "all_seed_differences": [
+      0.004118022164442348,
+      0.03670050848796036,
+      -0.22256975994301564,
+      0.08124488176371258,
+      0.0362348209372394
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.0003127808655278841,
+    "seed_se": 0.00044350908730492335,
+    "all_seed_differences": [
+      0.0003581937158543269,
+      0.0007718349416589998,
+      -0.0010950690132727203,
+      0.0015802914325898643,
+      -5.13467491910502e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0014347093956904589,
+    "seed_se": 0.0013751933141686007,
+    "all_seed_differences": [
+      0.0002232468130372034,
+      -0.002834996932091993,
+      0.0012899513736546186,
+      0.0031802887927393497,
+      0.005315056931113116
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0003420637978698293,
+    "seed_se": 0.00020874663163931293,
+    "all_seed_differences": [
+      -0.0006893864734336397,
+      -0.0003454871958019634,
+      -0.0007480507024311134,
+      0.0004234141719275941,
+      -0.00035080878961002426
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0007942965450910445,
+    "seed_se": 0.00020172452457829223,
+    "all_seed_differences": [
+      0.0014119309043467698,
+      0.0002924572921185753,
+      0.0008407102650385134,
+      0.0004257632244901721,
+      0.0010006210394611914
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0002835813896556738,
+    "seed_se": 7.462793994994099e-05,
+    "all_seed_differences": [
+      -0.000411216491438382,
+      -0.0004451208696204523,
+      -9.777878744898771e-05,
+      -0.00035259207665228054,
+      -0.00011119872311826651
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -9.400716749052851e-05,
+    "seed_se": 9.342337210181815e-05,
+    "all_seed_differences": [
+      -0.0002953133682972453,
+      -0.00010835522935503938,
+      -0.0002239518420429354,
+      0.000247942448306282,
+      -9.035784606370445e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0007529842270729947,
+    "seed_se": 0.00034810663527457745,
+    "all_seed_differences": [
+      -0.002087684936141865,
+      -0.0008034511531396227,
+      -0.00029462715522932115,
+      -0.0002919853539994355,
+      -0.00028717253685472954
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0007488804039282648,
+    "seed_se": 0.0005008430510742068,
+    "all_seed_differences": [
+      0.002020087633201384,
+      -0.0009605892452569931,
+      0.0011824720087856289,
+      0.00037002796610563493,
+      0.0011324036568056695
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0010886640667546522,
+    "seed_se": 0.00042153381519107006,
+    "all_seed_differences": [
+      -0.002359610086138053,
+      -0.000410475914313424,
+      -0.00040076662185783984,
+      -0.001843638806361514,
+      -0.00042882890510242966
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.0003009709806919947,
+    "seed_se": 0.0002039389796617658,
+    "all_seed_differences": [
+      -0.00017164235182165477,
+      0.00018788546925752048,
+      -0.00018237616838334691,
+      -0.0010505620491000345,
+      -0.0002881598034124577
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.007628677402683248,
+    "seed_se": 0.0015665598970981982,
+    "all_seed_differences": [
+      -0.012891267607815227,
+      -0.004951568928932559,
+      -0.005551741072993721,
+      -0.009585451857165861,
+      -0.005163357546508873
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.011375979614536291,
+    "seed_se": 0.004261029389330882,
+    "all_seed_differences": [
+      0.02809310098446427,
+      0.009859519696999275,
+      0.0051636960583829605,
+      0.007972133725181907,
+      0.005791447607653044
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.0005225320062876015,
+    "seed_se": 0.001116499431881539,
+    "all_seed_differences": [
+      0.0026697279840017796,
+      0.0016734190282829964,
+      -0.0006214758816878163,
+      0.002217466156849035,
+      -0.003326477256007987
+    ]
+  },
+  {
+    "width": 4,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.001126923506790689,
+    "seed_se": 0.001491595484977245,
+    "all_seed_differences": [
+      0.0030168147136886425,
+      0.006070046662416395,
+      -0.0008493712037551671,
+      -0.0006723962415355889,
+      -0.0019304763968608363
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00015696531960009973,
+    "seed_se": 0.00010865948373434969,
+    "all_seed_differences": [
+      -0.00042945920495274237,
+      8.778997387370868e-05,
+      -0.00033773792491853527,
+      0.00010150182583978928,
+      -0.00020692126784271903
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0005691029131801751,
+    "seed_se": 0.00033120143340745846,
+    "all_seed_differences": [
+      0.0018507420707020161,
+      0.0002249546768031685,
+      0.0003959542060010257,
+      0.00042226228266140087,
+      -4.8398670266736055e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00011324479794407871,
+    "seed_se": 4.9721012718989755e-05,
+    "all_seed_differences": [
+      -0.00030863897356780967,
+      -8.727094250393641e-05,
+      -3.149403032753906e-05,
+      -7.5062182857355e-05,
+      -6.375786046375342e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.00011175681060457965,
+    "seed_se": 5.074305435936345e-05,
+    "all_seed_differences": [
+      -0.00019621103946732,
+      -7.118358765301203e-05,
+      -1.7101456109558377e-05,
+      -0.00026456022159582204,
+      -9.727748197185804e-06
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.03304470675096773,
+    "seed_se": 0.012757893540122698,
+    "all_seed_differences": [
+      -0.004080247367546086,
+      0.06418538209411073,
+      0.033263258133340745,
+      0.057029744525051385,
+      0.014825396369881894
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.011177131481302638,
+    "seed_se": 0.09949480724675615,
+    "all_seed_differences": [
+      0.13621669723221697,
+      -0.007517764016891082,
+      -0.3343108449906804,
+      0.2612157131956039,
+      0.0002818559862638459
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.0002847630710190563,
+    "seed_se": 0.0003938397639302886,
+    "all_seed_differences": [
+      0.0012829198928507868,
+      0.0009709247035792901,
+      -0.0009264839775300349,
+      -0.00011916838446857092,
+      0.0002156231206638104
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0026370831159579166,
+    "seed_se": 0.0016841693891093636,
+    "all_seed_differences": [
+      0.001229635002323981,
+      -0.002446041095602536,
+      0.0025940016825214407,
+      0.007848556100968906,
+      0.003959263889577791
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0002074137920007768,
+    "seed_se": 0.00013017735903766333,
+    "all_seed_differences": [
+      -0.0004581852952476595,
+      4.012428013777658e-05,
+      -0.0005219935057255709,
+      0.00013218375739043609,
+      -0.0002291981965588663
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0004874645095823693,
+    "seed_se": 0.0003322811396670765,
+    "all_seed_differences": [
+      0.0016989007219475605,
+      0.00021767125096583406,
+      0.00048090043779192015,
+      0.0003594980885590626,
+      -0.00031964795135253077
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00014629176475273732,
+    "seed_se": 5.6200070415178704e-05,
+    "all_seed_differences": [
+      -0.0003402784483707011,
+      -0.00017770796846772186,
+      -1.356202530289341e-05,
+      -0.0001362856677744606,
+      -6.362471384790958e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.00010856661505858068,
+    "seed_se": 7.311842079993494e-05,
+    "all_seed_differences": [
+      -0.0002418548788510888,
+      4.075289147476013e-06,
+      1.1968718112598253e-05,
+      -0.00032726304894037384,
+      1.0240845238485008e-05
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.000886075330478886,
+    "seed_se": 0.0004855108962403283,
+    "all_seed_differences": [
+      -0.0028068696185273856,
+      -0.0004926206713069536,
+      -0.000562935676100107,
+      -0.0004266135499202406,
+      -0.0001413371365397431
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0010715088372604598,
+    "seed_se": 0.0006457075894365053,
+    "all_seed_differences": [
+      0.002931440281773834,
+      -0.0008277854810977425,
+      0.0019447695710550494,
+      0.0009390109623713672,
+      0.00037010885219979084
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.001183584094944079,
+    "seed_se": 0.0005855362443983457,
+    "all_seed_differences": [
+      -0.0024955633313715753,
+      -0.00026369163747408386,
+      -0.000117547868722645,
+      -0.0027301093664253706,
+      -0.0003110082707267203
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.00016464093587511552,
+    "seed_se": 0.0005447515401964818,
+    "all_seed_differences": [
+      0.0002214190165714669,
+      0.001335494139401372,
+      -0.00019518093379145007,
+      -0.0020445652929312885,
+      -0.00014037160862567788
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.005306942842856222,
+    "seed_se": 0.0011066789948390974,
+    "all_seed_differences": [
+      -0.009063772713985285,
+      -0.0050540827249863085,
+      -0.002546429162464392,
+      -0.006035273847286415,
+      -0.0038351557655587065
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.006872209339914104,
+    "seed_se": 0.002485791987653766,
+    "all_seed_differences": [
+      0.015799647632718683,
+      0.006418615916024217,
+      0.0026578831809316306,
+      0.007644693932071345,
+      0.0018402060378246432
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.0020536446849866775,
+    "seed_se": 0.0015926991928754924,
+    "all_seed_differences": [
+      0.005355598459499067,
+      0.0008478348189873142,
+      -0.0015719084152450158,
+      0.006286977013632455,
+      -0.0006502784519404337
+    ]
+  },
+  {
+    "width": 4,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.003284970489087291,
+    "seed_se": 0.0018046559424183943,
+    "all_seed_differences": [
+      0.008108702220186226,
+      0.00646342232804531,
+      -0.0019230362678295254,
+      0.0024952004060914135,
+      0.0012805637589430319
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -3.4739019897234157e-05,
+    "seed_se": 1.575877559195652e-05,
+    "all_seed_differences": [
+      -5.628060382556477e-05,
+      -4.737519247488553e-05,
+      -7.391712519622118e-05,
+      9.607101867703527e-06,
+      -5.72927985720284e-06
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0004911623078453165,
+    "seed_se": 0.00024896332194569314,
+    "all_seed_differences": [
+      -0.00010483211632850153,
+      0.0002575901864156904,
+      0.00041255428962294616,
+      0.0013987469349601156,
+      0.0004917522445563316
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -3.904799078562338e-05,
+    "seed_se": 1.2652050045281528e-05,
+    "all_seed_differences": [
+      -8.908494068093908e-06,
+      -3.4761500508517784e-05,
+      -6.184832582567523e-05,
+      -1.581524071370133e-05,
+      -7.390639281212863e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 5.546188285101561e-05,
+    "seed_se": 4.7799609266928495e-05,
+    "all_seed_differences": [
+      -1.8402071698453426e-05,
+      0.00018705133183904987,
+      -6.923048203189008e-05,
+      0.00013961049016464333,
+      3.828014598172835e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0005960055235875395,
+    "seed_se": 0.010168745635895657,
+    "all_seed_differences": [
+      -0.032578509058192484,
+      0.021021881279408294,
+      0.021862212813357207,
+      -0.007064127592399494,
+      -0.00622148506011122
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.037489201497654535,
+    "seed_se": 0.05266178051344869,
+    "all_seed_differences": [
+      -0.015124857671791059,
+      0.09354412309288129,
+      -0.21967461005370614,
+      0.02267297871692797,
+      -0.06886364157258473
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.000355550611513622,
+    "seed_se": 0.0002774684930451856,
+    "all_seed_differences": [
+      0.00020861550143058682,
+      0.0005627724255701239,
+      0.0011528240987357385,
+      0.00041251465209779514,
+      -0.0005589736202661344
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.0013045087795301668,
+    "seed_se": 0.0010894785688221962,
+    "all_seed_differences": [
+      -0.001318147586149454,
+      0.00209455043454021,
+      -0.0002624738054526343,
+      -0.004323985815854359,
+      -0.002712487124734597
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -2.4493157939553533e-05,
+    "seed_se": 8.092090469711253e-05,
+    "all_seed_differences": [
+      -0.00017745263498392116,
+      -6.991587079208106e-05,
+      -0.00018109258790377503,
+      0.00024779922158424394,
+      5.8196082397765636e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0005499976614593338,
+    "seed_se": 0.0003975428198494038,
+    "all_seed_differences": [
+      -0.00031808600182658964,
+      0.00017376114728950842,
+      0.00022824407241361921,
+      0.002017090031528168,
+      0.000648979057891963
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -8.717526879202797e-05,
+    "seed_se": 1.4952632329596684e-05,
+    "all_seed_differences": [
+      -6.26843467862459e-05,
+      -0.0001390709263837664,
+      -7.164551996596824e-05,
+      -6.041736499062811e-05,
+      -0.00010205818583353121
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 1.0937668049759707e-05,
+    "seed_se": 6.592456744746911e-05,
+    "all_seed_differences": [
+      -7.666881192147645e-05,
+      0.00014845690381959376,
+      -0.00011065978634527962,
+      0.00019337341317682277,
+      -9.981337848086191e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00021910948786443284,
+    "seed_se": 9.538480569913215e-05,
+    "all_seed_differences": [
+      -0.00024310065015487048,
+      -7.366225940885762e-06,
+      -0.00019908749585328955,
+      -8.365522761533128e-05,
+      -0.0005623378397577872
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.00045774135600360475,
+    "seed_se": 0.0010440164027224043,
+    "all_seed_differences": [
+      -0.0008026983705886614,
+      0.002789206598286853,
+      0.0009201325704661922,
+      -0.0027983980149340892,
+      -0.0023969495632483184
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00040005489867764863,
+    "seed_se": 0.00011617155892948604,
+    "all_seed_differences": [
+      -0.00040109999256965345,
+      -0.000385334118873093,
+      -6.065337567684459e-05,
+      -0.00036191504944071973,
+      -0.0007912719568279325
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.00033191618961803115,
+    "seed_se": 0.0002591539815248902,
+    "all_seed_differences": [
+      -0.0001804960831277569,
+      0.0003870401637584564,
+      -0.0002325422041929981,
+      0.0004985408590365559,
+      0.0011870382126158985
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0016910535404399685,
+    "seed_se": 0.0004189802643870818,
+    "all_seed_differences": [
+      -0.0017700554401776092,
+      -0.0028186252504196485,
+      -0.001760138057214533,
+      -0.0018942968519954917,
+      -0.00021215210239255988
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.003807355757723352,
+    "seed_se": 0.0014695053098107902,
+    "all_seed_differences": [
+      0.0027020761232281476,
+      0.005045265804273891,
+      -0.0012870807826899089,
+      0.007330326253851549,
+      0.005246191389953081
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.00018297404061935475,
+    "seed_se": 0.0008006502886569696,
+    "all_seed_differences": [
+      0.0031635555134343907,
+      -0.0005079504228464593,
+      -0.001230912891359237,
+      0.00047891878246808517,
+      -0.0009887407786000058
+    ]
+  },
+  {
+    "width": 12,
+    "head": "native",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.000859884344646522,
+    "seed_se": 0.0027211284059352942,
+    "all_seed_differences": [
+      0.008916938991120116,
+      0.0005760073694789369,
+      -0.006267106513044185,
+      -0.0022873662156772667,
+      -0.005237895355110211
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -2.3750804991462538e-05,
+    "seed_se": 3.8263057027705186e-05,
+    "all_seed_differences": [
+      1.2214903310159286e-05,
+      0.00010602059491182647,
+      -0.00010232950989741418,
+      -9.155990303055805e-05,
+      -4.310011025132621e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0001359430425918795,
+    "seed_se": 0.0001787024604825955,
+    "all_seed_differences": [
+      -0.0005548458508818355,
+      0.0002484383722407557,
+      0.0001895381787440087,
+      0.00046279122731518463,
+      0.00033379328554128396
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -9.994467196250412e-06,
+    "seed_se": 2.1630416709699063e-05,
+    "all_seed_differences": [
+      -3.327880734937949e-05,
+      3.896507949630035e-07,
+      -2.1439055766014903e-05,
+      6.652152613906281e-05,
+      -6.216564979988348e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "iid",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.00010464210060361357,
+    "seed_se": 7.413964092527543e-05,
+    "all_seed_differences": [
+      -6.025318877167507e-07,
+      8.600793239310622e-05,
+      6.881635093447525e-05,
+      0.0003900105627349104,
+      -2.1021811156707315e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.005190830278119929,
+    "seed_se": 0.019159895943798372,
+    "all_seed_differences": [
+      -0.06632990094087221,
+      0.013494749811800766,
+      0.0510019530955077,
+      -0.010859976754876932,
+      -0.01326097660215897
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.09445186661508922,
+    "seed_se": 0.05750025013263318,
+    "all_seed_differences": [
+      -0.0804344308013416,
+      0.02826654395638961,
+      -0.30692719557167925,
+      -0.01879801172974105,
+      -0.09436623892907381
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": 0.0005223590039219239,
+    "seed_se": 0.00055381182767047,
+    "all_seed_differences": [
+      0.0016243413713287191,
+      7.307161477010382e-05,
+      0.0020200458176971026,
+      -0.00026753398172196796,
+      -0.000838129802464338
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "history_excitation",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.0033083010019109294,
+    "seed_se": 0.0026982605588531192,
+    "all_seed_differences": [
+      0.004249165675549338,
+      0.01271112665929608,
+      0.0035301175778633676,
+      -0.0015002829154827646,
+      -0.0024486219876713733
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -3.607623875112598e-05,
+    "seed_se": 6.418583864534377e-05,
+    "all_seed_differences": [
+      -9.874593789316322e-07,
+      0.00019242574109989974,
+      -0.0001809538530180843,
+      -0.00011683528667094656,
+      -7.403033578756713e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.00025649836232657377,
+    "seed_se": 0.00019456724912549395,
+    "all_seed_differences": [
+      -0.00041063194617096954,
+      0.00036036393284966106,
+      0.00016755142503310783,
+      0.0007834471623183736,
+      0.00038176123760269576
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -6.4681318149517605e-06,
+    "seed_se": 3.715865003617093e-05,
+    "all_seed_differences": [
+      -8.093786424090421e-05,
+      1.5825576761496762e-05,
+      -1.5466244625006453e-06,
+      0.0001182329585099895,
+      -8.39147056428402e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "future_news_scale",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.00015259519362276208,
+    "seed_se": 0.00012706571608823322,
+    "all_seed_differences": [
+      -4.3071947583239734e-05,
+      9.685525335223488e-05,
+      0.00016736337859912798,
+      0.0006267968344979558,
+      -8.496755075226847e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.00011499861805925881,
+    "seed_se": 0.00017955285815768495,
+    "all_seed_differences": [
+      -0.0003600848564278003,
+      0.0004682528958328547,
+      0.0001402255865287083,
+      -0.0003708274028728642,
+      -0.00045255931335719257
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -0.0006184185377579477,
+    "seed_se": 0.00100501096605006,
+    "all_seed_differences": [
+      -0.0005658284052647566,
+      0.002575076217673944,
+      -1.652837238952376e-05,
+      -0.0035992973989464883,
+      -0.0014855147298629134
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -1.9247822355872303e-05,
+    "seed_se": 0.00025286404173708574,
+    "all_seed_differences": [
+      0.00011571574525659489,
+      -0.0009504529653681093,
+      0.00041752713309728406,
+      0.00042322661684746077,
+      -0.00010225564161259193
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "nuisance_shift",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 1.715234197365856e-05,
+    "seed_se": 0.0005286520692466938,
+    "all_seed_differences": [
+      -0.0009642824068173406,
+      0.0006463941229347681,
+      -0.0009692378006788127,
+      -0.0004001638829842502,
+      0.0017730516774139282
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -0.0005712659701496481,
+    "seed_se": 0.0006664491506656512,
+    "all_seed_differences": [
+      -0.0017637192957447034,
+      -0.0013415828353795511,
+      0.0017479800788668953,
+      -0.0015936948276684682,
+      9.468702917758698e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "moments",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": 0.004636658334945487,
+    "seed_se": 0.0006074817141088166,
+    "all_seed_differences": [
+      0.0028576436476550615,
+      0.0038303025779493627,
+      0.004615562194902445,
+      0.006229976718383323,
+      0.005649806535837243
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "ema",
+    "direct_minus_auxiliary_nll": -3.3233772643281866e-05,
+    "seed_se": 0.0004519252811892951,
+    "all_seed_differences": [
+      0.0009678970139326282,
+      0.0005430044070120488,
+      -0.0016906890840124866,
+      1.7654177135728588e-06,
+      1.1853382137827495e-05
+    ]
+  },
+  {
+    "width": 12,
+    "head": "repaired",
+    "world": "late_exposure_change",
+    "coordinate": "operator",
+    "auxiliary": "fixed_response",
+    "direct_minus_auxiliary_nll": -7.188238123605473e-05,
+    "seed_se": 0.0022315888406148035,
+    "all_seed_differences": [
+      0.005295424145729255,
+      0.0028716607651622095,
+      -0.00391923475040179,
+      0.002018626774640042,
+      -0.00662588884130999
+    ]
+  }
+]

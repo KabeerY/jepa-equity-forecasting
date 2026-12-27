@@ -1,0 +1,159 @@
+{
+  "kind": "local_file_and_temporal_join_audit_not_on_chain_validation",
+  "source": {
+    "source_record": "https://zenodo.org/api/records/21211303",
+    "record_doi": "10.5281/zenodo.21211303",
+    "title": "RED-LIQ-2026-v1: A public benchmark of 18,750 Ethereum Aave V3 liquidations paired with a 4-chain lending-utilization panel",
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "creators": [
+      {
+        "name": "Kamat, Arati Uday",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0000-4781-312X"
+      }
+    ],
+    "retrieved_at_utc": "2026-09-18T14:58:01.735818+00:00"
+  },
+  "liquidations": {
+    "rows": 18750,
+    "fields": [
+      "blockNumber",
+      "blockTs",
+      "collateral_address",
+      "collateral_asset",
+      "collateral_seized_human",
+      "collateral_seized_raw",
+      "debt_address",
+      "debt_asset",
+      "debt_covered_human",
+      "debt_covered_raw",
+      "iso",
+      "liquidatee",
+      "liquidator",
+      "received_atoken",
+      "txHash"
+    ],
+    "year_counts_utc": {
+      "2023": 7095,
+      "2024": 7905,
+      "2026": 3750
+    },
+    "min_time_utc": "2023-01-30T19:11:47+00:00",
+    "max_time_utc": "2026-07-02T22:22:11+00:00",
+    "adjacent_timestamp_reversals": 29,
+    "unique_transaction_hashes": 2663,
+    "transactions_with_multiple_rows": 1508,
+    "rows_beyond_one_per_transaction": 16087,
+    "max_rows_per_transaction": 64,
+    "exact_duplicate_rows_beyond_first": 15203,
+    "distinct_stored_records_not_verified_unique_events": 3547,
+    "record_multiplicity_by_year": {
+      "2023": {
+        "stored_rows": 7095,
+        "distinct_stored_records_not_verified_unique_events": 473,
+        "record_multiplicity_distribution": {
+          "15": 473
+        }
+      },
+      "2024": {
+        "stored_rows": 7905,
+        "distinct_stored_records_not_verified_unique_events": 527,
+        "record_multiplicity_distribution": {
+          "15": 527
+        }
+      },
+      "2026": {
+        "stored_rows": 3750,
+        "distinct_stored_records_not_verified_unique_events": 2547,
+        "record_multiplicity_distribution": {
+          "1": 2050,
+          "2": 86,
+          "3": 140,
+          "4": 251,
+          "5": 17,
+          "6": 2,
+          "7": 1
+        }
+      }
+    },
+    "has_log_index": false,
+    "unique_liquidatee_addresses": 2522,
+    "contains_non_liquidated_risk_set": false
+  },
+  "utilization": {
+    "rows": 2694,
+    "min_time_utc": "2026-05-08T22:30:22.386000+00:00",
+    "max_time_utc": "2026-07-05T01:57:06.743000+00:00",
+    "unique_timestamps": 2694,
+    "pool_keys": [
+      "Arbitrum",
+      "Avalanche",
+      "Base",
+      "Ethereum",
+      "Optimism",
+      "Polygon"
+    ],
+    "pool_fields": [
+      "available_to_borrow_usd",
+      "chain",
+      "total_borrow_usd",
+      "total_supply_usd",
+      "utilization"
+    ],
+    "n_pools_value_counts": {
+      "6": 2694
+    },
+    "consecutive_snapshot_gap_seconds": {
+      "n": 2693,
+      "min": 349.6269998550415,
+      "median": 1800.0009999275208,
+      "p95_order_statistic": 1800.0049998760223,
+      "max": 9000.00300002098
+    }
+  },
+  "local_nearest_vs_backward_join": {
+    "timestamp_basis": "event blockTs seconds vs utilization t milliseconds; true public availability may be later",
+    "nearest_tie_rule": "prefer past",
+    "nearest_snapshot_later_than_event_rows": 17376,
+    "nearest_future_counts_by_event_year": {
+      "2023": 7095,
+      "2024": 7905,
+      "2026": 2376
+    },
+    "events_inside_snapshot_time_span": 3748,
+    "nearest_future_inside_snapshot_span_rows": 2374,
+    "nearest_future_inside_snapshot_span_fraction": 0.6334044823906083,
+    "future_lead_seconds_inside_span": {
+      "n": 2374,
+      "min": 2.9040000438690186,
+      "median": 326.9500000476837,
+      "p95_order_statistic": 871.9700000286102,
+      "max": 1783.2909998893738
+    },
+    "distinct_stored_records_inside_span": 2545,
+    "nearest_future_distinct_stored_records_inside_span": 1564,
+    "nearest_future_distinct_stored_records_fraction": 0.6145383104125737,
+    "no_snapshot_at_or_before_event_rows": 15002,
+    "missing_prior_counts_by_event_year": {
+      "2023": 7095,
+      "2024": 7905,
+      "2026": 2
+    },
+    "backward_snapshot_age_seconds_when_available": {
+      "n": 3748,
+      "min": 4.200000047683716,
+      "median": 1089.0720000267029,
+      "p95_order_statistic": 1689.0720000267029,
+      "max": 3320.505000114441
+    }
+  },
+  "limitations": [
+    "No independent RPC/block-explorer verification of logs, completeness, or USD prices.",
+    "Repeated transaction hashes may be valid separate log events, not duplicates.",
+    "Missing log index prevents canonical event identity and within-transaction ordering from these fields alone.",
+    "Backward observation time is necessary but not sufficient for point-in-time public availability.",
+    "Event-only data cannot identify prospective liquidation risk without the exposed non-event population."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "full_copula_max_reproduction_error": 1.1102230246251565e-16,
+  "max_single_asset_crps_difference": 5.551115123125783e-17,
+  "minimum_correlation_eigenvalue": 0.06793207305186427,
+  "matched_origin_count": 831,
+  "maximum_csv_summary_error": 8.326672684688674e-17,
+  "period_counts_and_paired_mean_differences": "passed",
+  "matched_origin_model_rows": 3324
+}

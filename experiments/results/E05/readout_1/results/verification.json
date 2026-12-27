@@ -1,0 +1,10 @@
+{
+  "checkpoint_hashes_verified": 140,
+  "checkpoint_replays_verified": 140,
+  "max_replay_error": 0.0,
+  "score_rows": 220,
+  "all_common_support": true,
+  "all_saved_targets_match_regeneration": true,
+  "source_and_protocol_hashes_match": true,
+  "scope": "Replay checks and exact model input routing; no claim of financial validation or exhaustive information sufficiency."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "dataset_id": "worldline_layer2_v1",
+  "decision_time": "17:00 America/New_York after each completed US session",
+  "universe_mode": "current_constituent_prototype_with_observed_history_only",
+  "price_basis": "yahoo_vendor_adjusted_close_with_raw_actions_retained_upstream",
+  "complete_session_min_entity_fraction": 0.95,
+  "warmup_start": "2009-01-01",
+  "splits": {
+    "warmup": {
+      "start": "2009-01-01",
+      "end": "2009-12-31"
+    },
+    "train": {
+      "start": "2010-01-01",
+      "end": "2021-12-31"
+    },
+    "validation": {
+      "start": "2022-01-01",
+      "end": "2023-12-31"
+    },
+    "test": {
+      "start": "2024-01-01",
+      "end": "latest_complete_stock_session"
+    }
+  },
+  "stock": {
+    "return_horizons": [1, 5, 20, 60, 126, 252],
+    "volatility_windows": [10, 20, 60],
+    "drawdown_windows": [20, 60, 252],
+    "beta_window": 60,
+    "beta_min_periods": 30,
+    "liquidity_window": 20,
+    "fundamentals_available_lag_calendar_days": 1
+  },
+  "context": {
+    "broad_tickers": ["SPY", "QQQ", "IWM", "DIA"],
+    "sector_tickers": ["XLK", "XLF", "XLV", "XLY", "XLP", "XLE", "XLI", "XLB", "XLU", "XLRE", "XLC"],
+    "cross_asset_tickers": ["DX-Y.NYB", "CL=F", "GLD", "TLT"],
+    "credit_tickers": ["HYG", "LQD"],
+    "volatility_tickers": ["^VIX", "^VIX3M"],
+    "event_columns": ["mp1", "mp2", "ff1", "ust2y", "ust10y", "sp500", "dxy"]
+  },
+  "normalization": {
+    "method": "train_only_median_with_max_mad_iqr_winsorized_std_scale",
+    "clip": 10.0,
+    "missing_fill_after_scaling": 0.0,
+    "binary_mode": "identity"
+  },
+  "sources": {
+    "stock_prices": "data/processed/prices/sp500_stocks.parquet",
+    "market_prices": "data/processed/prices/market_context.parquet",
+    "macro_context": "data/processed/context/macro_context.parquet",
+    "fundamentals": "data/processed/fundamentals/companyfacts.parquet",
+    "events": "data/processed/events/usmpd.parquet",
+    "universe": "data/processed/universe_current.parquet"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "independent_direct_price_ratio_targets": "passed",
+  "max_frequency_difference": 1.1102230246251565e-16,
+  "nonoverlapping_five_session_targets": "passed",
+  "last_target_end": "2026-08-25",
+  "crps_two_point_and_point_mass_reference_calculations": "passed",
+  "matched_marginal_max_crps_difference": 2.7755575615628914e-17,
+  "scope": "Numerical and observed-session checks, not independent exchange-calendar or price-vendor verification"
+}

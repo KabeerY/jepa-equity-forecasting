@@ -1,0 +1,123 @@
+{
+  "status": "draft_not_executed_not_preregistered",
+  "parent": "../model_search/experiment_protocol.json",
+  "research_question": "Does training a temporal state for later evidence updates preserve information that initial marginal forecasting can discard?",
+  "tested_here": "Only the exact constructed Gaussian diagnostic. No financial model fit or inference.",
+  "population": {
+    "targets": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "TLT",
+      "GLD",
+      "HYG",
+      "LQD",
+      "IYR"
+    ],
+    "update_series": [
+      "DIA",
+      "XLE",
+      "XLK",
+      "XLF",
+      "XLU",
+      "^VIX",
+      "^VIX3M"
+    ],
+    "universe_claim": "Named surviving ETF convenience panel; not historical S&P 500 or a representative issuer population."
+  },
+  "data": {
+    "path": "data/processed/prices/market_context.parquet",
+    "snapshot": "Existing source inspected in the parent research pass; last complete session 2026-08-27. Rehash and verify before execution.",
+    "limitations": [
+      "Retrospective vendor vintage and adjustment revisions.",
+      "Daily session alignment must be checked.",
+      "No newly licensed intraday inputs or full filing corpus acquired."
+    ]
+  },
+  "information": {
+    "initial_issue": "18:00 America/New_York on trading session t.",
+    "history": "512 completed sessions through t for declared target and context series; 64-session sensitivity on identical 512-eligible origins.",
+    "update_issue": "18:00 America/New_York on next trading session t+1.",
+    "update": "Only the declared seven context series' t-to-t+1 changes and availability masks. ETF adjusted-return changes; VIX and VIX3M level log changes, not investable returns.",
+    "target": "Each target ETF's five-session adjusted total-return proxy from close(t+1) to close(t+6); exactly the same Y for both issue times.",
+    "restriction": "An intentionally restricted information experiment. Other public t+1 prices are not claimed unavailable.",
+    "leakage_prohibition": "No O_t+1 enters the initial encoder, scalers, retrieval or caches. No target interval return enters either issue-time input.",
+    "mature_training_labels": "Origin admitted only after t+6 is complete and source availability checked."
+  },
+  "chronological_splits": {
+    "fit": "2010-2018, subject to 512-session eligibility and complete target maturity by boundary.",
+    "selection": "2019-2021, same maturity rule.",
+    "diagnostics": "2022-2026; explicitly exploratory and already exposed during research.",
+    "confirmation": "Genuinely later outcomes only after recorded code, weights, source and protocol freeze; no schedule created."
+  },
+  "arms": [
+    "Raw and PCA histories plus explicit history-by-update interactions, regularized with training-only selection.",
+    "Conditional factor baseline with a common score/output adapter.",
+    "Matched temporal encoder trained only on initial observable future scores.",
+    "Same encoder trained on initial and revised observable future scores, with no JEPA.",
+    "Forward JEPA plus initial scores; compare with the same model plus revised scores.",
+    "Frozen-state head repair with O, and a matched richer head.",
+    "Supervised full-history plus O baseline and explicit measured-exposure bypass where those observations exist.",
+    "Re-encode all allowed records at update time; report memory and compute cost."
+  ],
+  "objectives": {
+    "primary": "Mean pinball over quantiles 0.1,...,0.9 at the update time, with equal asset weights and training-only scales.",
+    "secondary": [
+      "Initial score on identical Y.",
+      "Paired initial-to-update gain; compare gains across matched arms.",
+      "Point MSE on a genuine conditional-mean head, not a median mislabeled mean.",
+      "Declared held-out joint-query scores only for arms with a valid joint output law."
+    ],
+    "novelty_control": "Explicit conditional supervision and interactions may solve the task; JEPA gets no credit for their contribution."
+  },
+  "controls": [
+    "Shuffle exposure/history-to-update association inside training-only declared blocks and retrain; keep temporal nuisance controls.",
+    "A future O available to the initial encoder is a labeled leakage positive control, never an admissible result.",
+    "Matched output head, history, queries, budget and direct-bypass access.",
+    "Separate own-history information gains from benefits of new data.",
+    "No inference that finite fitted score gaps equal exact population information losses."
+  ],
+  "uncertainty": {
+    "origins": "Daily eligible origins; overlapping five-session target intervals are retained and acknowledged.",
+    "resampling": "Paired date blocks retaining all assets and model arms together; 20, 60 and 120 trading-session block sensitivity.",
+    "independent_unit": "Time/event information, not each asset-window independently.",
+    "seeds": "Multiple predeclared training seeds and common selection budget; exact count to resolve before execution."
+  },
+  "filing_extension": {
+    "priority": "Coverage and original-availability audit before broad ingestion.",
+    "fields": [
+      "issuer and claim identity",
+      "interest-earning assets",
+      "gross and net variable-rate debt",
+      "pay/receive swap direction",
+      "currency",
+      "reset and maturity timing",
+      "reported sensitivity and its stated assumptions",
+      "accession and dissemination metadata",
+      "evidence spans and extraction uncertainty"
+    ],
+    "baselines": [
+      "Existing numeric facts",
+      "generic filing embeddings",
+      "simple quantified exposure features",
+      "conditional factors with the same added data"
+    ],
+    "validation": "Separate extraction checks from later financial outcomes; never reuse an input disclosure as independent mechanism validation."
+  },
+  "fomc_extension": "An archived surprise is not automatically an available-at-announcement feed. Document then-observable quotes, lawful access and calculation/publication times; otherwise label ex-post conditioning. Future response target begins after the conditioning window.",
+  "acquisition_extension": "Only study adaptive measurement selection after defining a real cost/latency budget; random withholding of cheap existing features is a controlled benchmark, not a production benefit.",
+  "kill_criteria": [
+    "No-JEPA conditional training, explicit interaction or a bypass explains the gain.",
+    "Head repair or full-history re-encoding explains the apparent representation effect.",
+    "Gains disappear on matched timing, support, output law or confirmation period.",
+    "New exposure data fail coverage, source-span or later-outcome checks.",
+    "Uncertainty is too large to distinguish a worthwhile gain; report unresolved rather than positive."
+  ],
+  "execution_fields_still_open": [
+    "Adapter/source hashes and common eligible-origin inventory",
+    "Exact encoder and decoder implementations and parameter budgets",
+    "Seed count and hyperparameter-selection budget",
+    "Held-out evidence/query families",
+    "Numerical thresholds for practical importance and final freeze date"
+  ]
+}

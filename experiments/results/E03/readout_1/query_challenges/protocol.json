@@ -1,0 +1,32 @@
+{
+  "fixed_date": "2026-09-22",
+  "status": "signed_query_extension_fixed_before_score_inspection",
+  "purpose": "Test whether conclusions from long-only basket queries transfer to fixed hedged queries; motivates but does not implement adaptive representation refinement",
+  "parent_protocol": "../etf_dependence_protocol.json",
+  "parent_factor_results": "../whole_system/factor_copula_results.json",
+  "inherited": "The same eight named surviving funds, source snapshot, 831 forecast origins, non-overlapping five-session targets, 252-session history, EWMA filter, 5% shrinkage, scenario counts, coupling seeds and bootstrap convention",
+  "query_families": {
+    "long_only": "The previous 19 fixed baskets, reproduced as a reference",
+    "pair_spreads": "All 28 unordered pairs among the eight funds; alphabetical/index order defines +0.5 in the first asset and -0.5 in the second; sum of absolute initial exposures is one"
+  },
+  "spread_target": "Five-session marked-to-market return difference per unit gross initial exposure, before financing, borrow costs, margin, execution or rebalancing; not a strategy return or executable trading recommendation",
+  "models": ["scaled_joint", "full_gaussian", "rank_1", "rank_2", "rank_4", "independent"],
+  "primary_metric": "CRPS averaged over each query family within each origin, then over origins; report families separately",
+  "primary_contrasts": "Each model minus full Gaussian copula within each family and period; report every specified comparison without selecting a model or query",
+  "secondary_metric": "Predicted squared-spread expectation and realized squared spread, averaged over the family; a second-moment diagnostic, not conditional calibration",
+  "uncertainty": "Paired circular block bootstrap over origin-level score differences, lengths 10/20/40, 2000 draws, seed 22092026; nominal exploratory intervals with no multiplicity adjustment",
+  "controls": [
+    "Reproduce all long-only CRPS results from the earlier probes",
+    "Identical individual-asset empirical marginals across every candidate",
+    "Identical future target dates and origin support",
+    "Unit gross exposure for every query; no future-optimized portfolio weights",
+    "Common Gaussian draws for the full and low-rank copulas"
+  ],
+  "boundaries": [
+    "This extension was motivated by already viewed results; all periods are exploratory",
+    "No neural state, adaptive query learner, Mamba or graph model is trained",
+    "A failure of a specified low-rank estimator is not a theorem about all low-dimensional states",
+    "Hedged queries can cancel a common component without establishing a structural cause",
+    "No rank, query, or trading rule will be selected from these scores"
+  ]
+}

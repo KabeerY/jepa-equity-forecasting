@@ -1,0 +1,22 @@
+{
+  "status": "frozen_before_simulation",
+  "purpose": "Falsify conditional-response target construction; not train or validate a financial JEPA",
+  "seed": 151115,
+  "replications": 1000,
+  "packet_lengths": [20, 60, 126],
+  "reference_law": "Uniform([-1,1]^2), 15x15 Gauss-Legendre integration",
+  "response": "f + .7*s + .45*f*s + .35*sin(2*f) + .3*(f*f-1/3) + Normal(0,.5^2)",
+  "queries": "Six orthonormal tensor Legendre features: constant, f, s, f*s, degree2(f), degree2(s)",
+  "environments": {
+    "base": {"scales": [1.0, 1.0], "rho": 0.0, "sector_change": 0.0},
+    "volatility_shift": {"scales": [1.8, 1.4], "rho": 0.0, "sector_change": 0.0},
+    "correlation_shift": {"scales": [1.0, 1.0], "rho": 0.7, "sector_change": 0.0},
+    "mechanism_change": {"scales": [1.0, 1.0], "rho": 0.7, "sector_change": 0.8}
+  },
+  "estimators": ["quadratic_plugin", "inverse_density_oracle", "augmented_oracle_density", "augmented_estimated_density", "oracle_response_estimated_density"],
+  "controls": "Nuisance regressions are two-fold cross-fitted, unregularized quadratic least squares. Density estimation is a cross-fitted Gaussian with .05 eigenvalue floor. Oracle methods are explicitly privileged diagnostics, not feasible competitors.",
+  "support_diagnostic": "Report inverse-weight ESS and proportion at least 12. No dropping of low-ESS packets from primary RMSE.",
+  "analytical_checks": ["observational equivalence with omitted driver", "nonlinear fixed response gives changing OLS beta", "finite query bank misses orthogonal degree5 change", "independent double-target loss has same gradient as averaged-target loss"],
+  "selection": "No tuning, winners, gates or financial deployment selected from these simulations. All declared arms and worlds reported.",
+  "training_authority": "zero neural optimizer updates; no existing artifact modified"
+}

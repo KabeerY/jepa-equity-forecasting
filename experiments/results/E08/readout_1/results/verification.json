@@ -1,0 +1,18 @@
+{
+  "all_targets_matured_before_next_fit": true,
+  "baseline_current_update_invariance": true,
+  "events": 52,
+  "excluded_2021_in_experiment_arrays": true,
+  "forecast_replay_max_error": 0.0,
+  "future_perturbation_max_error": 0.0,
+  "independent_conjugate_max_error": 2.220446049250313e-16,
+  "independent_log_score_max_error": 1.7763568394002505e-15,
+  "model_recency_variants": 14,
+  "no_ETF_arrays_opened": true,
+  "no_combined_event_cells_extracted": true,
+  "normalization_initial_prefix": 32,
+  "past_only_input_transforms": true,
+  "scored_marginal_forecasts": 3640,
+  "source_unchanged": true,
+  "targets": 5
+}

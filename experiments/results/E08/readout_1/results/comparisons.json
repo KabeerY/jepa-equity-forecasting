@@ -1,0 +1,282 @@
+[
+  {
+    "block4_ci95": [
+      -0.03223199864240674,
+      0.026402625582480146
+    ],
+    "block8_ci95": [
+      -0.033603319940412456,
+      0.027870048013598894
+    ],
+    "early_difference": -0.011993176303645952,
+    "later_difference": 0.0009154558655215288,
+    "leave_one_out_mean_range": [
+      -0.007102736367610596,
+      0.00602580225553435
+    ],
+    "model": "zero",
+    "nll_difference": -0.0028081880294306286,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      0.0,
+      0.0
+    ],
+    "block8_ci95": [
+      0.0,
+      0.0
+    ],
+    "early_difference": 0.0,
+    "later_difference": 0.0,
+    "leave_one_out_mean_range": [
+      0.0,
+      0.0
+    ],
+    "model": "history_mean",
+    "nll_difference": 0.0,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      0.0078767557607254,
+      0.11985916959296354
+    ],
+    "block8_ci95": [
+      0.00577900139017176,
+      0.12615633088992198
+    ],
+    "early_difference": 0.03499309287089956,
+    "later_difference": 0.06533533597082516,
+    "leave_one_out_mean_range": [
+      0.03704327147759845,
+      0.06139777711639237
+    ],
+    "model": "own_market_update",
+    "nll_difference": 0.056582765845846636,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.01790584733169135,
+      0.10530947251462786
+    ],
+    "block8_ci95": [
+      -0.010016295911995404,
+      0.10142794833969292
+    ],
+    "early_difference": 0.03469191648711526,
+    "later_difference": 0.04402699647519729,
+    "leave_one_out_mean_range": [
+      0.029105579107013044,
+      0.05065483643390908
+    ],
+    "model": "rate_update",
+    "nll_difference": 0.041334184940173616,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      0.006520623554094285,
+      0.09878179541048868
+    ],
+    "block8_ci95": [
+      0.009345841825915795,
+      0.09431512672246574
+    ],
+    "early_difference": 0.06287366875614118,
+    "later_difference": 0.046114018342608,
+    "leave_one_out_mean_range": [
+      0.03646318106432608,
+      0.0598143293360237
+    ],
+    "model": "all_declared_updates",
+    "nll_difference": 0.050948532884973335,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.008107988527785078,
+      0.0581048372164126
+    ],
+    "block8_ci95": [
+      -0.006920240169850903,
+      0.05916895519398617
+    ],
+    "early_difference": -0.028835356903114354,
+    "later_difference": 0.04319809384161863,
+    "leave_one_out_mean_range": [
+      0.008217094123191316,
+      0.03494418947609134
+    ],
+    "model": "shuffled_rate_update",
+    "nll_difference": 0.022419213819099504,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.158289367653647,
+      0.05118984232129886
+    ],
+    "block8_ci95": [
+      -0.13061985559050796,
+      0.03586079921481967
+    ],
+    "early_difference": -0.04798751267774841,
+    "later_difference": -0.03418865613192806,
+    "leave_one_out_mean_range": [
+      -0.06338582863755855,
+      0.006318786131067469
+    ],
+    "model": "rate_scale_update",
+    "nll_difference": -0.038169095520145475,
+    "recency": "expanding",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.05021266879398386,
+      0.03591275374836243
+    ],
+    "block8_ci95": [
+      -0.04865179541045207,
+      0.034549295977024774
+    ],
+    "early_difference": -0.02286008756864284,
+    "later_difference": -0.0023959967473945044,
+    "leave_one_out_mean_range": [
+      -0.01590512389449209,
+      0.007942511301416733
+    ],
+    "model": "zero",
+    "nll_difference": -0.008299099868908448,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      0.0,
+      0.0
+    ],
+    "block8_ci95": [
+      0.0,
+      0.0
+    ],
+    "early_difference": 0.0,
+    "later_difference": 0.0,
+    "leave_one_out_mean_range": [
+      0.0,
+      0.0
+    ],
+    "model": "history_mean",
+    "nll_difference": 0.0,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.0009986448780245109,
+      0.043033551638521475
+    ],
+    "block8_ci95": [
+      0.0049822354601298585,
+      0.03636003326495993
+    ],
+    "early_difference": 0.02288381655993402,
+    "later_difference": 0.01936519838530372,
+    "leave_one_out_mean_range": [
+      0.011493723380913503,
+      0.02645306657333374
+    ],
+    "model": "own_market_update",
+    "nll_difference": 0.020380184397216304,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.05138098208604312,
+      0.07963684587895063
+    ],
+    "block8_ci95": [
+      -0.04599021899455065,
+      0.07577662377223479
+    ],
+    "early_difference": 0.034269616441499846,
+    "later_difference": 0.015250385629583177,
+    "leave_one_out_mean_range": [
+      0.012096802945671888,
+      0.044315526265225884
+    ],
+    "model": "rate_update",
+    "nll_difference": 0.02073670220994376,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.03192500173496849,
+      0.07585229516307349
+    ],
+    "block8_ci95": [
+      -0.02916086749528657,
+      0.07437278816560342
+    ],
+    "early_difference": 0.05814847608269324,
+    "later_difference": 0.011770987658064004,
+    "leave_one_out_mean_range": [
+      0.016893349387257305,
+      0.04229040948736013
+    ],
+    "model": "all_declared_updates",
+    "nll_difference": 0.025149109319014745,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.029223333040556937,
+      0.03986597346801419
+    ],
+    "block8_ci95": [
+      -0.01532758911383809,
+      0.02693494669108043
+    ],
+    "early_difference": -0.03371338351282179,
+    "later_difference": 0.021666632616139946,
+    "leave_one_out_mean_range": [
+      -0.008067153758517685,
+      0.018970842007314852
+    ],
+    "model": "shuffled_rate_update",
+    "nll_difference": 0.005691627963554833,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  },
+  {
+    "block4_ci95": [
+      -0.09012976397858377,
+      0.014057517920161735
+    ],
+    "block8_ci95": [
+      -0.07759280602470987,
+      0.00815332394486431
+    ],
+    "early_difference": -0.023757544658471116,
+    "later_difference": -0.03147645825235925,
+    "leave_one_out_mean_range": [
+      -0.04095847698205782,
+      -0.007562312019856548
+    ],
+    "model": "rate_scale_update",
+    "nll_difference": -0.029249848561814597,
+    "recency": "half_life_16_meetings",
+    "reference": "history_mean"
+  }
+]

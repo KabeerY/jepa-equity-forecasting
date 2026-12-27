@@ -1,0 +1,148 @@
+{
+  "checked_date": "2026-09-26",
+  "repository": "google-research/timesfm",
+  "commit": "e31dadd84cb26bd5153fde6687502b8312e918fb",
+  "scope": "Four public source files inspected and hashed; model weights not downloaded; inference not run.",
+  "files": [
+    {
+      "path": "src/timesfm3/torch/configs.py",
+      "url": "https://raw.githubusercontent.com/google-research/timesfm/e31dadd84cb26bd5153fde6687502b8312e918fb/src/timesfm3/torch/configs.py",
+      "sha256": "911e29ab7aa54b34dfa3ca5fe89b2564055b20da87ad490d2c63d64fa4fd3739",
+      "lines": 66
+    },
+    {
+      "path": "src/timesfm3/torch/timesfm3_forecaster.py",
+      "url": "https://raw.githubusercontent.com/google-research/timesfm/e31dadd84cb26bd5153fde6687502b8312e918fb/src/timesfm3/torch/timesfm3_forecaster.py",
+      "sha256": "33870c9676be6aab4e62c45a0a89bc1d6c49ca3149ddc46a19c6d9e2c23e0037",
+      "lines": 765
+    },
+    {
+      "path": "src/timesfm3/torch/cpm_revin_refine.py",
+      "url": "https://raw.githubusercontent.com/google-research/timesfm/e31dadd84cb26bd5153fde6687502b8312e918fb/src/timesfm3/torch/cpm_revin_refine.py",
+      "sha256": "16d497ed185e0f5db41b069ddc5cc86769a8bb75ece30f2a32bbd3d92cc1f21a",
+      "lines": 149
+    },
+    {
+      "path": "src/timesfm3/torch/evaluator.py",
+      "url": "https://raw.githubusercontent.com/google-research/timesfm/e31dadd84cb26bd5153fde6687502b8312e918fb/src/timesfm3/torch/evaluator.py",
+      "sha256": "4ad0ddc5e264206cf6db706b493c2b4f20bf6698e89b990a4c37c15089971af2",
+      "lines": 258
+    }
+  ],
+  "findings": [
+    {
+      "file": "src/timesfm3/torch/evaluator.py",
+      "lines": [
+        29,
+        141,
+        162,
+        166
+      ],
+      "fact": "Official evaluator limits each forward pass to 32 variates and can subsample covariates and chunk targets. This is wrapper policy, not an established architecture limit."
+    },
+    {
+      "file": "src/timesfm3/torch/evaluator.py",
+      "lines": [
+        142,
+        144,
+        153
+      ],
+      "fact": "When over budget, known-future covariates take priority; remaining slots hold past covariates, with at least one target slot. Selection uses seed 42."
+    },
+    {
+      "file": "src/timesfm3/torch/timesfm3_forecaster.py",
+      "lines": [
+        54,
+        55,
+        700,
+        765
+      ],
+      "fact": "Interface returns nine marginal quantiles and the median as point forecast. No joint stochastic path sampler was found in this interface."
+    },
+    {
+      "file": "src/timesfm3/torch/timesfm3_forecaster.py",
+      "lines": [
+        700,
+        765
+      ],
+      "inference": "Disable positivity enforcement for signed returns or centered log-price coordinates; record the other inference transformations."
+    }
+  ],
+  "wrapper_budget_examples": [
+    {
+      "targets": 8,
+      "past_covariates": 0,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 0,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 8,
+      "target_chunk_count": 1,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 8,
+      "past_covariates": 7,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 7,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 8,
+      "target_chunk_count": 1,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 8,
+      "past_covariates": 24,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 24,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 8,
+      "target_chunk_count": 1,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 8,
+      "past_covariates": 25,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 25,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 7,
+      "target_chunk_count": 2,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 8,
+      "past_covariates": 31,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 31,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 1,
+      "target_chunk_count": 8,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 503,
+      "past_covariates": 131,
+      "known_future_covariates": 0,
+      "retained_past_covariates": 31,
+      "retained_known_future_covariates": 0,
+      "max_target_slots_per_chunk": 1,
+      "target_chunk_count": 503,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    },
+    {
+      "targets": 8,
+      "past_covariates": 40,
+      "known_future_covariates": 40,
+      "retained_past_covariates": 0,
+      "retained_known_future_covariates": 31,
+      "max_target_slots_per_chunk": 1,
+      "target_chunk_count": 8,
+      "method": "Static arithmetic from inspected wrapper; no model execution."
+    }
+  ],
+  "license_sources": {
+    "weights": "https://huggingface.co/google/timesfm-3.0-pytorch/blob/main/LICENSE",
+    "code": "https://github.com/google-research/timesfm/blob/e31dadd84cb26bd5153fde6687502b8312e918fb/LICENSE"
+  },
+  "license_note": "Weights use TimesFM non-commercial/non-production terms. Separately licensed repository code does not change the weights terms. No commercial deployment assessed."
+}

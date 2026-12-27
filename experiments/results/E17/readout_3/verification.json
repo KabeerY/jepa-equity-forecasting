@@ -1,0 +1,13 @@
+{
+  "checkpoints_unchanged": 8,
+  "full_old_seal_verification": "separate command required",
+  "old_manifest_unchanged": true,
+  "optimizer_updates": 0,
+  "outputs": {
+    "coordinate_diagnostic.json": "b8fb862cde7a390800eae811991dcce79a390987a169a3a0e250261dea581b9e",
+    "repeated_sampling.json": "1352cf92154929be9b59d92865a6746a781e7c36911a8917c59fe0a00c13ceb3",
+    "review_contract.json": "dca9dfd36dcec71e56c1849525b8ed780b5686757c8101b9a0e10ccc64e57ffa"
+  },
+  "protocol_unchanged": true,
+  "status": "passed"
+}

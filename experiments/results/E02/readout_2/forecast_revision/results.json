@@ -1,0 +1,237 @@
+{
+  "status": "constructed_population_diagnostic_not_a_financial_result",
+  "neural_training": false,
+  "market_data_used": false,
+  "construction": {
+    "C": "Known pre-event exposure sign, independently uniform on {-1,+1}; present in full history H.",
+    "S": "Independent future standard-normal shock.",
+    "O": "S + independent Gaussian measurement noise; becomes observable at update time.",
+    "Y": "C*S + independent Gaussian outcome noise; realized after update time.",
+    "collapsed_state": "Z omits C; initial outcome and observation marginals are nevertheless exactly correct.",
+    "shock_variance": 1.0,
+    "outcome_noise_variance": 0.25,
+    "observation_noise_variance": 0.25
+  },
+  "primary": {
+    "current_mse_both_states": 1.25,
+    "posterior_mse_retained_exposure": 0.44999999999999996,
+    "posterior_mse_forgotten_exposure": 1.25,
+    "posterior_mse_reduction_fraction": 0.64,
+    "current_gaussian_nll_both_states": 1.5305103088617775,
+    "posterior_gaussian_nll_retained_exposure": 1.0196846850957868,
+    "posterior_correct_mixture_nll_forgotten_exposure": 1.3331301169536882,
+    "posterior_log_score_gap_nats": 0.3134454318579015,
+    "quadrature_160_to_240_difference": 2.4517863128625805e-08
+  },
+  "sensitivity": [
+    {
+      "observation_noise_variance": 0.0,
+      "exposure_sign_error_probability": 0.0,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.25,
+      "encoded_state_posterior_mse": 0.25,
+      "forecast_mean_gain": 1.0,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0,
+      "exposure_sign_error_probability": 0.1,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.25,
+      "encoded_state_posterior_mse": 0.6099999999999999,
+      "forecast_mean_gain": 1.0,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0,
+      "exposure_sign_error_probability": 0.25,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.25,
+      "encoded_state_posterior_mse": 1.0,
+      "forecast_mean_gain": 1.0,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0,
+      "exposure_sign_error_probability": 0.5,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.25,
+      "encoded_state_posterior_mse": 1.25,
+      "forecast_mean_gain": 1.0,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0625,
+      "exposure_sign_error_probability": 0.0,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.3088235294117647,
+      "encoded_state_posterior_mse": 0.3088235294117647,
+      "forecast_mean_gain": 0.9411764705882353,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0625,
+      "exposure_sign_error_probability": 0.1,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.3088235294117647,
+      "encoded_state_posterior_mse": 0.6476470588235292,
+      "forecast_mean_gain": 0.9411764705882353,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0625,
+      "exposure_sign_error_probability": 0.25,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.3088235294117647,
+      "encoded_state_posterior_mse": 1.0147058823529411,
+      "forecast_mean_gain": 0.9411764705882353,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.0625,
+      "exposure_sign_error_probability": 0.5,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.3088235294117647,
+      "encoded_state_posterior_mse": 1.25,
+      "forecast_mean_gain": 0.9411764705882353,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.25,
+      "exposure_sign_error_probability": 0.0,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.44999999999999996,
+      "encoded_state_posterior_mse": 0.44999999999999996,
+      "forecast_mean_gain": 0.8,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.25,
+      "exposure_sign_error_probability": 0.1,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.44999999999999996,
+      "encoded_state_posterior_mse": 0.7379999999999999,
+      "forecast_mean_gain": 0.8,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.25,
+      "exposure_sign_error_probability": 0.25,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.44999999999999996,
+      "encoded_state_posterior_mse": 1.05,
+      "forecast_mean_gain": 0.8,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 0.25,
+      "exposure_sign_error_probability": 0.5,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.44999999999999996,
+      "encoded_state_posterior_mse": 1.25,
+      "forecast_mean_gain": 0.8,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 1.0,
+      "exposure_sign_error_probability": 0.0,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.75,
+      "encoded_state_posterior_mse": 0.75,
+      "forecast_mean_gain": 0.5,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 1.0,
+      "exposure_sign_error_probability": 0.1,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.75,
+      "encoded_state_posterior_mse": 0.9299999999999999,
+      "forecast_mean_gain": 0.5,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 1.0,
+      "exposure_sign_error_probability": 0.25,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.75,
+      "encoded_state_posterior_mse": 1.125,
+      "forecast_mean_gain": 0.5,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 1.0,
+      "exposure_sign_error_probability": 0.5,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 0.75,
+      "encoded_state_posterior_mse": 1.25,
+      "forecast_mean_gain": 0.5,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 4.0,
+      "exposure_sign_error_probability": 0.0,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 1.05,
+      "encoded_state_posterior_mse": 1.05,
+      "forecast_mean_gain": 0.2,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 4.0,
+      "exposure_sign_error_probability": 0.1,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 1.05,
+      "encoded_state_posterior_mse": 1.1219999999999999,
+      "forecast_mean_gain": 0.2,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 4.0,
+      "exposure_sign_error_probability": 0.25,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 1.05,
+      "encoded_state_posterior_mse": 1.2,
+      "forecast_mean_gain": 0.2,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    },
+    {
+      "observation_noise_variance": 4.0,
+      "exposure_sign_error_probability": 0.5,
+      "prior_mse": 1.25,
+      "history_aware_posterior_mse": 1.05,
+      "encoded_state_posterior_mse": 1.25,
+      "forecast_mean_gain": 0.2,
+      "joint_cross_moment_given_C": "E[O*Y | C] = C * shock_variance"
+    }
+  ],
+  "monte_carlo": {
+    "seed": 20260926,
+    "sample_count": 600000,
+    "prior_mse": 1.2516847058002751,
+    "history_aware_posterior_mse": 0.4500744150132079,
+    "paired_mse_gain": 0.8016102907870676,
+    "paired_gain_standard_error": 0.0021348694678616554,
+    "expected_paired_gain": 0.8,
+    "paired_log_score_gap": 0.3128523060180722,
+    "paired_log_score_gap_standard_error": 0.000615640817580341,
+    "cross_moment_C_positive": 1.0079509886218478,
+    "cross_moment_C_negative": -0.9968784864669089
+  },
+  "checks": {
+    "mc_gain_within_six_standard_errors": true,
+    "mc_log_gap_within_six_standard_errors": true,
+    "quadrature_orders_agree_at_1e_minus_7": true,
+    "log_gap_between_zero_and_log_two": true,
+    "primary_exact_current_mse_equal": true,
+    "primary_exact_posterior_mse": true,
+    "perfectly_observed_shock_leaves_outcome_noise": true
+  },
+  "script_sha256": "56477d4ec9a5df072d21599b08b36008f4eab143f154c2741278ea34831c1b26",
+  "interpretation_limits": [
+    "No encoder was trained; the deliberately collapsed state is a counterexample, not a claim about all JEPA optima.",
+    "A supervised interaction or explicit exposure bypass solves this example; no JEPA or Mamba advantage is established.",
+    "The collapsed posterior still learns about outcome magnitude from O. Only its mean remains zero.",
+    "All numbers use stipulated Gaussian laws in arbitrary units, not estimated market distributions or trading returns."
+  ]
+}

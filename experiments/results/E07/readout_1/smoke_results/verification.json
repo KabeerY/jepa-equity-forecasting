@@ -1,0 +1,10 @@
+{
+  "checkpoint_replays": 8,
+  "score_rows_checked": 693,
+  "max_forecast_error": 0.0,
+  "max_score_error": 0.0,
+  "normalization_replayed": true,
+  "matched_initialization_checked": true,
+  "audit_source_sha256": "1f9f45ea5689066004aff6a55251b6b32ea5603d4179ede46f423b3d9550fa3e",
+  "baseline_replay": true
+}

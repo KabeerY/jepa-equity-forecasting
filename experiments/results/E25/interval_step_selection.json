@@ -1,0 +1,123 @@
+{
+  "H1_matured_fit_origin_dates": 105,
+  "H2_validation_origin_dates": 108,
+  "calibration_cutoff": "2020-06-30",
+  "calibration_roles": [
+    "fit"
+  ],
+  "candidates": [
+    {
+      "gamma": 0,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "cdf_parameters_sha256_before": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 107,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0,
+        "initial_alpha": 0.304203193319746,
+        "initial_pending_queue": "empty",
+        "issue_events": 127,
+        "state_resets_per_fold": true
+      },
+      "validation": {
+        "coverage": 0.9684769038701623,
+        "interval_score80_log_return": 0.39806299142705465,
+        "width_log_return": 0.3834900500543666
+      }
+    },
+    {
+      "gamma": 0.005,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "cdf_parameters_sha256_before": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 107,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.005,
+        "initial_alpha": 0.304203193319746,
+        "initial_pending_queue": "empty",
+        "issue_events": 127,
+        "state_resets_per_fold": true
+      },
+      "validation": {
+        "coverage": 0.9572409488139825,
+        "interval_score80_log_return": 0.37733581916230413,
+        "width_log_return": 0.3574452432386529
+      }
+    },
+    {
+      "gamma": 0.02,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "cdf_parameters_sha256_before": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 107,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.02,
+        "initial_alpha": 0.304203193319746,
+        "initial_pending_queue": "empty",
+        "issue_events": 127,
+        "state_resets_per_fold": true
+      },
+      "validation": {
+        "coverage": 0.9095921764461091,
+        "interval_score80_log_return": 0.3470294833842235,
+        "width_log_return": 0.30468779683070213
+      }
+    },
+    {
+      "gamma": 0.05,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "cdf_parameters_sha256_before": "0193791938e97ab0d657e58766e74bb57a71e568556355e73a9a4850eb7b3c7a",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 107,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.05,
+        "initial_alpha": 0.304203193319746,
+        "initial_pending_queue": "empty",
+        "issue_events": 127,
+        "state_resets_per_fold": true
+      },
+      "validation": {
+        "coverage": 0.8932584269662921,
+        "interval_score80_log_return": 0.33590013165426785,
+        "width_log_return": 0.2871956643758454
+      }
+    }
+  ],
+  "initial_queue": "empty on first July issue; no intervals fabricated for June origins",
+  "model": "E21 MARKET_JEPA 161165 with PCA_RIDGE_2",
+  "no_annual_outcomes_used_for_selection": true,
+  "pseudo_hybrid_alpha": [
+    0.01899028569164786,
+    0.005446521096456663,
+    0.2136429813755375
+  ],
+  "pseudo_hybrid_component_scale": [
+    1.5839445848922022,
+    1.884012495379129,
+    3.0
+  ],
+  "selected_gamma": 0.05,
+  "selection_role": "issuer_validation",
+  "static_level_fit": {
+    "calibration_roles": [
+      "fit"
+    ],
+    "dates": 105,
+    "level": 0.304203193319746,
+    "quantile": "equal-date weighted left-continuous empirical 20th percentile",
+    "rows": 29431
+  },
+  "study": "2020 interval step selection"
+}

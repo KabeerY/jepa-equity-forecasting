@@ -1,0 +1,537 @@
+{
+  "evidence_type": "exploratory_historical_dependence_rank_extension",
+  "protocol": {
+    "fixed_date": "2026-09-22",
+    "status": "extension_fixed_before_inspecting_factor_copula_scores",
+    "purpose": "Explore whether low-rank common statistical factors approximate the full Gaussian copula on the earlier named-ETF probe; not a graph-versus-neural-model experiment",
+    "parent_protocol": "../etf_dependence_protocol.json",
+    "parent_results": "../etf_dependence_results.json",
+    "inherited": "Exact same eight funds, input vintage, 831 origins, five-session targets, marginals, basket weights, scores, volatility filter, seeds and block-bootstrap conventions",
+    "common_factor_ranks": [
+      1,
+      2,
+      4
+    ],
+    "correlation_estimator": "For normal-score sample correlation C, retain its r largest eigenpairs: B=V_r sqrt(Lambda_r). Set C_r=BB'+diag(1-diag(BB')), then apply the parent's 5% identity shrinkage. No parameter or rank is selected from evaluation scores.",
+    "meaning_of_rank": "Rank of shared component before diagonal idiosyncratic variance, not rank of the full correlation matrix or a count of identified economic forces",
+    "sampling": "Use identical base Gaussian draws for all ranks and the full copula at each origin and seed; reorder the identical empirical marginal samples by generated ranks",
+    "primary_contrasts": "Per-origin mean basket CRPS of each predeclared rank minus the full Gaussian copula, reporting all ranks and all parent periods",
+    "negative_controls": [
+      "Full Gaussian copula scores reproduce the saved parent result",
+      "Single-asset empirical marginals remain identical",
+      "Correlation matrices have unit diagonal and are positive definite after shrinkage",
+      "All original support and source hashes remain unchanged"
+    ],
+    "interpretation": [
+      "Exploratory follow-up motivated by already seen baseline results",
+      "No untouched test or selected winning rank",
+      "A close score does not prove equivalence or absence of higher-order structure",
+      "No causal factor, financial graph, ontology, Mamba, or JEPA validation"
+    ]
+  },
+  "protocol_sha256": "e4bfc8c8199f183dbb28267746c26459a552ebe70de60fb95b0d4c79b9372587",
+  "parent_protocol_sha256": "c723f3cae48019b3164934da0075f600e242a791efa0f3460e4783ed3a9b6b19",
+  "source_sha256": "4d4df944d2552087e9276e0942019bc96160feaf392a500a8dcdb6bec6a7fdf1",
+  "verification": {
+    "full_copula_max_reproduction_error": 1.1102230246251565e-16,
+    "max_single_asset_crps_difference": 5.551115123125783e-17,
+    "minimum_correlation_eigenvalue": 0.06793207305186427,
+    "matched_origin_count": 831
+  },
+  "summaries": {
+    "all": {
+      "origins": 831,
+      "models": {
+        "full_gaussian": {
+          "basket_crps": 0.00870322257406649,
+          "single_asset_crps": 0.011192401506320076,
+          "basket_brier_1pct": 0.14323378228633252,
+          "basket_brier_3pct": 0.03316525200678555,
+          "excess_loss_1pct_mse": 7.472687257755096e-05,
+          "predicted_loss_1pct_frequency": 0.18269150225044387,
+          "realized_loss_1pct_frequency": 0.17303185762239534,
+          "predicted_loss_3pct_frequency": 0.03741673630137219,
+          "realized_loss_3pct_frequency": 0.0347077078979036
+        },
+        "rank_1": {
+          "basket_crps": 0.008708690403338227,
+          "single_asset_crps": 0.011192401506320076,
+          "basket_brier_1pct": 0.14332841785028091,
+          "basket_brier_3pct": 0.03316740217534888,
+          "excess_loss_1pct_mse": 7.489303370245794e-05,
+          "predicted_loss_1pct_frequency": 0.18249570784614577,
+          "realized_loss_1pct_frequency": 0.17303185762239534,
+          "predicted_loss_3pct_frequency": 0.03807273268377263,
+          "realized_loss_3pct_frequency": 0.0347077078979036
+        },
+        "rank_2": {
+          "basket_crps": 0.008705627069350763,
+          "single_asset_crps": 0.011192401506320076,
+          "basket_brier_1pct": 0.14325188262772984,
+          "basket_brier_3pct": 0.033187842163765316,
+          "excess_loss_1pct_mse": 7.486797082556725e-05,
+          "predicted_loss_1pct_frequency": 0.18615544577448434,
+          "realized_loss_1pct_frequency": 0.17303185762239534,
+          "predicted_loss_3pct_frequency": 0.038767462307023326,
+          "realized_loss_3pct_frequency": 0.0347077078979036
+        },
+        "rank_4": {
+          "basket_crps": 0.008702505116030183,
+          "single_asset_crps": 0.011192401506320076,
+          "basket_brier_1pct": 0.143166696958505,
+          "basket_brier_3pct": 0.0331712816780792,
+          "excess_loss_1pct_mse": 7.475827317433336e-05,
+          "predicted_loss_1pct_frequency": 0.183797740634728,
+          "realized_loss_1pct_frequency": 0.17303185762239534,
+          "predicted_loss_3pct_frequency": 0.03798419956182915,
+          "realized_loss_3pct_frequency": 0.0347077078979036
+        }
+      }
+    },
+    "2010-2021": {
+      "origins": 599,
+      "models": {
+        "full_gaussian": {
+          "basket_crps": 0.008088490058692973,
+          "single_asset_crps": 0.010733807308200932,
+          "basket_brier_1pct": 0.1325456105256392,
+          "basket_brier_3pct": 0.025556937899340725,
+          "excess_loss_1pct_mse": 7.383928041868549e-05,
+          "predicted_loss_1pct_frequency": 0.16022128939668356,
+          "realized_loss_1pct_frequency": 0.15710394517177753,
+          "predicted_loss_3pct_frequency": 0.0303127359029811,
+          "realized_loss_3pct_frequency": 0.026008259379667865
+        },
+        "rank_1": {
+          "basket_crps": 0.008095625679776584,
+          "single_asset_crps": 0.010733807308200932,
+          "basket_brier_1pct": 0.1327286365330757,
+          "basket_brier_3pct": 0.02555167201221355,
+          "excess_loss_1pct_mse": 7.405246970005081e-05,
+          "predicted_loss_1pct_frequency": 0.1574105304728783,
+          "realized_loss_1pct_frequency": 0.15710394517177753,
+          "predicted_loss_3pct_frequency": 0.029940959890706356,
+          "realized_loss_3pct_frequency": 0.026008259379667865
+        },
+        "rank_2": {
+          "basket_crps": 0.008091506038444583,
+          "single_asset_crps": 0.010733807308200932,
+          "basket_brier_1pct": 0.1325457414823185,
+          "basket_brier_3pct": 0.02558668030414286,
+          "excess_loss_1pct_mse": 7.3990415246241e-05,
+          "predicted_loss_1pct_frequency": 0.16378516637330845,
+          "realized_loss_1pct_frequency": 0.15710394517177753,
+          "predicted_loss_3pct_frequency": 0.031461485989193454,
+          "realized_loss_3pct_frequency": 0.026008259379667865
+        },
+        "rank_4": {
+          "basket_crps": 0.008088151920233497,
+          "single_asset_crps": 0.010733807308200932,
+          "basket_brier_1pct": 0.1324960908050224,
+          "basket_brier_3pct": 0.025569526883975745,
+          "excess_loss_1pct_mse": 7.387980325778025e-05,
+          "predicted_loss_1pct_frequency": 0.1615470700554499,
+          "realized_loss_1pct_frequency": 0.15710394517177753,
+          "predicted_loss_3pct_frequency": 0.030868037939104316,
+          "realized_loss_3pct_frequency": 0.026008259379667865
+        }
+      }
+    },
+    "2022-2023": {
+      "origins": 100,
+      "models": {
+        "full_gaussian": {
+          "basket_crps": 0.013459606710835868,
+          "single_asset_crps": 0.014923380113185865,
+          "basket_brier_1pct": 0.22115337527611953,
+          "basket_brier_3pct": 0.09369633924822462,
+          "excess_loss_1pct_mse": 0.00014418249352443608,
+          "predicted_loss_1pct_frequency": 0.30905913978494626,
+          "realized_loss_1pct_frequency": 0.2994736842105263,
+          "predicted_loss_3pct_frequency": 0.09097198641765704,
+          "realized_loss_3pct_frequency": 0.10473684210526316
+        },
+        "rank_1": {
+          "basket_crps": 0.013431812272140218,
+          "single_asset_crps": 0.014923380113185867,
+          "basket_brier_1pct": 0.22054968611369735,
+          "basket_brier_3pct": 0.09352711048889133,
+          "excess_loss_1pct_mse": 0.00014407050960798295,
+          "predicted_loss_1pct_frequency": 0.3143866723259762,
+          "realized_loss_1pct_frequency": 0.2994736842105263,
+          "predicted_loss_3pct_frequency": 0.09573924731182797,
+          "realized_loss_3pct_frequency": 0.10473684210526316
+        },
+        "rank_2": {
+          "basket_crps": 0.013447106001082487,
+          "single_asset_crps": 0.014923380113185867,
+          "basket_brier_1pct": 0.2208005584004235,
+          "basket_brier_3pct": 0.09368479528360442,
+          "excess_loss_1pct_mse": 0.00014416279571728992,
+          "predicted_loss_1pct_frequency": 0.3114968873797397,
+          "realized_loss_1pct_frequency": 0.2994736842105263,
+          "predicted_loss_3pct_frequency": 0.09333404074702885,
+          "realized_loss_3pct_frequency": 0.10473684210526316
+        },
+        "rank_4": {
+          "basket_crps": 0.013455905448697092,
+          "single_asset_crps": 0.014923380113185867,
+          "basket_brier_1pct": 0.22091467735089546,
+          "basket_brier_3pct": 0.09367646605783449,
+          "excess_loss_1pct_mse": 0.00014416689405712137,
+          "predicted_loss_1pct_frequency": 0.3096187040181098,
+          "realized_loss_1pct_frequency": 0.2994736842105263,
+          "predicted_loss_3pct_frequency": 0.09185413129598188,
+          "realized_loss_3pct_frequency": 0.10473684210526316
+        }
+      }
+    },
+    "2024-2026": {
+      "origins": 132,
+      "models": {
+        "full_gaussian": {
+          "basket_crps": 0.00788948290006497,
+          "single_asset_crps": 0.010446947445613931,
+          "basket_brier_1pct": 0.13270541551115517,
+          "basket_brier_3pct": 0.021833974932660854,
+          "excess_loss_1pct_mse": 2.613676355082295e-05,
+          "predicted_loss_1pct_frequency": 0.18892554578038448,
+          "realized_loss_1pct_frequency": 0.14952153110047847,
+          "predicted_loss_3pct_frequency": 0.029081669839309904,
+          "realized_loss_3pct_frequency": 0.021132376395534287
+        },
+        "rank_1": {
+          "basket_crps": 0.00791258118010509,
+          "single_asset_crps": 0.010446947445613931,
+          "basket_brier_1pct": 0.13292797984016186,
+          "basket_brier_3pct": 0.02199961078416566,
+          "excess_loss_1pct_mse": 2.6300232542528977e-05,
+          "predicted_loss_1pct_frequency": 0.19641180480526832,
+          "realized_loss_1pct_frequency": 0.14952153110047847,
+          "predicted_loss_3pct_frequency": 0.031286978443175385,
+          "realized_loss_3pct_frequency": 0.021132376395534287
+        },
+        "rank_2": {
+          "basket_crps": 0.007900404374954014,
+          "single_asset_crps": 0.010446947445613931,
+          "basket_brier_1pct": 0.13308605663403297,
+          "basket_brier_3pct": 0.021849968238992146,
+          "excess_loss_1pct_mse": 2.6354132210750206e-05,
+          "predicted_loss_1pct_frequency": 0.19271342456826326,
+          "realized_loss_1pct_frequency": 0.14952153110047847,
+          "predicted_loss_3pct_frequency": 0.030582780264444102,
+          "realized_loss_3pct_frequency": 0.021132376395534287
+        },
+        "rank_4": {
+          "basket_crps": 0.007889304593420523,
+          "single_asset_crps": 0.010446947445613931,
+          "basket_brier_1pct": 0.13268862913045235,
+          "basket_brier_3pct": 0.02182986261514316,
+          "excess_loss_1pct_mse": 2.616237462688267e-05,
+          "predicted_loss_1pct_frequency": 0.18944967501843563,
+          "realized_loss_1pct_frequency": 0.14952153110047847,
+          "predicted_loss_3pct_frequency": 0.029465924096654144,
+          "realized_loss_3pct_frequency": 0.021132376395534287
+        }
+      }
+    }
+  },
+  "paired_crps_contrasts": {
+    "all": {
+      "rank_1_minus_full": [
+        {
+          "mean_difference": 5.467829271737384e-06,
+          "lower_95": -8.855802914599569e-06,
+          "upper_95": 2.508654470786916e-05,
+          "origins": 831,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 5.467829271737384e-06,
+          "lower_95": -8.218352146865182e-06,
+          "upper_95": 2.1869219059960384e-05,
+          "origins": 831,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 5.467829271737384e-06,
+          "lower_95": -6.3369299444571696e-06,
+          "upper_95": 1.828590209009423e-05,
+          "origins": 831,
+          "block_origins": 40
+        }
+      ],
+      "rank_2_minus_full": [
+        {
+          "mean_difference": 2.4044952842725712e-06,
+          "lower_95": -2.8215621179308226e-06,
+          "upper_95": 7.332386593057633e-06,
+          "origins": 831,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 2.4044952842725712e-06,
+          "lower_95": -2.140680833495326e-06,
+          "upper_95": 7.164668086616866e-06,
+          "origins": 831,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 2.4044952842725712e-06,
+          "lower_95": -1.4881653994809438e-06,
+          "upper_95": 6.063033523557001e-06,
+          "origins": 831,
+          "block_origins": 40
+        }
+      ],
+      "rank_4_minus_full": [
+        {
+          "mean_difference": -7.174580363071088e-07,
+          "lower_95": -2.919871575700796e-06,
+          "upper_95": 1.2890809884235033e-06,
+          "origins": 831,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -7.174580363071088e-07,
+          "lower_95": -2.7469785913945154e-06,
+          "upper_95": 1.182299688705088e-06,
+          "origins": 831,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -7.174580363071088e-07,
+          "lower_95": -2.4922906112894843e-06,
+          "upper_95": 9.089707967095808e-07,
+          "origins": 831,
+          "block_origins": 40
+        }
+      ]
+    },
+    "2010-2021": {
+      "rank_1_minus_full": [
+        {
+          "mean_difference": 7.135621083611092e-06,
+          "lower_95": -1.1807662444871155e-05,
+          "upper_95": 3.156012216866451e-05,
+          "origins": 599,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 7.135621083611092e-06,
+          "lower_95": -9.390070434642791e-06,
+          "upper_95": 2.7939240448973e-05,
+          "origins": 599,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 7.135621083611092e-06,
+          "lower_95": -6.086447024178696e-06,
+          "upper_95": 2.3969441167178195e-05,
+          "origins": 599,
+          "block_origins": 40
+        }
+      ],
+      "rank_2_minus_full": [
+        {
+          "mean_difference": 3.015979751610198e-06,
+          "lower_95": -3.0915199593584483e-06,
+          "upper_95": 8.839586333435075e-06,
+          "origins": 599,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 3.015979751610198e-06,
+          "lower_95": -2.130923230641014e-06,
+          "upper_95": 8.327841641737581e-06,
+          "origins": 599,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 3.015979751610198e-06,
+          "lower_95": -8.690476151281163e-07,
+          "upper_95": 7.018676222236379e-06,
+          "origins": 599,
+          "block_origins": 40
+        }
+      ],
+      "rank_4_minus_full": [
+        {
+          "mean_difference": -3.381384594766773e-07,
+          "lower_95": -3.0661166156871525e-06,
+          "upper_95": 2.2046235222776625e-06,
+          "origins": 599,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -3.381384594766773e-07,
+          "lower_95": -2.8836671095236896e-06,
+          "upper_95": 2.159790188172189e-06,
+          "origins": 599,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -3.381384594766773e-07,
+          "lower_95": -2.5996504878648066e-06,
+          "upper_95": 1.6735302455976125e-06,
+          "origins": 599,
+          "block_origins": 40
+        }
+      ]
+    },
+    "2022-2023": {
+      "rank_1_minus_full": [
+        {
+          "mean_difference": -2.7794438695650077e-05,
+          "lower_95": -5.893369086569541e-05,
+          "upper_95": 1.091256200486654e-06,
+          "origins": 100,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -2.7794438695650077e-05,
+          "lower_95": -5.700899582946128e-05,
+          "upper_95": 1.505071407443653e-06,
+          "origins": 100,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -2.7794438695650077e-05,
+          "lower_95": -5.430147285609683e-05,
+          "upper_95": 9.386913993639097e-08,
+          "origins": 100,
+          "block_origins": 40
+        }
+      ],
+      "rank_2_minus_full": [
+        {
+          "mean_difference": -1.2500709753378607e-05,
+          "lower_95": -2.5758438673044812e-05,
+          "upper_95": 7.158489662871295e-07,
+          "origins": 100,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -1.2500709753378607e-05,
+          "lower_95": -2.5042424876470485e-05,
+          "upper_95": 4.953821665030439e-07,
+          "origins": 100,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -1.2500709753378607e-05,
+          "lower_95": -2.4407426105316723e-05,
+          "upper_95": 1.1478348570195321e-06,
+          "origins": 100,
+          "block_origins": 40
+        }
+      ],
+      "rank_4_minus_full": [
+        {
+          "mean_difference": -3.701262138775282e-06,
+          "lower_95": -9.880505231826111e-06,
+          "upper_95": 2.7161344242793774e-06,
+          "origins": 100,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -3.701262138775282e-06,
+          "lower_95": -9.38887597201046e-06,
+          "upper_95": 1.7650674531001814e-06,
+          "origins": 100,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -3.701262138775282e-06,
+          "lower_95": -7.831871807456977e-06,
+          "upper_95": 5.921031975433993e-07,
+          "origins": 100,
+          "block_origins": 40
+        }
+      ]
+    },
+    "2024-2026": {
+      "rank_1_minus_full": [
+        {
+          "mean_difference": 2.3098280040119174e-05,
+          "lower_95": 2.695457172396432e-06,
+          "upper_95": 4.390454651375605e-05,
+          "origins": 132,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 2.3098280040119174e-05,
+          "lower_95": 5.073450934122051e-07,
+          "upper_95": 4.713134056315848e-05,
+          "origins": 132,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 2.3098280040119174e-05,
+          "lower_95": 4.574505384570199e-06,
+          "upper_95": 3.924138185541801e-05,
+          "origins": 132,
+          "block_origins": 40
+        }
+      ],
+      "rank_2_minus_full": [
+        {
+          "mean_difference": 1.0921474889044386e-05,
+          "lower_95": 1.7120879416867558e-06,
+          "upper_95": 2.0317439566956922e-05,
+          "origins": 132,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": 1.0921474889044386e-05,
+          "lower_95": 1.2298104603612647e-06,
+          "upper_95": 2.1561827729496038e-05,
+          "origins": 132,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": 1.0921474889044386e-05,
+          "lower_95": 3.9432375267028524e-06,
+          "upper_95": 1.806719139604949e-05,
+          "origins": 132,
+          "block_origins": 40
+        }
+      ],
+      "rank_4_minus_full": [
+        {
+          "mean_difference": -1.7830664444810194e-07,
+          "lower_95": -2.006123126830519e-06,
+          "upper_95": 1.6105219579888845e-06,
+          "origins": 132,
+          "block_origins": 10
+        },
+        {
+          "mean_difference": -1.7830664444810194e-07,
+          "lower_95": -1.753348707200005e-06,
+          "upper_95": 1.4179728660194124e-06,
+          "origins": 132,
+          "block_origins": 20
+        },
+        {
+          "mean_difference": -1.7830664444810194e-07,
+          "lower_95": -1.0409951874047567e-06,
+          "upper_95": 6.669283784667357e-07,
+          "origins": 132,
+          "block_origins": 40
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Exploratory historical result on a named surviving-fund convenience panel.",
+    "Historical vendor availability, adjusted-price revisions, and exchange calendar not independently validated.",
+    "Non-overlapping targets do not make forecast errors independent; bootstrap still assumes usable block resampling.",
+    "The query bank is evaluation-only here; no representation was trained, so this is not learned-query transfer.",
+    "No graph, JEPA, latent width, or trading-performance claim is tested.",
+    "A fixed simple Gaussian copula is one dependence control, not every factor/copula alternative.",
+    "Exploratory follow-up motivated by already seen baseline results",
+    "No untouched test or selected winning rank",
+    "A close score does not prove equivalence or absence of higher-order structure",
+    "No causal factor, financial graph, ontology, Mamba, or JEPA validation"
+  ]
+}

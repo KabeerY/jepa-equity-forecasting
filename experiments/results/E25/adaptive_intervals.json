@@ -1,0 +1,415 @@
+{
+  "comparisons": {
+    "126": {
+      "adaptive_vs_central": {
+        "absolute_gain": {
+          "CI95": [
+            -0.009694765239605416,
+            -0.0013154318554218511
+          ],
+          "CI97_5": [
+            -0.0104616617864806,
+            -0.0008914853180139208
+          ],
+          "point": -0.003982957041561208,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "central__interval_score80_log_return",
+        "control_score": 0.3253290453145909,
+        "relative_gain": {
+          "CI95": [
+            -0.031071228015955757,
+            -0.004300203479569069
+          ],
+          "CI97_5": [
+            -0.0338797254730504,
+            -0.002966908852949683
+          ],
+          "point": -0.012242857190048053,
+          "units": "fraction of control score"
+        }
+      },
+      "adaptive_vs_static": {
+        "absolute_gain": {
+          "CI95": [
+            -0.008402427449063075,
+            -0.00015694006802268815
+          ],
+          "CI97_5": [
+            -0.009114165544299932,
+            0.00026404116884603114
+          ],
+          "point": -0.0027534068257452082,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "static__interval_score80_log_return",
+        "control_score": 0.3265585955304069,
+        "relative_gain": {
+          "CI95": [
+            -0.026838406983507125,
+            -0.0005056325972237801
+          ],
+          "CI97_5": [
+            -0.029341271483738888,
+            0.0008578390738220253
+          ],
+          "point": -0.00843158582695714,
+          "units": "fraction of control score"
+        }
+      }
+    },
+    "21": {
+      "adaptive_vs_central": {
+        "absolute_gain": {
+          "CI95": [
+            -0.012773892351813199,
+            0.003987555376786287
+          ],
+          "CI97_5": [
+            -0.014003465744818155,
+            0.005111391355963091
+          ],
+          "point": -0.003982957041561208,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "central__interval_score80_log_return",
+        "control_score": 0.3253290453145909,
+        "relative_gain": {
+          "CI95": [
+            -0.040239065132100356,
+            0.012112072952577133
+          ],
+          "CI97_5": [
+            -0.04407981998224629,
+            0.015572289692480578
+          ],
+          "point": -0.012242857190048053,
+          "units": "fraction of control score"
+        }
+      },
+      "adaptive_vs_static": {
+        "absolute_gain": {
+          "CI95": [
+            -0.011657397389546133,
+            0.005430435824536481
+          ],
+          "CI97_5": [
+            -0.013096498061362274,
+            0.006541595946610097
+          ],
+          "point": -0.0027534068257452082,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "static__interval_score80_log_return",
+        "control_score": 0.3265585955304069,
+        "relative_gain": {
+          "CI95": [
+            -0.036776793073982336,
+            0.016160813496753038
+          ],
+          "CI97_5": [
+            -0.04070760221257416,
+            0.019642982389230696
+          ],
+          "point": -0.00843158582695714,
+          "units": "fraction of control score"
+        }
+      }
+    },
+    "63": {
+      "adaptive_vs_central": {
+        "absolute_gain": {
+          "CI95": [
+            -0.011907370232576379,
+            -0.00039733917653336293
+          ],
+          "CI97_5": [
+            -0.013007807843859137,
+            0.00037110876796350235
+          ],
+          "point": -0.003982957041561208,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "central__interval_score80_log_return",
+        "control_score": 0.3253290453145909,
+        "relative_gain": {
+          "CI95": [
+            -0.038583985199875874,
+            -0.0012116750900640263
+          ],
+          "CI97_5": [
+            -0.04226933189120516,
+            0.0011372533570203425
+          ],
+          "point": -0.012242857190048053,
+          "units": "fraction of control score"
+        }
+      },
+      "adaptive_vs_static": {
+        "absolute_gain": {
+          "CI95": [
+            -0.011042885591378053,
+            0.0010985145648571833
+          ],
+          "CI97_5": [
+            -0.012002309526934497,
+            0.0018888025760060276
+          ],
+          "point": -0.0027534068257452082,
+          "units": "log-return interval-score units"
+        },
+        "candidate": "adaptive__interval_score80_log_return",
+        "candidate_score": 0.3293120023561521,
+        "control": "static__interval_score80_log_return",
+        "control_score": 0.3265585955304069,
+        "relative_gain": {
+          "CI95": [
+            -0.035665615462748636,
+            0.003473619029393256
+          ],
+          "CI97_5": [
+            -0.039339806884813165,
+            0.005913916929856976
+          ],
+          "point": -0.00843158582695714,
+          "units": "fraction of control score"
+        }
+      }
+    }
+  },
+  "coverage_guarantee_claimed": false,
+  "distribution_CRPS_NLL_unchanged": true,
+  "feedback_role": "fit",
+  "folds": {
+    "annual_2024": {
+      "fold": "annual_2024",
+      "horizon": 20,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "9eb3186f48c6123277c34d5c64099aca55e5af3bfe9fc95edf6e357091c7ba2a",
+        "cdf_parameters_sha256_before": "9eb3186f48c6123277c34d5c64099aca55e5af3bfe9fc95edf6e357091c7ba2a",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 231,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.05,
+        "initial_alpha": 0.21566167379007747,
+        "initial_pending_queue": "empty",
+        "issue_events": 251,
+        "state_resets_per_fold": true
+      },
+      "roles": {
+        "fit": {
+          "adaptive": {
+            "coverage": 0.7756648127856864,
+            "interval_score80_log_return": 0.27849447886599593,
+            "width_log_return": 0.1844199077788149
+          },
+          "central": {
+            "coverage": 0.7625188052970064,
+            "interval_score80_log_return": 0.2716476406759824,
+            "width_log_return": 0.1748311711611557
+          },
+          "static": {
+            "coverage": 0.7443064295559828,
+            "interval_score80_log_return": 0.27275742773694966,
+            "width_log_return": 0.1686069276239222
+          }
+        },
+        "issuer_holdout": {
+          "adaptive": {
+            "coverage": 0.7624625187406298,
+            "interval_score80_log_return": 0.28738690967195635,
+            "width_log_return": 0.17941820711947748
+          },
+          "central": {
+            "coverage": 0.7469077961019489,
+            "interval_score80_log_return": 0.2828269762542542,
+            "width_log_return": 0.17041618890168983
+          },
+          "static": {
+            "coverage": 0.7300880809595202,
+            "interval_score80_log_return": 0.2843908785631201,
+            "width_log_return": 0.164354678463333
+          }
+        }
+      },
+      "static_level_fit": {
+        "calibration_roles": [
+          "fit"
+        ],
+        "dates": 106,
+        "level": 0.21566167379007747,
+        "quantile": "equal-date weighted left-continuous empirical 20th percentile",
+        "rows": 30224
+      },
+      "study": "annual delayed cross-issuer interval adaptation",
+      "units": "comparable-capital log return; proper nominal-80-percent interval score"
+    },
+    "annual_2025": {
+      "fold": "annual_2025",
+      "horizon": 20,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "eaa9085296c7f626ff1cd6876103d2efee09055c59b6d2e9394981eef5bf0743",
+        "cdf_parameters_sha256_before": "eaa9085296c7f626ff1cd6876103d2efee09055c59b6d2e9394981eef5bf0743",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 229,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.05,
+        "initial_alpha": 0.20072334343029774,
+        "initial_pending_queue": "empty",
+        "issue_events": 249,
+        "state_resets_per_fold": true
+      },
+      "roles": {
+        "fit": {
+          "adaptive": {
+            "coverage": 0.7972413155446497,
+            "interval_score80_log_return": 0.3282827011584436,
+            "width_log_return": 0.22437638818895606
+          },
+          "central": {
+            "coverage": 0.7774366273466496,
+            "interval_score80_log_return": 0.3203392105709102,
+            "width_log_return": 0.20328646909847028
+          },
+          "static": {
+            "coverage": 0.7766408793872959,
+            "interval_score80_log_return": 0.3203651203529086,
+            "width_log_return": 0.2029428947192828
+          }
+        },
+        "issuer_holdout": {
+          "adaptive": {
+            "coverage": 0.7932033457324632,
+            "interval_score80_log_return": 0.3342579115067565,
+            "width_log_return": 0.22842568357472773
+          },
+          "central": {
+            "coverage": 0.7728210053458544,
+            "interval_score80_log_return": 0.32580374522443784,
+            "width_log_return": 0.2078939746845911
+          },
+          "static": {
+            "coverage": 0.7721659857308372,
+            "interval_score80_log_return": 0.32583871492800476,
+            "width_log_return": 0.2075455398850708
+          }
+        }
+      },
+      "static_level_fit": {
+        "calibration_roles": [
+          "fit"
+        ],
+        "dates": 108,
+        "level": 0.20072334343029774,
+        "quantile": "equal-date weighted left-continuous empirical 20th percentile",
+        "rows": 31062
+      },
+      "study": "annual delayed cross-issuer interval adaptation",
+      "units": "comparable-capital log return; proper nominal-80-percent interval score"
+    },
+    "annual_2026": {
+      "fold": "annual_2026",
+      "horizon": 20,
+      "receipt": {
+        "availability_time_is_a_conservative_close_bound_not_a_half_day_close_claim": true,
+        "cdf_parameters_sha256_after": "bd6a63a3c67e9b6fcf74b0fa3017640475a29d56cca7b815231899953b8b9147",
+        "cdf_parameters_sha256_before": "bd6a63a3c67e9b6fcf74b0fa3017640475a29d56cca7b815231899953b8b9147",
+        "distribution_CRPS_NLL_unchanged_by_construction": true,
+        "feedback_events": 143,
+        "feedback_from_heldout_issuers": 0,
+        "feedback_timing": "20th subsequent archived exchange session; available by 16:00 ET, update 17:59:59 ET, issue 18:00 ET",
+        "gamma": 0.05,
+        "initial_alpha": 0.21772999907586166,
+        "initial_pending_queue": "empty",
+        "issue_events": 163,
+        "state_resets_per_fold": true
+      },
+      "roles": {
+        "fit": {
+          "adaptive": {
+            "coverage": 0.805838520330377,
+            "interval_score80_log_return": 0.37387557769575025,
+            "width_log_return": 0.2632168811804027
+          },
+          "central": {
+            "coverage": 0.752749937026873,
+            "interval_score80_log_return": 0.3774450836628124,
+            "width_log_return": 0.23168137853115997
+          },
+          "static": {
+            "coverage": 0.734813781834573,
+            "interval_score80_log_return": 0.3795152111674789,
+            "width_log_return": 0.2220584998304967
+          }
+        },
+        "issuer_holdout": {
+          "adaptive": {
+            "coverage": 0.793757467144564,
+            "interval_score80_log_return": 0.3889582690095853,
+            "width_log_return": 0.2676143519387247
+          },
+          "central": {
+            "coverage": 0.7373805256869773,
+            "interval_score80_log_return": 0.3930463997780169,
+            "width_log_return": 0.23591087108439052
+          },
+          "static": {
+            "coverage": 0.7197580645161291,
+            "interval_score80_log_return": 0.39564528216209444,
+            "width_log_return": 0.22613932250724864
+          }
+        }
+      },
+      "static_level_fit": {
+        "calibration_roles": [
+          "fit"
+        ],
+        "dates": 108,
+        "level": 0.21772999907586166,
+        "quantile": "equal-date weighted left-continuous empirical 20th percentile",
+        "rows": 31318
+      },
+      "study": "annual delayed cross-issuer interval adaptation",
+      "units": "comparable-capital log return; proper nominal-80-percent interval score"
+    }
+  },
+  "helpful_by_predeclared_point_rule": false,
+  "horizon": 20,
+  "interval_interpretation": "95 percent descriptive intervals; 97.5 percent intervals implement Bonferroni only for the two prespecified common-mean objective comparisons; other 97.5 percent intervals are extra descriptive summaries.",
+  "pooled_metrics": {
+    "adaptive": {
+      "coverage": 0.7815662526982011,
+      "interval_score80_log_return": 0.3293120023561521,
+      "width_log_return": 0.21897590421300742
+    },
+    "central": {
+      "coverage": 0.754478936673471,
+      "interval_score80_log_return": 0.3253290453145909,
+      "width_log_return": 0.200203523826403
+    },
+    "static": {
+      "coverage": 0.7436035854637357,
+      "interval_score80_log_return": 0.3265585955304069,
+      "width_log_return": 0.195428749204791
+    }
+  },
+  "scoring_role": "issuer_holdout",
+  "seed_treatment": "calendar uncertainty only",
+  "selected_gamma": 0.05,
+  "study": "annual delayed cross-issuer 20-session interval adaptation",
+  "units": "log-return interval widths and proper nominal-80-percent interval score"
+}

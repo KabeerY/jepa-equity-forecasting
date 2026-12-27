@@ -1,0 +1,86 @@
+{
+  "schema_version": "response_v2_market_pilot_v1",
+  "scope": "Separate retrospective early-period shared-market financial comparison; preserves the original later-period data gate",
+  "formation": "2013-11-15",
+  "warmup_start": "2013-05-01",
+  "end": "2018-03-27",
+  "fit_through": "2015-12-31",
+  "select": [
+    "2016-01-01",
+    "2016-06-30"
+  ],
+  "calibrate": [
+    "2016-07-01",
+    "2016-12-31"
+  ],
+  "score": [
+    "2017-01-01",
+    "2018-03-27"
+  ],
+  "factor_ids": [
+    "SPY",
+    "TLT",
+    "HYG",
+    "LQD"
+  ],
+  "factor_definition": "Daily split-neutral closing-price capital returns: SPY, TLT, HYG minus LQD. Ordinary distributions excluded; these are market proxies, not identified exogenous shocks",
+  "main_source_lag": 1,
+  "sensitivity_source_lag": 0,
+  "availability": "Assume every completed stock and ETF bar/action usable at 18:00 America/New_York one trading session later. Final-vintage retrospective cache, no historical publication proof. Zero-lag sensitivity assumes same-session 18:00",
+  "features": "Matched 126-session asset/market histories and masks, fit-issuer peer breadth/dispersion; all volume and VIX fields masked. Proxy OHLC fields except close excluded",
+  "horizons": [
+    1,
+    5,
+    20
+  ],
+  "target_support": "Common complete 21-session original-share capital paths, with actual source-arrival maturity and paired issue leads 0/1. Terminal returns at 1/5/20. No missing-leg reweighting",
+  "baselines": [
+    "NO_CHANGE",
+    "EWMA_HISTORY",
+    "RIDGE",
+    "FACTOR",
+    "DISCOUNTED_FACTOR",
+    "FACTOR_INDEPENDENT"
+  ],
+  "arms": [
+    "D0",
+    "A0",
+    "A1",
+    "A3"
+  ],
+  "seeds": [
+    61111,
+    61112,
+    61113,
+    61114,
+    61115
+  ],
+  "sensitivity_seeds": [
+    61111
+  ],
+  "steps": 2000,
+  "warmup_steps": 200,
+  "batch_dates": 8,
+  "training_draws": 32,
+  "evaluation_draws": 512,
+  "optimizer": {
+    "kind": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0
+  },
+  "objective": "Existing matched paired-lead loss: individual fair CRPS + .25 fixed joint-query CRPS + .50 training-only conditional future-factor CRPS for every arm; A1/A3 add the fixed/EMA anchored response objective with once-only .25 shared-gradient calibration on eight fit batches after 200 updates",
+  "factor_law": "Fit-defined EWMA-standardized contiguous 21-session moving blocks from each admitted prefix, 252-session maximum; zero block-position mean. Frozen latest-admitted variance within forecast. G starts at nominal issue; lead-one discards its first step. No actual future factors at inference",
+  "joint_queries": "Unchanged hash-even training spreads and full-name basket; hash-odd validation spreads and four seeded three-name baskets. Fixed gross-one legs, common support",
+  "selection": "2016 H1 lead-zero fit-issuer date-weighted normalized marginal CRPS averaged over horizons and seeds; delivery seed fixed 61111. Joint and directional evidence reported separately",
+  "inference": "Seeds averaged before 10000 paired circular calendar-block resamples; block60 primary,20/120 sensitivity, full calendar with explicit unsupported gaps",
+  "promotion": "At least 1 percent lower primary F with block60 interval excluding zero; point MAE within 1.01 of reference and raw 80 percent coverage within five percentage points. No JEPA-specific credit without same-model A0/A1 comparison and head-repair controls if a surviving gain warrants attribution",
+  "reserved_years": [
+    2021
+  ],
+  "free_sources_only": true,
+  "contact_anyone": false,
+  "paid_compute": false,
+  "full_study_contract_changed": false,
+  "stock_history_only_jepa": "closed; previous checkpoints and negative results retained"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "experiment_name": "worldline_expected_observed_v1",
+  "data": {
+    "feature_store": "data/processed/feature_store/worldline_layer2_v1_2026-08-27",
+    "lookback_sessions": 60,
+    "forecast_horizons": 6,
+    "train_end": "2021-12-31",
+    "validation_start": "2022-01-01",
+    "validation_end": "2023-12-31",
+    "test_start": "2024-01-01",
+    "test_locked": true
+  },
+  "module3": {
+    "latent_dim": 64,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.10,
+    "relation_names": [
+      "sector",
+      "correlation_positive",
+      "correlation_negative",
+      "etf_exposure",
+      "learned_topk"
+    ],
+    "prototype_training_relations": [
+      "correlation_positive",
+      "correlation_negative"
+    ],
+    "correlation_lookback": 60,
+    "correlation_min_history": 40,
+    "correlation_topk": 16,
+    "learned_topk": 8,
+    "object_mask_minimum": 0.30,
+    "object_mask_maximum": 0.50,
+    "require_point_in_time_relations": true
+  },
+  "module4": {
+    "selected_backbone": "gru_baseline",
+    "candidate_backbones": ["linear", "gru", "tcn", "transformer", "mamba3_siso"],
+    "latent_dim": 64,
+    "layers": 2,
+    "slow_stride": 5,
+    "dropout": 0.10,
+    "distribution": "diagonal_gaussian",
+    "cosine_loss_weight": 0.10,
+    "mamba3_enabled": false
+  },
+  "module5": {
+    "ema_decay": 0.996,
+    "vix_conditioned_ema": false,
+    "stop_gradient": true
+  },
+  "module6": {
+    "covariance": "shrinkage",
+    "shrinkage": 0.10,
+    "jitter": 0.00001,
+    "persistence_half_lives": [20, 40, 60],
+    "controls": ["euclidean", "diagonal_mahalanobis", "empirical_rank", "cusum"],
+    "fit_on_cross_fitted_residuals_only": true
+  },
+  "training": {
+    "seed": 3701,
+    "device": "auto",
+    "epochs": 40,
+    "max_steps": null,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "evaluate_every_steps": 25,
+    "checkpoint_every_steps": 25,
+    "encoder_mode": "frozen",
+    "output_dir": "artifacts/models/m3-m6"
+  }
+}

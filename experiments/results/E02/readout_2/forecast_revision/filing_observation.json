@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-09-26",
+  "status": "single_source_manual_observation_not_training_dataset",
+  "issuer": "PepsiCo, Inc.",
+  "cik": "0000077476",
+  "accession": "0000077476-26-000007",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/0000077476-26-000007-index.htm",
+  "report_period_end": "2025-12-27",
+  "index_filing_date": "2026-02-03",
+  "index_acceptance_time_as_displayed": "2026-02-02 18:07:04",
+  "first_dissemination_time_verified": false,
+  "reported_observations": {
+    "variable_rate_share_after_swaps_percent": 11,
+    "rate_increase_percentage_points": 1,
+    "net_interest_expense_change_usd_million": -36,
+    "measurement": "Company-reported sensitivity using year-end investment and variable-debt balances."
+  },
+  "scope": "Interest-expense sensitivity, not equity-return prediction, causal response or complete economic exposure.",
+  "followup": "Preserve original source spans and availability before using this example in any dated experiment."
+}

@@ -1,0 +1,23 @@
+{
+  "checked_date": "2026-09-26",
+  "json_files_parsed": 5,
+  "local_link_documents_checked": 5,
+  "missing_local_links": [],
+  "source_files_hash_verified": 4,
+  "static_wrapper_examples_checked": 7,
+  "primary_source_entries": 31,
+  "model_execution": false,
+  "financial_performance_estimates_added": 0,
+  "files": {
+    "docs/research_examples/2026-09-26/model_search/candidate_matrix.json": "c56233187e4411d155f9d171dd1184a4af1f08c5cb4141d12121f8d22d3244f7",
+    "docs/research_examples/2026-09-26/model_search/cross_field_extensions.json": "06a19b3fc865f1350d25a137ec3931489a9f460f7f4c36dca353926fb8f5ee15",
+    "docs/research_examples/2026-09-26/model_search/experiment_protocol.json": "b0ff9b0d26e71e7c956a7542b846f19ecfef8f4cc5184bf9bc6679af078efa53",
+    "docs/research_examples/2026-09-26/model_search/reading_record.json": "e7865034ddba83c59f16aaa7dbd64f60741f76d489d367d985c7e9b778762a8d",
+    "docs/research_examples/2026-09-26/model_search/timesfm3_source_audit.json": "dbec7f5ae2ae8c8fb691c4ebbb13567fe4383664d5b0db180e90a31a2aa8182f",
+    "README.md": "9752dd0b577fff76d7c73c25795b79ec07420db3179ceefca3a3f63096b580b5",
+    "docs/RESEARCH_FRONTIER.md": "8d2e537231c7c508cac2aa874da34990959634908216a50f02846e5c8c31aada",
+    "docs/DECISION_LOG.md": "37823220a7f71788402be60e81064985d6a852b82896454de8f8e2aac2d38b70",
+    "docs/M1_M2_M4_MODEL_SEARCH_2026-09-26.md": "1d7dd2ca6bae6f2e8f4df8786e1f95a4fa4e29ceeba467881c5f83ab25b0e9e0",
+    "docs/research_examples/2026-09-26/model_search/README.md": "56b17b276a08942d40596e9a8e055f08be519b8f8e4cfb8b63482d7ee4a0777a"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "coordinate_roundtrip": true,
+  "no_future_outcome_at_inference": true,
+  "student_log_score_matches_scipy": true,
+  "ema_update_and_stop_gradient": true,
+  "bayes_degrees_of_freedom": 40,
+  "raw_moment_alias_excess_mse": 0.125,
+  "cubic_linear_projection_slope_by_news_sd": {
+    "1": 3,
+    "2": 12
+  }
+}

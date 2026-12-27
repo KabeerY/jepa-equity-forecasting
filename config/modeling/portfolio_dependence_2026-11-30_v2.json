@@ -1,0 +1,99 @@
+{
+  "version": "portfolio_dependence_2026-11-30_v2",
+  "source": "artifacts/research/worldline_final_corrected_2026-11-17_v2/source_primary_vix3m_v2",
+  "parent": "artifacts/research/worldline_final_source_2026-11-16_v1/manifest.json",
+  "brief": "docs/proposals/2026-11-30-portfolio-dependence/SOL_EXPERIMENT_BRIEF.md",
+  "output": "artifacts/research/portfolio_dependence_2026-11-30_v2",
+  "samples": 1024,
+  "marginal_window": 252,
+  "dependence_window": 504,
+  "ewma_decay": 0.94,
+  "ewma_initial_sigma": 0.02,
+  "vol_floor": 0.0001,
+  "min_usable_fraction": 0.9,
+  "common_row_fraction": 0.9,
+  "factor_min_sessions": 126,
+  "exposure_min_sessions": 60,
+  "donor_min_sessions": 30,
+  "factors": 4,
+  "diagonal_shrinkage": 0.25,
+  "student_df": 6,
+  "candidate_spreads": 128,
+  "candidate_baskets": 32,
+  "shared_spreads": 8,
+  "additional_spreads": 8,
+  "training_baskets": 8,
+  "exam_spreads": 32,
+  "exam_baskets": 16,
+  "exam_pairs": 32,
+  "seeds": [
+    3011,
+    3012,
+    3013
+  ],
+  "namespaces": {
+    "train": 1001,
+    "validation": 2001,
+    "diagnostic": 2002,
+    "audit": 3001,
+    "panel": 4001,
+    "permutation": 5001
+  },
+  "ridge_penalty": 0.01,
+  "hidden": 16,
+  "epochs": 25,
+  "batch_dates": 32,
+  "learning_rate": 0.001,
+  "ranker_burnin": [
+    2011,
+    2012
+  ],
+  "fit": [
+    "2013-01-01",
+    "2018-12-31"
+  ],
+  "validation": [
+    "2019-01-01",
+    "2019-12-31"
+  ],
+  "diagnostic": [
+    "2020-01-01",
+    "2020-12-31"
+  ],
+  "audit": [
+    "2023-01-03",
+    "2026-08-26"
+  ],
+  "audit_final_maturity": "2026-08-27",
+  "bootstrap_replicates": 5000,
+  "bootstrap_blocks": [
+    21,
+    63,
+    126
+  ],
+  "replicate_if": {
+    "classical_gain_pct_min": 1.0,
+    "classical_63_ci_lower_strictly_above": 0.0,
+    "ordinary_gain_pct_strictly_above": 0.0
+  },
+  "compute": {
+    "device": "cpu",
+    "blas_threads": 1,
+    "date_workers": 1
+  },
+  "implementation_choices": {
+    "ewma": "Initialize each continuous segment at 2%; a missing return leaves variance unchanged. Standardize each realized return by preceding variance; update after observing it. Floor sigma at 1bp.",
+    "eligibility": "Require a full 252-session same-segment history and at least ceil(0.90*252) safe usable one-session returns; positive issue close. No future outcome requirement.",
+    "factor_missingness": "A common factor day has >=90% observed standardized returns among issue-eligible fit names. Center each column on its own observed past, impute missing centered values by zero, estimate four covariance PCs on common days. Per-name OLS uses observed overlapping days only. Record imputation and support.",
+    "exposures": "OLS with intercept on four common factor scores; residual variance plus factor covariance, shrink 25% to diagonal then normalize. Insufficient name history uses its past variance as diagonal residual risk.",
+    "market_beta": "OLS on trailing up-to-252 daily log returns versus as-of fit-roster equal-weight simple return; >=60 overlaps, otherwise beta=0 and record fallback.",
+    "correlations": "Trailing 63 sessions, pairwise-complete standardized returns with >=30 overlaps; otherwise zero off-diagonal, unit diagonal.",
+    "query_pairing": "Sample eight distinct eligible names uniformly, sort by trailing beta, pair adjacent names, choose one long and one short per pair; include its opposite orientation. Neither exact beta neutrality nor tradability is assumed.",
+    "ranker_features": "Four market features; signed mean-long minus mean-short issue vol, signed beta, mean long-long, short-short and long-short 63-day correlations, P1/P0 and P2/P0 projected sigma ratios; all seven traits interacted with each market feature (39 inputs). Annual past-only standardized ridge, unpenalized intercept.",
+    "quantiles": "Midpoint stock grids and reference thresholds use numpy linear sample quantiles; mixture own quantiles use left inverse discrete CDF.",
+    "gate_fit": "Float64 CPU Adam, batch32 dates, independently paired initialization and date orders. Min validation spread score chooses checkpoint. Classical constant solved on simplex; linear gates use paired fixed initialization seed3011.",
+    "bootstrap": "Moving noncircular consecutive exchange-session blocks; preserve NaN date masks. Resample entire paired-seed labels once per replicate along with common calendar blocks. Classical has no seed variation.",
+    "negative_control": "Within-date permuted predicted candidate rankings, same shared8+selected8 spread budget; three paired seeds, fit/validation only.",
+    "portable_state": "Require all 20 completed fit-roster market/breadth/dispersion values to be available; skip early warm-up issues before feature construction."
+  }
+}

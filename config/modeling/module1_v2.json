@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "experiment_name": "worldline_m1_stock_state_v2_value_anchored",
+  "module": "m1",
+  "data": {
+    "feature_store": "data/processed/feature_store/worldline_layer2_v1_2026-08-27",
+    "train_split": "train",
+    "train_start": "2010-01-01",
+    "train_end": "2021-12-31",
+    "validation_split": "validation",
+    "validation_start": "2022-01-01",
+    "validation_end": "2023-12-31"
+  },
+  "model": {
+    "token_dim": 64,
+    "latent_dim": 64,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.10,
+    "ema_decay": 0.996
+  },
+  "objective": {
+    "kind": "value_anchored_v2",
+    "token_weight": 1.0,
+    "value_weight": 1.0,
+    "value_target": "cross_sectional_residual"
+  },
+  "masking": {
+    "random_min": 0.15,
+    "random_max": 0.30,
+    "recipes": ["random", "lineage", "family", "cross_family", "slow_state"]
+  },
+  "regularization": {
+    "kind": "residual_redundancy",
+    "projection_dim": 64,
+    "num_slices": 128,
+    "weight": 1.0,
+    "view_weight": 1.0,
+    "variance_target": 0.25,
+    "covariance_weight": 0.02,
+    "shape_weight": 1.0,
+    "center_weight": 0.01,
+    "rdm_p": 1.0,
+    "rdm_location": 0.0
+  },
+  "screening": {
+    "candidates": ["none", "redundancy", "residual_redundancy", "residual_visreg"],
+    "candidate_weights": {
+      "none": 0.0,
+      "redundancy": 1.0,
+      "residual_redundancy": 1.0,
+      "residual_visreg": 5.0
+    },
+    "max_steps": 750,
+    "fit_end": "2018-12-31",
+    "diagnostic_start": "2019-01-01",
+    "diagnostic_end": "2021-12-31",
+    "probe_train_end": "2020-12-31"
+  },
+  "selection": {
+    "minimum_effective_rank": 8.0,
+    "maximum_mean_absolute_correlation": 0.60,
+    "minimum_residual_effective_rank": 6.0,
+    "minimum_within_date_variance_share": 0.10
+  },
+  "probes": {
+    "enabled": true,
+    "horizon_sessions": 5,
+    "train_end": "2022-12-31",
+    "future_selection_weight": 0.005,
+    "current_state_selection_weight": 0.02
+  },
+  "training": {
+    "seed": 1701,
+    "device": "auto",
+    "batching": "date_grouped",
+    "dates_per_batch": 2,
+    "batch_size": 1000,
+    "workers": 0,
+    "epochs": 4,
+    "max_steps": null,
+    "samples_per_epoch": 1393715,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0,
+    "mixed_precision": true,
+    "amp_init_scale": 4096.0,
+    "amp_growth_interval": 4000,
+    "maximum_consecutive_amp_overflows": 8,
+    "maximum_total_amp_overflows": 64,
+    "log_every_steps": 25,
+    "evaluate_every_steps": 500,
+    "checkpoint_every_steps": 250,
+    "validation_batches": 20,
+    "collapse_grace_steps": 1500,
+    "collapse_patience_evaluations": 2,
+    "output_dir": "artifacts/models/m1_v2"
+  }
+}

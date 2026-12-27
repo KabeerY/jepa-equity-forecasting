@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-03T07:30:11.364059+00:00",
+  "protocol_sha256": "8bd416dd683b54c968b14ce0585b23db88f90e470f36c698520cf42ff760e37b",
+  "source_sha256": "dc413fa7caa0b0eb58c3c4fa85d64a4baa8ba744137ea6b342532b093222ba78",
+  "python": "3.12.13",
+  "torch": "2.11.0",
+  "numpy": "2.0.0",
+  "device": "cpu",
+  "smoke_only": true,
+  "scientific_status": "synthetic diagnostic; no financial training or test scoring",
+  "completed_at_utc": "2026-10-03T07:30:11.448292+00:00",
+  "elapsed_seconds": 0.08424425000021074,
+  "parent_fits": 6,
+  "head_repair_fits": 6,
+  "score_rows": 75,
+  "checkpoints": {
+    "20261012_4_moments_direct.pt": "8e4234ef06eb502090e68bbed0cab460b25e9b84edb3ddd0934fe3680dc27f4d",
+    "20261012_4_operator_fixed_response.pt": "564a4d03ef624615e4d7317ee4bd6370a0358a7acdabed512523a6c7c5c37ca8",
+    "20261012_4_operator_ema.pt": "d1213c7ea755d5e9de1ae4d54ebfda3a93fc328ad946ef6dd903c53ff5d86037",
+    "20261012_4_moments_ema.pt": "fa45b44b7af5e2ca88415a4913c17099c06c9f779c3e1a37a7ba2eb08e767f55",
+    "20261012_4_moments_fixed_response.pt": "72fd0041ae2523a0344badb38dab682d3283c0e2bc4a866ef8db5c1c72979391",
+    "20261012_4_operator_direct.pt": "8a2af9db2a1c69c2898c25b9e715384d58e5a1f622eef78a2a1177e9ccdad868"
+  }
+}

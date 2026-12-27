@@ -1,0 +1,16 @@
+# Observed working versions on macOS arm64 / Python 3.12, 2026-09-29.
+# This pins the baseline stack, not a fully locked transitive or CUDA environment.
+numpy==2.0.0
+pandas==2.3.3
+scipy==1.16.1
+scikit-learn==1.8.0
+pyarrow==19.0.0
+torch==2.11.0
+exchange-calendars==4.13.2
+joblib==1.5.3
+threadpoolctl==3.5.0
+pyluach==2.3.0
+korean-lunar-calendar==0.4.0
+toolz==1.1.0
+tzdata==2025.2
+pytest==8.4.2

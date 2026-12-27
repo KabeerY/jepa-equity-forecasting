@@ -1,0 +1,150 @@
+{
+  "checked_date": "2026-11-30",
+  "sources": {
+    "artifacts/research/worldline_final_2026-11-16_v1/data/fit/metadata.json": "c6643db70044eeb4773cdbb96baeffd367391d5a9cf167fab0ec822c28cce71e",
+    "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2024/data/fit/metadata.json": "18e5bd7de1609790acc2cb61f2a200efff72185e9a776ae27b725679d2aff488",
+    "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2025/data/fit/metadata.json": "1717495ba567666950995f6e23a66e66680ecdc64c2a8555e78db64a74ba22ef",
+    "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2026/data/fit/metadata.json": "f96b300bc8481619294f532a9f5403745d8ad9d6b9f7af5d6dc1d7c953cf8503",
+    "artifacts/research/worldline_final_source_2026-11-16_v1/manifest.json": "21c68a32347e9c2d08ddf55c43f649f1fa8b5715069349378443d8185ea8ba69",
+    "artifacts/research/worldline_final_build_2026-11-17_v1/bundles/annual_2024_market_jepa/model.pt": "150ef39be11ca6d5f73dc99238e896768aa5884769d0bc14b8e9071a91664e75",
+    "artifacts/research/worldline_final_build_2026-11-17_v1/bundles/annual_2024_pca_ridge/reference.npz": "7d5695628f8e807bb81f30d0f8ed600e0ac6ea0626919da490d8b5e82cda4cb6",
+    "config/modeling/worldline_final_2026-11-16_v1.json": "27a9d650de7d75c51f6cf77a6960e45d6efdd96ffdef2bda3d28a3780353ba68",
+    "code/research/worldline_final/model.py": "5151e0ae070dc755355f98a3704c196f41dcd42a09eebec75db6caf43af2a010",
+    "code/research/worldline_final/data.py": "6b5d361200ed8385eb372427768c414d0c8ee05fedd043d60279f630c33430f9",
+    "code/research/worldline_final/features.py": "17c6107ea4704df072647bdf54d2b7c8f25cc3a2367a3945b5e0daecabd70895",
+    "code/research/worldline_final/training.py": "ad405ffcbd33e607598e862b4f9a2b7fb0ce54fb03fe07ce5abeb786861402f9",
+    "code/research/worldline_final_build/refit.py": "99d0ddb8bf030d50324a48cb7a776f4642e7f77a6915c5c5b6498059d3fcec45"
+  },
+  "numbers": {
+    "MatchedFitRows": {
+      "value": 531853,
+      "printed": "531,853",
+      "source": "artifacts/research/worldline_final_2026-11-16_v1/data/fit/metadata.json",
+      "key": "support/fit/rows"
+    },
+    "MatchedFitIssuers": {
+      "value": 278,
+      "printed": "278",
+      "source": "artifacts/research/worldline_final_2026-11-16_v1/data/fit/metadata.json",
+      "key": "support/fit/issuers"
+    },
+    "AnnualFitRowsA": {
+      "value": 708247,
+      "printed": "708,247",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2024/data/fit/metadata.json",
+      "key": "support/fit/rows"
+    },
+    "AnnualFitIssuersA": {
+      "value": 285,
+      "printed": "285",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2024/data/fit/metadata.json",
+      "key": "support/fit/issuers"
+    },
+    "AnnualFitRowsB": {
+      "value": 779716,
+      "printed": "779,716",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2025/data/fit/metadata.json",
+      "key": "support/fit/rows"
+    },
+    "AnnualFitIssuersB": {
+      "value": 287,
+      "printed": "287",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2025/data/fit/metadata.json",
+      "key": "support/fit/issuers"
+    },
+    "AnnualFitRowsC": {
+      "value": 851848,
+      "printed": "851,848",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2026/data/fit/metadata.json",
+      "key": "support/fit/rows"
+    },
+    "AnnualFitIssuersC": {
+      "value": 290,
+      "printed": "290",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/folds/annual_2026/data/fit/metadata.json",
+      "key": "support/fit/issuers"
+    },
+    "HistoricalParameters": {
+      "value": 441472,
+      "printed": "441,472",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/bundles/annual_2024_market_jepa/model.pt",
+      "key": "state_dict/numel/encoder"
+    },
+    "PredictorParameters": {
+      "value": 706966,
+      "printed": "706,966",
+      "source": "artifacts/research/worldline_final_build_2026-11-17_v1/bundles/annual_2024_market_jepa/model.pt",
+      "key": "state_dict/numel/all"
+    }
+  },
+  "admitted_fields": {
+    "stock_fields": [
+      "capital_return_1",
+      "capital_std_20",
+      "quote_high_low_range",
+      "capital_drawdown_60",
+      "equity_loading_252",
+      "duration_loading_252",
+      "credit_loading_252",
+      "residual_std_252",
+      "log_relative_volume_20",
+      "log_dollar_volume",
+      "log_impact_20",
+      "opening_gap"
+    ],
+    "context_fields": [
+      "equity",
+      "duration",
+      "credit",
+      "equity_std_20",
+      "duration_std_20",
+      "credit_std_20",
+      "log_vix",
+      "log_vix3m_over_vix"
+    ],
+    "fact_fields": [
+      "cash_assets",
+      "complete_debt_assets",
+      "operating_margin",
+      "revenue_change",
+      "operating_cash_flow_annual_assets",
+      "operating_cash_flow_quarter_assets",
+      "capex_annual_assets",
+      "capex_quarter_assets"
+    ]
+  },
+  "model_spec": {
+    "history": 252,
+    "width": 128,
+    "blocks": 2,
+    "attention_heads": 4,
+    "patch": 6,
+    "stock_width": 13,
+    "context_width": 40,
+    "fact_width": 12,
+    "prior_width": 13,
+    "backbone": "attention"
+  },
+  "PCA": {
+    "rank": 32,
+    "penalty": 1.0
+  },
+  "config": {
+    "history": 252,
+    "width": 128,
+    "blocks": 2,
+    "attention_heads": 4,
+    "patch": 6,
+    "ema_decay": 0.995,
+    "auxiliary_gradient_target": 0.1,
+    "gradient_calibration_batches": 100
+  },
+  "verified_implementation_facts": {
+    "marginal_NLL_averaged_across_horizons": true,
+    "teacher_future_packet_excludes_market_context": true,
+    "future_market_summary_enters_latent_loss_only": true,
+    "masked_placeholders_zeroed_computationally": true,
+    "PCA_uses_fixed_summaries_of_admitted_history_not_full_raw_sequence": true,
+    "no_parameter_update_during_attribution": true
+  }
+}

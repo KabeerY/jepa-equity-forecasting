@@ -1,0 +1,14 @@
+{
+  "status": "frozen_before_second_simulation_after_density_ratio_failure",
+  "seed": 151116,
+  "replications": 500,
+  "packet_lengths_per_period": [20, 60, 126],
+  "null_worlds": ["stable", "volatility_shift", "correlation_shift"],
+  "alternative": "sector coefficient increases .8 while correlation increases to .7",
+  "methods": ["raw_response_moments", "orthogonal_oracle_propensity", "orthogonal_estimated_propensity", "orthogonal_oracle_outcome"],
+  "construction": "Balanced old/new windows; period propensity is estimated from quadratic drivers by ridge-logistic, outcome nuisance by quadratic least squares. Both use two-fold cross-fitting. Witness=(period-propensity)*(response-outcome_nuisance)*bounded_query(driver).",
+  "queries": "[1,tanh(f),tanh(s),tanh(f)*tanh(s),tanh(f)^2,tanh(s)^2]",
+  "threshold": "max absolute studentized moment greater than normal.ppf(1-.05/(2*6)); unadjusted for monitoring, nominal .05 Bonferroni asymptotic reference, not claimed exact finite-sample calibration",
+  "report": "Every null rejection rate and alternative detection proportion; no model selection; no sequential guarantee; no neural fits or financial data",
+  "motivation": "Bounded propensity residual avoids inverse-density explosion. WGCM is established prior art, not claimed as our invention."
+}

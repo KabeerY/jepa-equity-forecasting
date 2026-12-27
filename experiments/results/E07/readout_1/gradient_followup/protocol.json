@@ -1,0 +1,22 @@
+{
+  "status": "exploratory continuation after inspecting parent results and target diagnostics",
+  "reason": "Endpoint weighted auxiliary encoder gradients were much smaller than forecast gradients, especially for GRU EMA; equal raw MSE weights do not imply equal learning influence across target scales.",
+  "rule": "Same 1600 steps. First 400: encoder learns proper loss and common variance floor; auxiliary predictor learns detached state with weight .1. Before step 401, measure median auxiliary/proper encoder gradient norm on eight training-only batches. Fix lambda=clip(.25/ratio,.001,100) thereafter. No evaluation-based selection or later weight adaptation.",
+  "arms": [
+    "gru_ema",
+    "gru_fixed",
+    "attention_ema",
+    "attention_fixed"
+  ],
+  "seeds": [
+    20261041,
+    20261042,
+    20261043,
+    20261044,
+    20261045
+  ],
+  "controls": "Both learned EMA and fixed observable response targets, each on GRU and causal attention. Parent direct arms remain matched information/step baselines. All heads receive the same 600-step repair. Different auxiliary warmup/update schedule and extra gradient-calibration compute are explicit changes; no direct reproduction of a published balancing algorithm is claimed.",
+  "scope": "Same inspected synthetic test worlds; exploratory evidence only. No new financial result and no guarantee that chosen ratios persist through training.",
+  "source_sha256": "3b11f56593f86be3f971d8ba3af68cb93b57b009ad5dde3ca76583ca21404979",
+  "parent_protocol_sha256": "9c2299e4494010d9559496691e13260f9afda7c9a4c2ea16f6ea90dfdde3b6ab"
+}

@@ -1,0 +1,10 @@
+{
+  "evidence_type": "exact_constructed_same_claim_example",
+  "assumptions": "One random payoff R has variance 1; all tickets reference exactly the same claim, with the same terms and no funding, transaction, counterparty, settlement or margin differences.",
+  "one_position_variance": 1.0,
+  "two_half_tickets_correct_variance": 1.0,
+  "two_half_tickets_if_incorrectly_independent_variance": 0.5,
+  "net_long_short_correct_variance": 0.0,
+  "net_long_short_if_incorrectly_independent_variance": 2.0,
+  "interpretation": "A different bookkeeping description must not create diversification or risk; this tests claim identity and aggregation, not market predictability or a new theorem."
+}

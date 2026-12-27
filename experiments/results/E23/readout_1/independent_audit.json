@@ -1,0 +1,252 @@
+{
+  "archive": {
+    "completion_binds_manifest": true,
+    "manifest_sha256": "83c6171ce70c21e7fa55931db8ebd3586de4c0bf2aaf2e1ba634562993224894",
+    "mismatches": [],
+    "verified_files": 4882
+  },
+  "m6_oracle": {
+    "neural_updates": 0,
+    "old_selected_thresholds": {
+      "BOCPD": 0.99,
+      "DISCOUNTED_LINEAR": 0.9,
+      "ROLLING_LINEAR": 0.99
+    },
+    "pure_first_slope_oracle_score_ceiling": 0.847457627118644,
+    "queries": 59,
+    "query_bank_sha256": "5b7c5d4b44d2d23b43594b3568496fd894b9ab8ce79b7076a26f04a0a885c7ee",
+    "records": {
+      "common_slope": {
+        "construct_global_effect_detected": false,
+        "construct_global_rms_lower": 0.0,
+        "global_rms": 3.8578431667700083e-19,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.0,
+        "queries_below_pointwise_effect": 59,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 59
+      },
+      "intercept": {
+        "construct_global_effect_detected": true,
+        "construct_global_rms_lower": 0.004499685458585689,
+        "global_rms": 0.0045000000000000005,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": true,
+        "old_response_score": 1.0,
+        "queries_below_pointwise_effect": 0,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 0
+      },
+      "issuer_slope": {
+        "construct_global_effect_detected": true,
+        "construct_global_rms_lower": 0.003863820900244589,
+        "global_rms": 0.003864168647047875,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.6610169491525424,
+        "queries_below_pointwise_effect": 20,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 9
+      },
+      "issuer_slope_100_times": {
+        "construct_global_effect_detected": true,
+        "construct_global_rms_lower": 0.38641651695162177,
+        "global_rms": 0.3864168647047876,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.847457627118644,
+        "queries_below_pointwise_effect": 9,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 9
+      },
+      "issuer_slope_negative": {
+        "construct_global_effect_detected": true,
+        "construct_global_rms_lower": 0.003863820900244589,
+        "global_rms": 0.003864168647047875,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.6610169491525424,
+        "queries_below_pointwise_effect": 20,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 9
+      },
+      "sector_slope": {
+        "construct_global_effect_detected": true,
+        "construct_global_rms_lower": 0.0027597727179448353,
+        "global_rms": 0.0027601204621770536,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.5932203389830508,
+        "queries_below_pointwise_effect": 24,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 9
+      },
+      "stable": {
+        "construct_global_effect_detected": false,
+        "construct_global_rms_lower": 0.0,
+        "global_rms": 0.0,
+        "minimum_rms": 0.0012000000000000001,
+        "old_alert_at_099": false,
+        "old_response_score": 0.0,
+        "queries_below_pointwise_effect": 59,
+        "support_fraction": 1.0,
+        "zero_effect_queries": 59
+      }
+    },
+    "replacement_financial_power_measured": false,
+    "scope": "analytic known-coefficient diagnostic, not a qualified replacement monitor"
+  },
+  "primary_vix3m": {
+    "all_within_existing_one_percent_rule": true,
+    "first_overlap": "2010-01-04",
+    "historical_overlap": 3903,
+    "independent_raw_reserve_read": false,
+    "last_overlap": "2026-07-17",
+    "last_primary_date": "2026-11-16",
+    "last_primary_value": 23.02,
+    "maximum_relative_difference": 0.004778916930110122,
+    "newer_primary_rows": 56,
+    "old_snapshot_end": "2026-08-27",
+    "production_data_changed": false,
+    "source": "saved official CBOE VIX3M history, not newly fetched",
+    "source_sha256": "bdf570f6f1ec23f68055f3fb6c0c9a479062693cf37136e8f599174fcdc5308c"
+  },
+  "runtime": {
+    "HTTP_clock_model_scenario_checks": true,
+    "M6_full_suite_rerun": false,
+    "clocks": [
+      {
+        "all_issuers_fit": false,
+        "fold": "annual_2024",
+        "mature_labels_checked": 4124910,
+        "normalizer_fit_issuers": 292,
+        "reserved_session_or_history_crossing": false
+      },
+      {
+        "all_issuers_fit": false,
+        "fold": "annual_2025",
+        "mature_labels_checked": 4496431,
+        "normalizer_fit_issuers": 292,
+        "reserved_session_or_history_crossing": false
+      },
+      {
+        "all_issuers_fit": false,
+        "fold": "annual_2026",
+        "mature_labels_checked": 4740727,
+        "normalizer_fit_issuers": 292,
+        "reserved_session_or_history_crossing": false
+      },
+      {
+        "all_issuers_fit": true,
+        "fold": "serving",
+        "mature_labels_checked": 4818510,
+        "normalizer_fit_issuers": 500,
+        "reserved_session_or_history_crossing": false
+      }
+    ],
+    "eligible": {
+      "MARKET_JEPA": {
+        "supported": 488,
+        "unsupported": {
+          "APH": "missing_known_comparable_close",
+          "BF-B": "missing_known_comparable_close",
+          "BRK-B": "missing_known_comparable_close",
+          "CSCO": "missing_known_comparable_close",
+          "CTVA": "missing_known_comparable_close",
+          "FDXF": "insufficient_observed_return_history",
+          "HONA": "insufficient_observed_return_history",
+          "KVUE": "missing_known_comparable_close",
+          "MET": "missing_known_comparable_close",
+          "MNST": "missing_known_comparable_close",
+          "PSKY": "missing_known_comparable_close",
+          "SNDK": "missing_known_comparable_close",
+          "UBER": "missing_known_comparable_close",
+          "WBD": "missing_known_comparable_close",
+          "XYZ": "missing_known_comparable_close"
+        }
+      },
+      "PCA_RIDGE": {
+        "supported": 488,
+        "unsupported": {
+          "APH": "missing_known_comparable_close",
+          "BF-B": "missing_known_comparable_close",
+          "BRK-B": "missing_known_comparable_close",
+          "CSCO": "missing_known_comparable_close",
+          "CTVA": "missing_known_comparable_close",
+          "FDXF": "insufficient_observed_return_history",
+          "HONA": "insufficient_observed_return_history",
+          "KVUE": "missing_known_comparable_close",
+          "MET": "missing_known_comparable_close",
+          "MNST": "missing_known_comparable_close",
+          "PSKY": "missing_known_comparable_close",
+          "SNDK": "missing_known_comparable_close",
+          "UBER": "missing_known_comparable_close",
+          "WBD": "missing_known_comparable_close",
+          "XYZ": "missing_known_comparable_close"
+        }
+      }
+    },
+    "input_and_calibration_guards": {
+      "MARKET_JEPA": {
+        "future_calibrator_not_used_for_may_issue": true,
+        "input_only_replay_under_future_index_denial": true
+      },
+      "PCA_RIDGE": {
+        "future_calibrator_not_used_for_may_issue": true,
+        "input_only_replay_under_future_index_denial": true
+      }
+    },
+    "isolated_CLI": true,
+    "model_parameter_replays": [
+      {
+        "max_absolute_parameter_difference": 1.1920928955078125e-07,
+        "model_id": "annual_2024_market_jepa_4e3c3aa680a0",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 2.0489096641540527e-08,
+        "model_id": "annual_2024_pca_ridge_bc7aa207036b",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 7.450580596923828e-08,
+        "model_id": "annual_2025_market_jepa_499d4658edd4",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 1.862645149230957e-09,
+        "model_id": "annual_2025_pca_ridge_31e2979722c0",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 1.7881393432617188e-07,
+        "model_id": "annual_2026_market_jepa_e0c17edfed7e",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 1.4901161193847656e-08,
+        "model_id": "annual_2026_pca_ridge_159e86b27c02",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 1.7881393432617188e-07,
+        "model_id": "serving_market_jepa_ad46eab8a031",
+        "sampled_issues": 4
+      },
+      {
+        "max_absolute_parameter_difference": 5.587935447692871e-09,
+        "model_id": "serving_pca_ridge_2706a612725b",
+        "sampled_issues": 4
+      }
+    ],
+    "one_all_max_numerical_difference": {
+      "MARKET_JEPA": 8.076647206589627e-08,
+      "PCA_RIDGE": 1.3613322233374525e-08
+    },
+    "training_updates": 0
+  },
+  "scope": "Independent sampled replay, full archived hashes/maturity masks, not a new full training replication",
+  "seconds": 12.779111541982275,
+  "source_read_correction": "AUDIT_READ_ORDER_CORRECTION.json; initial full-CSV numeric read preserved and disclosed"
+}

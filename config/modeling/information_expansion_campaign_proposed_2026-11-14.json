@@ -1,0 +1,82 @@
+{
+  "attention_blocks": 2,
+  "auxiliary_coefficient": "Fit-only at step 20; min(1, .25*observable_encoder_gradient_norm/auxiliary_encoder_gradient_norm), then fixed",
+  "benchmark_transfer": "disabled; broad fit stops 2018, so it cannot issue 2017 forecasts",
+  "cells": [
+    "SUP-C",
+    "JEPA-C",
+    "SUP-R",
+    "JEPA-R",
+    "FIXED-C",
+    "FIXED-R"
+  ],
+  "checkpoint_steps": [
+    500,
+    1000,
+    1500,
+    2000
+  ],
+  "context_sessions": 126,
+  "execution_authorized": false,
+  "fixed_target": "Seeded 40x64 projection of twenty returns and twenty observed flags",
+  "future_sessions": 20,
+  "gradient_clip": 1.0,
+  "heads": 4,
+  "identity_change_claim": false,
+  "learning_rate": 0.001,
+  "marginal_forecast_claim": false,
+  "observable_family_weights": {
+    "activity": 0.25,
+    "beta_levels": 0.25,
+    "returns": 0.25,
+    "risk": 0.25
+  },
+  "output": "artifacts/research/information_expansion_representation_trial_proposed_2026-11-14_v1",
+  "patch_sessions": 6,
+  "planned_effect_size_review": {
+    "confirmatory_effect_and_precision_gate": "Must be registered with an independent confirmation design before any confirmatory claim.",
+    "exposures": "Report levels and common-observed-prior change errors against carry; noisy future20 labels do not establish persistent change.",
+    "jepa_specific": "Both matched supervised and fixed-target cells plus identical head repair must be reported; no stopping/retuning from later results.",
+    "risk_activity": "Report paired MSE gains and 60-session block uncertainty separately; exploratory screen, not an automatic promotion."
+  },
+  "pool_max_issuers": 32,
+  "prepared_only": true,
+  "reserved_years": [
+    2021
+  ],
+  "ridge_penalties": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "risk": "fixed shared issue-only EWMA residual risk",
+  "sample_sha256": {
+    "benchmark/calibrate_samples.npz": "a742729f89bf9c90807c5d0370c84c2e463fdf65c5998ed30e94649dcf004b05",
+    "benchmark/development_samples.npz": "3c2b888c561f0cfb38ade547118b8ad7f4c6a154bfcbcd0601933b39518ef331",
+    "benchmark/fit_samples.npz": "cdbea97f5d70868517a2d82838b9e83f3b424d5e287f347834a3cfe7c9edfd6a",
+    "benchmark/select_samples.npz": "d0c4601d4b1b9baf89960951322e406c748781772e3e24c4d472642ccdf2b311",
+    "broad/calibrate_samples.npz": "634f522645af5281ffa6df8d452a66e87b93a0eb17c8db281eb2312b5249cbf3",
+    "broad/development_samples.npz": "a02231265fcec598ba8e28467484f1658877c75e9c1832be114f4a11ff19da99",
+    "broad/fit_samples.npz": "3f1fd345bb3d3b1ae2911834ccdc32618ffe97c32a6b8c59824ae06b219e0818",
+    "broad/select_samples.npz": "ae5028a377fb4445ab939d8d7ddcfa0a956f493d842fedec5489418e4b1da526"
+  },
+  "scope": "Proposed representation/observable-head comparison; no new marginal forecaster or financial change qualification",
+  "scored_issuers_per_step": 8,
+  "seeds": [
+    141141,
+    141142,
+    141143,
+    141144,
+    141145
+  ],
+  "selection": "Lowest equal-date fit-issuer selection observable loss, fixed family weights; tie earliest. No later ranking changes the winner.",
+  "steps": 2000,
+  "teacher": "EMA 0.995, same future-only returns/masks and detached leave-whole-issuer-out condition in all cells",
+  "version": "information_expansion_bounded_representation_trial_v1",
+  "wall_time_limit_seconds": 1800,
+  "warmup_auxiliary_steps": 20,
+  "weight_decay": 0.01,
+  "width": 64
+}

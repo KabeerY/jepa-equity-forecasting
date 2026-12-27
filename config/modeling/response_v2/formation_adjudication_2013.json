@@ -1,0 +1,1535 @@
+{
+  "scope": "Manually reviewed annual and latest preformation quarterly facts; all sources hash-pinned",
+  "formation_session": "2013-11-15",
+  "review_date": "2026-11-12",
+  "original_information_table_sha256": "3f30dc8df8e256bc79d1d94644975f6e17f9b409291ac427d9b1c429bff511ab",
+  "records": [
+    {
+      "security_id": "CUSIP:025816109",
+      "issuer_id": "CIK:0000004962",
+      "formation_ticker": "AXP",
+      "incorporation_state": "New York",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312513070554/d486442d10k.htm",
+        "file": "CUSIP_025816109_0001193125-13-070554_primary.htm",
+        "bytes": 1676901,
+        "sha256": "f1a454ae4f374be3cc35dcdb75a3306a99f9b481d4fd589e661a93ca3a6e168c",
+        "retrieved_at": "2026-11-11T19:45:48.165170+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312513070554/0001193125-13-070554-index.htm",
+        "file": "CUSIP_025816109_0001193125-13-070554_index.htm",
+        "bytes": 15568,
+        "sha256": "28b36d79a9827ff9ae1e052a0824762b8b7568719edc3101eb9e1cbd99169aed",
+        "retrieved_at": "2026-11-11T19:45:47.400262+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312513415898/d600603d10q.htm",
+        "file": "CUSIP_025816109_0001193125-13-415898_primary.htm",
+        "bytes": 2106343,
+        "sha256": "b70f67cc9bc1f799449000212f52b4ed11739670a80df4c6171bbc415154b889",
+        "retrieved_at": "2026-11-11T19:55:58.196152+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000119312513415898/0001193125-13-415898-index.htm",
+        "file": "CUSIP_025816109_0001193125-13-415898_index.htm",
+        "bytes": 12318,
+        "sha256": "79dcfd6c99bcbc1f03f6ec65ebc211a39b2a4e8ef157dc2188defc356b183c3e",
+        "retrieved_at": "2026-11-11T19:55:57.076676+00:00"
+      },
+      "source_company_name": "AMERICAN EXPRESS CO"
+    },
+    {
+      "security_id": "CUSIP:064058100",
+      "issuer_id": "CIK:0001390777",
+      "formation_ticker": "BK",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513084562/d448545d10k.htm",
+        "file": "CUSIP_064058100_0001193125-13-084562_primary.htm",
+        "bytes": 270356,
+        "sha256": "3600cafa5a523f5a067f70cba495807a6b17c5c6ec6c97e2a35fb4fbb3926ebe",
+        "retrieved_at": "2026-11-11T19:45:50.397462+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513084562/0001193125-13-084562-index.htm",
+        "file": "CUSIP_064058100_0001193125-13-084562_index.htm",
+        "bytes": 14904,
+        "sha256": "ddca01d29b4620cab6dbbd9d230db1f87ca5520ad1de8826cda3d7508acd346c",
+        "retrieved_at": "2026-11-11T19:45:49.728715+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390777/000144530513002897/bkq3201310-q.htm",
+        "file": "CUSIP_064058100_0001445305-13-002897_primary.htm",
+        "bytes": 7996558,
+        "sha256": "ca8c7bc75f63fc6b794f943c67da16789a0aef6377934ac9677975ce6d18f812",
+        "retrieved_at": "2026-11-11T19:56:02.676085+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390777/000144530513002897/0001445305-13-002897-index.htm",
+        "file": "CUSIP_064058100_0001445305-13-002897_index.htm",
+        "bytes": 11893,
+        "sha256": "a1eae3b558b326f51bbb2afdd856ca77d8b1d01bbf720c8ec2298494e7cf379b",
+        "retrieved_at": "2026-11-11T19:55:59.739016+00:00"
+      },
+      "source_company_name": "Bank of New York Mellon CORP"
+    },
+    {
+      "security_id": "CUSIP:191216100",
+      "issuer_id": "CIK:0000021344",
+      "formation_ticker": "KO",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134413000007/a2012123110-k.htm",
+        "file": "CUSIP_191216100_0000021344-13-000007_primary.htm",
+        "bytes": 4664223,
+        "sha256": "8489dd508d36e7ea2c22b624272792055bdc060ac13e28981b37daefb2b6150d",
+        "retrieved_at": "2026-11-11T19:45:52.149674+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134413000007/0000021344-13-000007-index.htm",
+        "file": "CUSIP_191216100_0000021344-13-000007_index.htm",
+        "bytes": 17484,
+        "sha256": "1c5e65a4306f0dfedb3b3864857484d8a613894c3b37232b8b57862ab29d24b6",
+        "retrieved_at": "2026-11-11T19:45:51.169756+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134413000050/a2013092710q.htm",
+        "file": "CUSIP_191216100_0000021344-13-000050_primary.htm",
+        "bytes": 1947293,
+        "sha256": "8c312b653a4d86bfef741f75c2daea15a8e4deec7ecc3c57417e63cd10ac9180",
+        "retrieved_at": "2026-11-11T19:56:08.328688+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134413000050/0000021344-13-000050-index.htm",
+        "file": "CUSIP_191216100_0000021344-13-000050_index.htm",
+        "bytes": 11619,
+        "sha256": "8370b91391281e2883afcc2ae9ccf1ee1587fcc4954af68e8bd8ce6e064b1b2d",
+        "retrieved_at": "2026-11-11T19:56:07.114056+00:00"
+      },
+      "source_company_name": "COCA COLA CO"
+    },
+    {
+      "security_id": "CUSIP:20825C104",
+      "issuer_id": "CIK:0001163165",
+      "formation_ticker": "COP",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312513065426/d452384d10k.htm",
+        "file": "CUSIP_20825C104_0001193125-13-065426_primary.htm",
+        "bytes": 5794310,
+        "sha256": "b7ea9bf35cf80e693f12b8dc79fd3a3c1ae2fb63b0785ac5911fb7743ac987e2",
+        "retrieved_at": "2026-11-11T19:45:55.221160+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312513065426/0001193125-13-065426-index.htm",
+        "file": "CUSIP_20825C104_0001193125-13-065426_index.htm",
+        "bytes": 14721,
+        "sha256": "603b5ea6da9c131c1b3355b1e52e6468daf6cfe7c02a179ad5790349e233c935",
+        "retrieved_at": "2026-11-11T19:45:54.138831+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312513426598/d621298d10q.htm",
+        "file": "CUSIP_20825C104_0001193125-13-426598_primary.htm",
+        "bytes": 1199015,
+        "sha256": "c220ab9776dcc15184b77fc5d9da40c53a1f0627d135cb9e11bed6a82aae21fe",
+        "retrieved_at": "2026-11-11T19:56:10.205197+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312513426598/0001193125-13-426598-index.htm",
+        "file": "CUSIP_20825C104_0001193125-13-426598_index.htm",
+        "bytes": 11418,
+        "sha256": "a2a90608d7ff01ac66c2b06c46b129d4fe40ec2aa1c54c1342f4a63925d1a10d",
+        "retrieved_at": "2026-11-11T19:56:09.467682+00:00"
+      },
+      "source_company_name": "CONOCOPHILLIPS"
+    },
+    {
+      "security_id": "CUSIP:22160K105",
+      "issuer_id": "CIK:0000909832",
+      "formation_ticker": "COST",
+      "incorporation_state": "Washington",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513002422/cost10k2013.htm",
+        "file": "CUSIP_22160K105_0001445305-13-002422_primary.htm",
+        "bytes": 2103198,
+        "sha256": "50888a54d3ed49c1a46dd8d9b7c7f857b1bc82430559a6fc16769ff1de5e221e",
+        "retrieved_at": "2026-11-11T19:45:59.515177+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513002422/0001445305-13-002422-index.htm",
+        "file": "CUSIP_22160K105_0001445305-13-002422_index.htm",
+        "bytes": 11718,
+        "sha256": "1790f59cb00b46fbe50618c9765fcc476a140610335a0d8e6ea45634f9c145bd",
+        "retrieved_at": "2026-11-11T19:45:58.374846+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513001463/cost-51213x10q.htm",
+        "file": "CUSIP_22160K105_0001445305-13-001463_primary.htm",
+        "bytes": 945035,
+        "sha256": "38b0ce8cdcaa287aa21bdbad1a80ea1e1f740403b91a5c7eef8846a0f05e02c0",
+        "retrieved_at": "2026-11-11T19:56:12.302815+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513001463/0001445305-13-001463-index.htm",
+        "file": "CUSIP_22160K105_0001445305-13-001463_index.htm",
+        "bytes": 10725,
+        "sha256": "133dc62fad8e9706233c36207b02b6ef7afeb4511f77ef809236c0b7a15d5c35",
+        "retrieved_at": "2026-11-11T19:56:11.412427+00:00"
+      },
+      "source_company_name": "COSTCO WHOLESALE CORP /NEW"
+    },
+    {
+      "security_id": "CUSIP:23918K108",
+      "issuer_id": "CIK:0000927066",
+      "formation_ticker": "DVA",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927066/000119312513085450/d465470d10k.htm",
+        "file": "CUSIP_23918K108_0001193125-13-085450_primary.htm",
+        "bytes": 2857232,
+        "sha256": "59103bd87f600546513035972848c1c695c3827f369c8c8a098b2f068df955d9",
+        "retrieved_at": "2026-11-11T19:46:01.650056+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927066/000119312513085450/0001193125-13-085450-index.htm",
+        "file": "CUSIP_23918K108_0001193125-13-085450_index.htm",
+        "bytes": 15263,
+        "sha256": "acb8e1ff565f1ba9612270f43b857954a956b65012ca7af9a6048b24bf784d24",
+        "retrieved_at": "2026-11-11T19:46:00.693098+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927066/000119312513429856/d599796d10q.htm",
+        "file": "CUSIP_23918K108_0001193125-13-429856_primary.htm",
+        "bytes": 1941963,
+        "sha256": "abef45b49032d8b8d9a481f9ce2e8de3ba9d5989de64d8b21f158a7bafae52ac",
+        "retrieved_at": "2026-11-11T19:56:14.417317+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927066/000119312513429856/0001193125-13-429856-index.htm",
+        "file": "CUSIP_23918K108_0001193125-13-429856_index.htm",
+        "bytes": 11645,
+        "sha256": "04c748ad962b887a776b1b30753d34d9896543a902a2f781003e208465339bb7",
+        "retrieved_at": "2026-11-11T19:56:13.208472+00:00"
+      },
+      "source_company_name": "DAVITA HEALTHCARE PARTNERS INC."
+    },
+    {
+      "security_id": "CUSIP:244199105",
+      "issuer_id": "CIK:0000315189",
+      "formation_ticker": "DE",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465912084558/a12-16222_110k.htm",
+        "file": "CUSIP_244199105_0001104659-12-084558_primary.htm",
+        "bytes": 4260383,
+        "sha256": "53cf03e932171dbe00d6b1886d1f3335953fc2f68af9355d0df3c89a57a3a466",
+        "retrieved_at": "2026-11-11T19:46:04.608918+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465912084558/0001104659-12-084558-index.htm",
+        "file": "CUSIP_244199105_0001104659-12-084558_index.htm",
+        "bytes": 14005,
+        "sha256": "f8aec0331fea2d9a11b0ec1778a9380263c8d0217fba7a402d07dc24eeee0ebc",
+        "retrieved_at": "2026-11-11T19:46:03.560831+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465913066988/a13-14192_110q.htm",
+        "file": "CUSIP_244199105_0001104659-13-066988_primary.htm",
+        "bytes": 2265591,
+        "sha256": "5c9ad426782236cfc5274aa4a3d8ef7ffbba6d5092a29f42361033e14a1950d9",
+        "retrieved_at": "2026-11-11T19:56:16.462378+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465913066988/0001104659-13-066988-index.htm",
+        "file": "CUSIP_244199105_0001104659-13-066988_index.htm",
+        "bytes": 11374,
+        "sha256": "652b0879a66f036babe78ffaf5a7735beea00712f3fa6c0e5a8424fb92509ca2",
+        "retrieved_at": "2026-11-11T19:56:15.687393+00:00"
+      },
+      "source_company_name": "DEERE & CO"
+    },
+    {
+      "security_id": "CUSIP:25470M109",
+      "issuer_id": "CIK:0001001082",
+      "formation_ticker": "DISH",
+      "incorporation_state": "Nevada",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465913011967/a13-1215_110k.htm",
+        "file": "CUSIP_25470M109_0001104659-13-011967_primary.htm",
+        "bytes": 4034193,
+        "sha256": "34b31c371d9e7309ea2d9954ec6256a1e1adbffc57109558c7d4ac15f6fc6730",
+        "retrieved_at": "2026-11-11T19:46:07.369196+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465913011967/0001104659-13-011967-index.htm",
+        "file": "CUSIP_25470M109_0001104659-13-011967_index.htm",
+        "bytes": 12744,
+        "sha256": "ef181fe45ee6e86afb39c40f5f47cdbe296308ecf1179e0488a90c2b76e97ac8",
+        "retrieved_at": "2026-11-11T19:46:06.385995+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465913083153/a13-19444_110q.htm",
+        "file": "CUSIP_25470M109_0001104659-13-083153_primary.htm",
+        "bytes": 2178647,
+        "sha256": "8cfbc3ba21ff0dba41fb8b79e0950bd657f21fa8e2bff6fe2561db56c376e0c6",
+        "retrieved_at": "2026-11-11T19:56:18.774076+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465913083153/0001104659-13-083153-index.htm",
+        "file": "CUSIP_25470M109_0001104659-13-083153_index.htm",
+        "bytes": 11436,
+        "sha256": "4a7d3d0e9e50d96317b5b03486753f897e53b318d9d4edcb9fba6300e7436287",
+        "retrieved_at": "2026-11-11T19:56:17.777782+00:00"
+      },
+      "source_company_name": "DISH Network CORP"
+    },
+    {
+      "security_id": "CUSIP:25490A309",
+      "issuer_id": "CIK:0001465112",
+      "formation_ticker": "DTV",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1465112/000104746913001381/a2212949z10-k.htm",
+        "file": "CUSIP_25490A309_0001047469-13-001381_primary.htm",
+        "bytes": 2465549,
+        "sha256": "628a374eb8c31d76b997774b8d57ea9ab2f4cd1a8e591bae4667deeccd06d28d",
+        "retrieved_at": "2026-11-11T19:46:10.106815+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1465112/000104746913001381/0001047469-13-001381-index.htm",
+        "file": "CUSIP_25490A309_0001047469-13-001381_index.htm",
+        "bytes": 12175,
+        "sha256": "b1f7c4b37e000afb24e598c784163fca6b6acb020e452c8c9d3c4068f5d70e75",
+        "retrieved_at": "2026-11-11T19:46:09.226356+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1465112/000104746913010310/a2217230z10-q.htm",
+        "file": "CUSIP_25490A309_0001047469-13-010310_primary.htm",
+        "bytes": 1531712,
+        "sha256": "68ab204cab746e5b64efd0408dbc150a39aa84dce69e194e66dd8b4e375fa597",
+        "retrieved_at": "2026-11-11T19:56:21.120278+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1465112/000104746913010310/0001047469-13-010310-index.htm",
+        "file": "CUSIP_25490A309_0001047469-13-010310_index.htm",
+        "bytes": 11189,
+        "sha256": "feeaa10e3d6abe18976d859aa1971b72d1d48309e7e7a6d136c052eb758dd081",
+        "retrieved_at": "2026-11-11T19:56:20.219787+00:00"
+      },
+      "source_company_name": "DIRECTV"
+    },
+    {
+      "security_id": "CUSIP:30231G102",
+      "issuer_id": "CIK:0000034088",
+      "formation_ticker": "XOM",
+      "incorporation_state": "New Jersey",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408813000011/xom10k2012.htm",
+        "file": "CUSIP_30231G102_0000034088-13-000011_primary.htm",
+        "bytes": 9115744,
+        "sha256": "a3cf7068348416ba39a302aa82fcb20b8dc593236b21a885970add0c40869157",
+        "retrieved_at": "2026-11-11T19:46:13.122592+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408813000011/0000034088-13-000011-index.htm",
+        "file": "CUSIP_30231G102_0000034088-13-000011_index.htm",
+        "bytes": 15821,
+        "sha256": "c5e220080b45e81508073c02353853d3814966f431f3a660256634124392af53",
+        "retrieved_at": "2026-11-11T19:46:12.067617+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408813000046/xom10q3q2013.htm",
+        "file": "CUSIP_30231G102_0000034088-13-000046_primary.htm",
+        "bytes": 1814781,
+        "sha256": "9f5d65123dd1e5fc18435a8685feea43d0b85845f0265906973a433ae987be5e",
+        "retrieved_at": "2026-11-11T19:56:23.695265+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408813000046/0000034088-13-000046-index.htm",
+        "file": "CUSIP_30231G102_0000034088-13-000046_index.htm",
+        "bytes": 12376,
+        "sha256": "bbf0bed920be3285db860b5ea69f2706edc06408bd592f2e97ca58e59b4e5b7b",
+        "retrieved_at": "2026-11-11T19:56:22.574699+00:00"
+      },
+      "source_company_name": "EXXON MOBIL CORP"
+    },
+    {
+      "security_id": "CUSIP:369604103",
+      "issuer_id": "CIK:0000040545",
+      "formation_ticker": "GE",
+      "incorporation_state": "New York",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000036/geform10k2012.htm",
+        "file": "CUSIP_369604103_0000040545-13-000036_primary.htm",
+        "bytes": 7779952,
+        "sha256": "fe3d19343d5921e7158613f5d3bdbd9b061eff73fa73e9f2aa12945241425723",
+        "retrieved_at": "2026-11-11T19:46:16.785375+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000036/0000040545-13-000036-index.htm",
+        "file": "CUSIP_369604103_0000040545-13-000036_index.htm",
+        "bytes": 13745,
+        "sha256": "b62958d3723c7cd75b4deea621bc2fc03e808c6421b4626af6f8b4bb1773af6d",
+        "retrieved_at": "2026-11-11T19:46:15.084732+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000092/geform10q3q13.htm",
+        "file": "CUSIP_369604103_0000040545-13-000092_primary.htm",
+        "bytes": 3743390,
+        "sha256": "2c1982b89fde57e0f29d333b39cdff7e9d5b20a64c4ca3ef1c4b600a340d15cf",
+        "retrieved_at": "2026-11-11T19:56:26.398697+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054513000092/0000040545-13-000092-index.htm",
+        "file": "CUSIP_369604103_0000040545-13-000092_index.htm",
+        "bytes": 11514,
+        "sha256": "3a4fc9dffd49f73acdaa63f498b91601e208d62c6f5c2f3fe2847acb48af9bed",
+        "retrieved_at": "2026-11-11T19:56:24.769510+00:00"
+      },
+      "source_company_name": "GENERAL ELECTRIC CO"
+    },
+    {
+      "security_id": "CUSIP:37045V100",
+      "issuer_id": "CIK:0001467858",
+      "formation_ticker": "GM",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785813000025/gm201210k.htm",
+        "file": "CUSIP_37045V100_0001467858-13-000025_primary.htm",
+        "bytes": 8655629,
+        "sha256": "e329fedd28b8b41dc38dfc3ee5f12863e02fd64b07a27c4ccb344a7a5407fd0d",
+        "retrieved_at": "2026-11-11T19:46:22.273016+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785813000025/0001467858-13-000025-index.htm",
+        "file": "CUSIP_37045V100_0001467858-13-000025_index.htm",
+        "bytes": 15364,
+        "sha256": "59bce7547a8873b485458933cc5a7cf0eb176c863c26963a4a15224a4c4a7da7",
+        "retrieved_at": "2026-11-11T19:46:20.457227+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785813000135/gm2013q3.htm",
+        "file": "CUSIP_37045V100_0001467858-13-000135_primary.htm",
+        "bytes": 3058062,
+        "sha256": "04ca5ded6c5cb416f937a37903fb1832f4615178e0b2381bf19a5da9911df9ff",
+        "retrieved_at": "2026-11-11T19:56:29.532977+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785813000135/0001467858-13-000135-index.htm",
+        "file": "CUSIP_37045V100_0001467858-13-000135_index.htm",
+        "bytes": 12550,
+        "sha256": "282a43525c37a94ed8b2a71640acf527d74ad4d81f33e16a3f2ba41c9588dc15",
+        "retrieved_at": "2026-11-11T19:56:28.308153+00:00"
+      },
+      "source_company_name": "General Motors Co"
+    },
+    {
+      "security_id": "CUSIP:459200101",
+      "issuer_id": "CIK:0000051143",
+      "formation_ticker": "IBM",
+      "incorporation_state": "New York",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746913001698/a2212340z10-k.htm",
+        "file": "CUSIP_459200101_0001047469-13-001698_primary.htm",
+        "bytes": 308074,
+        "sha256": "e7fcdbf5a71bba6b61dc0c47c80943f207100060a6772721807b5a552c0e7906",
+        "retrieved_at": "2026-11-11T19:46:28.115282+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746913001698/0001047469-13-001698-index.htm",
+        "file": "CUSIP_459200101_0001047469-13-001698_index.htm",
+        "bytes": 14470,
+        "sha256": "2077a6cad31a29b3d35fff8ad7101602d41544119dc690bdaaefd83b751a32e9",
+        "retrieved_at": "2026-11-11T19:46:27.215232+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114313000007/ibm13q3_10q.htm",
+        "file": "CUSIP_459200101_0000051143-13-000007_primary.htm",
+        "bytes": 7305590,
+        "sha256": "681c99fc8ba9b381e8fd5c5d6de89b34f48086669248d902cc2a703980364148",
+        "retrieved_at": "2026-11-11T19:56:32.203033+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114313000007/0000051143-13-000007-index.htm",
+        "file": "CUSIP_459200101_0000051143-13-000007_index.htm",
+        "bytes": 11787,
+        "sha256": "e312ff8ee8badb2d671874bb417b1b57bac3259dc08a1faa49714bc6e12d2184",
+        "retrieved_at": "2026-11-11T19:56:31.176517+00:00"
+      },
+      "source_company_name": "INTERNATIONAL BUSINESS MACHINES CORP"
+    },
+    {
+      "security_id": "CUSIP:478160104",
+      "issuer_id": "CIK:0000200406",
+      "formation_ticker": "JNJ",
+      "incorporation_state": "New Jersey",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000038/a2012123010-k.htm",
+        "file": "CUSIP_478160104_0000200406-13-000038_primary.htm",
+        "bytes": 363136,
+        "sha256": "83cc023248441bed8b48f5ab17cc90f503add5c130cd991e74683d255dba3d05",
+        "retrieved_at": "2026-11-11T19:46:29.746332+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000038/0000200406-13-000038-index.htm",
+        "file": "CUSIP_478160104_0000200406-13-000038_index.htm",
+        "bytes": 15221,
+        "sha256": "4e7458faf68b98c68d6193e981a714b5c42701bbea8c28f6f84d01b5418938a4",
+        "retrieved_at": "2026-11-11T19:46:29.058071+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000112/a3q10q9-29x13.htm",
+        "file": "CUSIP_478160104_0000200406-13-000112_primary.htm",
+        "bytes": 1572715,
+        "sha256": "77314b5ba05e67ca4171034ea7ed3f825ea5bde8dc1cd8fd9b164489c0f7594b",
+        "retrieved_at": "2026-11-11T19:56:34.864838+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000112/0000200406-13-000112-index.htm",
+        "file": "CUSIP_478160104_0000200406-13-000112_index.htm",
+        "bytes": 11883,
+        "sha256": "62e41619cfc3c444031bd782b9844ad63c9796126e7fe97d3f190cb0e081f287",
+        "retrieved_at": "2026-11-11T19:56:34.042939+00:00"
+      },
+      "source_company_name": "JOHNSON & JOHNSON"
+    },
+    {
+      "security_id": "CUSIP:50076Q106",
+      "issuer_id": "CIK:0001545158",
+      "formation_ticker": "KRFT",
+      "incorporation_state": "Virginia",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1545158/000119312513118824/d463856d10k.htm",
+        "file": "CUSIP_50076Q106_0001193125-13-118824_primary.htm",
+        "bytes": 1904890,
+        "sha256": "7b7c6ec8444bd63f270f3025eaabbd5726a7b0e1854e783925201f6b96bdf55b",
+        "retrieved_at": "2026-11-11T19:46:31.536023+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1545158/000119312513118824/0001193125-13-118824-index.htm",
+        "file": "CUSIP_50076Q106_0001193125-13-118824_index.htm",
+        "bytes": 13932,
+        "sha256": "4e28eb68fd2234d71c9ae754650920a556c4246dab7d513cc1f599a3caa737e3",
+        "retrieved_at": "2026-11-11T19:46:30.697040+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1545158/000154515813000009/krft10-q92813.htm",
+        "file": "CUSIP_50076Q106_0001545158-13-000009_primary.htm",
+        "bytes": 1606347,
+        "sha256": "25fcf9d1b9d9433b5ace5d0ab81fbdf98f0ebbf829b1aa4bb05ae05b7ba3f303",
+        "retrieved_at": "2026-11-11T19:56:37.109926+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1545158/000154515813000009/0001545158-13-000009-index.htm",
+        "file": "CUSIP_50076Q106_0001545158-13-000009_index.htm",
+        "bytes": 11987,
+        "sha256": "790c071c84d429b54ad43918d7ea4c4c464d43d9a220f405ea66da98def373fa",
+        "retrieved_at": "2026-11-11T19:56:36.193966+00:00"
+      },
+      "source_company_name": "Kraft Foods Group, Inc."
+    },
+    {
+      "security_id": "CUSIP:523768109",
+      "issuer_id": "CIK:0000058361",
+      "formation_ticker": "LEE",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836112000041/a10k2012-good.htm",
+        "file": "CUSIP_523768109_0000058361-12-000041_primary.htm",
+        "bytes": 2782282,
+        "sha256": "ff21829d06251f50e0d23d3322407f55e51e0ccaa7c53c36973eb874f83b2369",
+        "retrieved_at": "2026-11-11T19:46:34.310662+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836112000041/0000058361-12-000041-index.htm",
+        "file": "CUSIP_523768109_0000058361-12-000041_index.htm",
+        "bytes": 14178,
+        "sha256": "bcaef5ddfeb7548e796018ce8a730c05dff4bd06d17770dadc8e90896dd1387e",
+        "retrieved_at": "2026-11-11T19:46:33.360131+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836113000027/lee10q2013q3.htm",
+        "file": "CUSIP_523768109_0000058361-13-000027_primary.htm",
+        "bytes": 1131722,
+        "sha256": "f18fec9d76e2bd8eeca064604780a0bf21995299acf3ed7ad7c6003ebf4e071f",
+        "retrieved_at": "2026-11-11T19:56:39.157996+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/58361/000005836113000027/0000058361-13-000027-index.htm",
+        "file": "CUSIP_523768109_0000058361-13-000027_index.htm",
+        "bytes": 11087,
+        "sha256": "f3f0d1a16c03338e873c2470f1ea6d6d6964bda72b5dc0857d53490058ba1024",
+        "retrieved_at": "2026-11-11T19:56:38.241611+00:00"
+      },
+      "source_company_name": "LEE ENTERPRISES, INC"
+    },
+    {
+      "security_id": "CUSIP:531229102",
+      "issuer_id": "CIK:0001560385",
+      "formation_ticker": "LMCA",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1560385/000156038513000012/lmc1231201210k.htm",
+        "file": "CUSIP_531229102_0001560385-13-000012_primary.htm",
+        "bytes": 3797585,
+        "sha256": "5e1f6990fb89691a502d5e8c7104b32c8ed6155ec1ef4d71f94b2ef388302467",
+        "retrieved_at": "2026-11-11T19:46:36.810182+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1560385/000156038513000012/0001560385-13-000012-index.htm",
+        "file": "CUSIP_531229102_0001560385-13-000012_index.htm",
+        "bytes": 14078,
+        "sha256": "7feb2b88c9e00454a85a1d4cc3924f79da7d3c33fcf2204d0afac9ff8e743ffe",
+        "retrieved_at": "2026-11-11T19:46:35.685625+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1560385/000156038513000066/lmc930201310q.htm",
+        "file": "CUSIP_531229102_0001560385-13-000066_primary.htm",
+        "bytes": 1354529,
+        "sha256": "c4946a05d7bb761bf9bed69f8861294b1bedeb20b7ad910ff6a750296d445bbf",
+        "retrieved_at": "2026-11-11T19:56:41.340023+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1560385/000156038513000066/0001560385-13-000066-index.htm",
+        "file": "CUSIP_531229102_0001560385-13-000066_index.htm",
+        "bytes": 20407,
+        "sha256": "e463635f85d51ecb84d61afd031361c0178d0dd5343f1f1099e022c0acd6c878",
+        "retrieved_at": "2026-11-11T19:56:40.597670+00:00"
+      },
+      "source_company_name": "Liberty Media Corp"
+    },
+    {
+      "security_id": "CUSIP:55261F104",
+      "issuer_id": "CIK:0000036270",
+      "formation_ticker": "MTB",
+      "incorporation_state": "New York",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36270/000119312513071824/d440871d10k.htm",
+        "file": "CUSIP_55261F104_0001193125-13-071824_primary.htm",
+        "bytes": 5024867,
+        "sha256": "b62c7f2b504184905a95f5e35356598f70ac46aea5026a1a6db03010609a7339",
+        "retrieved_at": "2026-11-11T19:46:39.656996+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36270/000119312513071824/0001193125-13-071824-index.htm",
+        "file": "CUSIP_55261F104_0001193125-13-071824_index.htm",
+        "bytes": 14977,
+        "sha256": "6fd8bfbaa99d48e045e80495f267aa807fe97c4c1e534019214cc8e4acd7cbf7",
+        "retrieved_at": "2026-11-11T19:46:38.684180+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36270/000119312513437273/d605947d10q.htm",
+        "file": "CUSIP_55261F104_0001193125-13-437273_primary.htm",
+        "bytes": 2186405,
+        "sha256": "b350f759bfe47e30629c369baddd928977024def514e291f077152b3c841f6eb",
+        "retrieved_at": "2026-11-11T19:56:43.290570+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36270/000119312513437273/0001193125-13-437273-index.htm",
+        "file": "CUSIP_55261F104_0001193125-13-437273_index.htm",
+        "bytes": 11421,
+        "sha256": "e7cc72f956d26ebd5472241690461ba55f8fee4f7139ae8c8cc34eed66eed1c5",
+        "retrieved_at": "2026-11-11T19:56:42.441635+00:00"
+      },
+      "source_company_name": "M&T BANK CORP"
+    },
+    {
+      "security_id": "CUSIP:57636Q104",
+      "issuer_id": "CIK:0001141391",
+      "formation_ticker": "MA",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139113000003/ma12312012-10xk.htm",
+        "file": "CUSIP_57636Q104_0001141391-13-000003_primary.htm",
+        "bytes": 3261374,
+        "sha256": "986b4860f37c33c6f0343ef41309a94c00a766b4ab97657b781fab1c5e7113a8",
+        "retrieved_at": "2026-11-11T19:46:43.260354+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139113000003/0001141391-13-000003-index.htm",
+        "file": "CUSIP_57636Q104_0001141391-13-000003_index.htm",
+        "bytes": 13862,
+        "sha256": "98428b0cf71a85e95a191633dee364c7014395606b7968eae8478f8aaff4f23b",
+        "retrieved_at": "2026-11-11T19:46:42.371140+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139113000014/ma09302013-10xq.htm",
+        "file": "CUSIP_57636Q104_0001141391-13-000014_primary.htm",
+        "bytes": 1320721,
+        "sha256": "891d981f66e4ba0640ae92ede014dcc9dd2997c515975b94b934086da417235f",
+        "retrieved_at": "2026-11-11T19:56:45.795826+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139113000014/0001141391-13-000014-index.htm",
+        "file": "CUSIP_57636Q104_0001141391-13-000014_index.htm",
+        "bytes": 12319,
+        "sha256": "efa23cae9f64b43ccf615b39dc1d09231f6326a296a6dcca993072005b101a63",
+        "retrieved_at": "2026-11-11T19:56:44.898253+00:00"
+      },
+      "source_company_name": "MASTERCARD INC"
+    },
+    {
+      "security_id": "CUSIP:584404107",
+      "issuer_id": "CIK:0000216539",
+      "formation_ticker": "MEG",
+      "incorporation_state": "Virginia",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/216539/000143774913002090/media_10k-123112.htm",
+        "file": "CUSIP_584404107_0001437749-13-002090_primary.htm",
+        "bytes": 2663282,
+        "sha256": "e615076d157970add2fd1343c8edf56b974f3de2757625c27fcba5f05a2d4d40",
+        "retrieved_at": "2026-11-11T19:46:45.636661+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/216539/000143774913002090/0001437749-13-002090-index.htm",
+        "file": "CUSIP_584404107_0001437749-13-002090_index.htm",
+        "bytes": 12905,
+        "sha256": "cb745dbaf18fcdb8dcde89f5067ab9327f2524921f2ea2db019b6c7248320c86",
+        "retrieved_at": "2026-11-11T19:46:44.863137+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/216539/000143774913014052/meg20130930_10q.htm",
+        "file": "CUSIP_584404107_0001437749-13-014052_primary.htm",
+        "bytes": 1781897,
+        "sha256": "eb48a210187c004319a469a219d95ff206485a2ce71bed350b86a8f932149bb2",
+        "retrieved_at": "2026-11-11T19:56:48.378774+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/216539/000143774913014052/0001437749-13-014052-index.htm",
+        "file": "CUSIP_584404107_0001437749-13-014052_index.htm",
+        "bytes": 11135,
+        "sha256": "3eadc54c45b0b30b94c67d199aaa168ea936bc67d7b776b2955dd1e0d82ec1f9",
+        "retrieved_at": "2026-11-11T19:56:46.843617+00:00"
+      },
+      "source_company_name": "MEDIA GENERAL INC"
+    },
+    {
+      "security_id": "CUSIP:609207105",
+      "issuer_id": "CIK:0001103982",
+      "formation_ticker": "MDLZ",
+      "incorporation_state": "Virginia",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312513073227/d456052d10k.htm",
+        "file": "CUSIP_609207105_0001193125-13-073227_primary.htm",
+        "bytes": 2316673,
+        "sha256": "31d4261d8026e63a3b186d5626c4e2cb46b321b85b93a54c1cfe6b6a2d8282da",
+        "retrieved_at": "2026-11-11T19:46:47.914586+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312513073227/0001193125-13-073227-index.htm",
+        "file": "CUSIP_609207105_0001193125-13-073227_index.htm",
+        "bytes": 17904,
+        "sha256": "d0726ad90f92ba13e3d392a88c963f7932cd7c5f681a204c24eaacdcc0374c4b",
+        "retrieved_at": "2026-11-11T19:46:47.149076+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312513431957/d601967d10q.htm",
+        "file": "CUSIP_609207105_0001193125-13-431957_primary.htm",
+        "bytes": 1328622,
+        "sha256": "9d760b945a0ec43e8d7867836f4f2f77432777f34a50ad0f3ebcb410892946a4",
+        "retrieved_at": "2026-11-11T19:56:50.175042+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312513431957/0001193125-13-431957-index.htm",
+        "file": "CUSIP_609207105_0001193125-13-431957_index.htm",
+        "bytes": 11653,
+        "sha256": "c4ba4de0151dbed79fbbf5164aee3f08e5cfb84a68f3e57fb9f2c3427c4c592c",
+        "retrieved_at": "2026-11-11T19:56:49.403501+00:00"
+      },
+      "source_company_name": "Mondelez International, Inc."
+    },
+    {
+      "security_id": "CUSIP:615369105",
+      "issuer_id": "CIK:0001059556",
+      "formation_ticker": "MCO",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312513074571/d447202d10k.htm",
+        "file": "CUSIP_615369105_0001193125-13-074571_primary.htm",
+        "bytes": 2283615,
+        "sha256": "b0442e0818fb4a553db12cb44e7c97ae1faca858be87d7158743c9762c045ed4",
+        "retrieved_at": "2026-11-11T19:46:50.217120+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312513074571/0001193125-13-074571-index.htm",
+        "file": "CUSIP_615369105_0001193125-13-074571_index.htm",
+        "bytes": 13765,
+        "sha256": "b6a2753df7c158dc9e6983d2b459cb041ea12ec6624b8e5f30f7e76556d0006b",
+        "retrieved_at": "2026-11-11T19:46:49.450211+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312513420742/d615065d10q.htm",
+        "file": "CUSIP_615369105_0001193125-13-420742_primary.htm",
+        "bytes": 1456351,
+        "sha256": "4211269e8fcc7481fd6488d250496839e30b80c58b95a6f1306a6d0df4c5535d",
+        "retrieved_at": "2026-11-11T19:56:52.517617+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312513420742/0001193125-13-420742-index.htm",
+        "file": "CUSIP_615369105_0001193125-13-420742_index.htm",
+        "bytes": 11478,
+        "sha256": "8a257649ae12da2d289286cb3eecd2315256b506cc3559eebe8e5a3c18c63ee7",
+        "retrieved_at": "2026-11-11T19:56:51.376379+00:00"
+      },
+      "source_company_name": "MOODYS CORP /DE/"
+    },
+    {
+      "security_id": "CUSIP:637071101",
+      "issuer_id": "CIK:0001021860",
+      "formation_ticker": "NOV",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312513070840/d458841d10k.htm",
+        "file": "CUSIP_637071101_0001193125-13-070840_primary.htm",
+        "bytes": 1869661,
+        "sha256": "61cf5c6647cdfdff4528edf556d45b5d7474e577da0f6d487c0d0be683ae395f",
+        "retrieved_at": "2026-11-11T19:46:52.694479+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312513070840/0001193125-13-070840-index.htm",
+        "file": "CUSIP_637071101_0001193125-13-070840_index.htm",
+        "bytes": 12973,
+        "sha256": "38d72b13fa3b3674b6f9b6612e9de5abe393c67964dee50ccf4c0066116dc471",
+        "retrieved_at": "2026-11-11T19:46:51.892206+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312513425087/d597110d10q.htm",
+        "file": "CUSIP_637071101_0001193125-13-425087_primary.htm",
+        "bytes": 622589,
+        "sha256": "056c05301307973930529702d1b946045c968e86df7bc45d632ff78ecf5c29e5",
+        "retrieved_at": "2026-11-11T19:56:54.597162+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312513425087/0001193125-13-425087-index.htm",
+        "file": "CUSIP_637071101_0001193125-13-425087_index.htm",
+        "bytes": 11989,
+        "sha256": "6aff8b4fba9d31e28fdce3686c3b75c574dd83867042ed6bc06eec715966f89d",
+        "retrieved_at": "2026-11-11T19:56:53.909296+00:00"
+      },
+      "source_company_name": "NATIONAL OILWELL VARCO INC"
+    },
+    {
+      "security_id": "CUSIP:718546104",
+      "issuer_id": "CIK:0001534701",
+      "formation_ticker": "PSX",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm",
+        "file": "CUSIP_718546104_0001534701-13-000006_primary.htm",
+        "bytes": 4730702,
+        "sha256": "056a0889a1f37861f38f01545e2fc925d0971aeb4d5b9a790a90d0bd1d7c93b3",
+        "retrieved_at": "2026-11-11T19:46:55.072175+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/0001534701-13-000006-index.htm",
+        "file": "CUSIP_718546104_0001534701-13-000006_index.htm",
+        "bytes": 16642,
+        "sha256": "e0f08e159debedf5b93abf85762e0574acffd73835c2edec164ada515f1c501b",
+        "retrieved_at": "2026-11-11T19:46:54.147021+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000022/psx-2013930x10q.htm",
+        "file": "CUSIP_718546104_0001534701-13-000022_primary.htm",
+        "bytes": 2119755,
+        "sha256": "8bdea5841586963784052d23f887e3dcb068520101140e83276224ddb81d9b18",
+        "retrieved_at": "2026-11-11T19:56:56.232936+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000022/0001534701-13-000022-index.htm",
+        "file": "CUSIP_718546104_0001534701-13-000022_index.htm",
+        "bytes": 11727,
+        "sha256": "efeb223ba7d82644a2590cee3d5323cf31180924be30d316cc4f8ca7ec21b68b",
+        "retrieved_at": "2026-11-11T19:56:55.494466+00:00"
+      },
+      "source_company_name": "Phillips 66"
+    },
+    {
+      "security_id": "CUSIP:740189105",
+      "issuer_id": "CIK:0000079958",
+      "formation_ticker": "PCP",
+      "incorporation_state": "Oregon",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/79958/000007995813000018/pcp2013053010k.htm",
+        "file": "CUSIP_740189105_0000079958-13-000018_primary.htm",
+        "bytes": 3774217,
+        "sha256": "b96b294192b8f3425b7f4cb8101ebb7e929f3ef292788339618c94b9581873e4",
+        "retrieved_at": "2026-11-11T19:46:58.427229+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/79958/000007995813000018/0000079958-13-000018-index.htm",
+        "file": "CUSIP_740189105_0000079958-13-000018_index.htm",
+        "bytes": 14220,
+        "sha256": "516de48272e8e99fd19138d09740b80cf4fe8742ad8e2429ca5773e22cb86ff8",
+        "retrieved_at": "2026-11-11T19:46:57.523854+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/79958/000007995813000042/pcp2013092910-q.htm",
+        "file": "CUSIP_740189105_0000079958-13-000042_primary.htm",
+        "bytes": 1289589,
+        "sha256": "1c4d3aa16295646eea75ab03ed1e1e3bcc9c4eca6176f62264b10bd078d1ba89",
+        "retrieved_at": "2026-11-11T19:56:58.236627+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/79958/000007995813000042/0000079958-13-000042-index.htm",
+        "file": "CUSIP_740189105_0000079958-13-000042_index.htm",
+        "bytes": 11596,
+        "sha256": "f85beeb888e7f55dd0f6a88ceec7a6e530ce971b3fca6b2046ef4f20cde5bb17",
+        "retrieved_at": "2026-11-11T19:56:57.503343+00:00"
+      },
+      "source_company_name": "PRECISION CASTPARTS CORP"
+    },
+    {
+      "security_id": "CUSIP:742718109",
+      "issuer_id": "CIK:0000080424",
+      "formation_ticker": "PG",
+      "incorporation_state": "Ohio",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000063/fy201310kannualreport.htm",
+        "file": "CUSIP_742718109_0000080424-13-000063_primary.htm",
+        "bytes": 2841796,
+        "sha256": "f072e437b8168a1e9aac213b239d2ce4f46ef9141faadd9a122ba41b98900824",
+        "retrieved_at": "2026-11-11T19:47:01.198694+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000063/0000080424-13-000063-index.htm",
+        "file": "CUSIP_742718109_0000080424-13-000063_index.htm",
+        "bytes": 14790,
+        "sha256": "8245d816768fe345394edf61927c83d84bd62e9ae028c6e6c94a8c72f6723d7d",
+        "retrieved_at": "2026-11-11T19:47:00.391697+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000089/jas13quarterlyreport.htm",
+        "file": "CUSIP_742718109_0000080424-13-000089_primary.htm",
+        "bytes": 968535,
+        "sha256": "19630b3f0bb7191ace42c7fdea9159956fec9019191926ed0cc5244ac233ac68",
+        "retrieved_at": "2026-11-11T19:57:00.066677+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000089/0000080424-13-000089-index.htm",
+        "file": "CUSIP_742718109_0000080424-13-000089_index.htm",
+        "bytes": 13362,
+        "sha256": "eb7780838778c9277d2983a869324a3a36877c4e3ee9ec9a0261efad8a2014d3",
+        "retrieved_at": "2026-11-11T19:56:59.202191+00:00"
+      },
+      "source_company_name": "PROCTER & GAMBLE Co"
+    },
+    {
+      "security_id": "CUSIP:85571Q102",
+      "issuer_id": "CIK:0001507934",
+      "formation_ticker": "STRZA",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1507934/000150793413000015/starz_10-kx12312012.htm",
+        "file": "CUSIP_85571Q102_0001507934-13-000015_primary.htm",
+        "bytes": 2889496,
+        "sha256": "ae9c1dfe0763b0882bf7dd4c3f7f0e96d52035e116a82b9d0fd4bbfcff3342ac",
+        "retrieved_at": "2026-11-11T19:47:04.533394+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1507934/000150793413000015/0001507934-13-000015-index.htm",
+        "file": "CUSIP_85571Q102_0001507934-13-000015_index.htm",
+        "bytes": 14373,
+        "sha256": "e1f2cb2737eecc7c69c1b029ec8fbcdd928b682b8ea116c99f6cfc824373c511",
+        "retrieved_at": "2026-11-11T19:47:02.747662+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1507934/000150793413000037/starz_10-qx09302013.htm",
+        "file": "CUSIP_85571Q102_0001507934-13-000037_primary.htm",
+        "bytes": 1106528,
+        "sha256": "26a62b8ce1241250b9dbbabe6dec35443736bafd56777324b7febc92ea02dcc7",
+        "retrieved_at": "2026-11-11T19:57:01.740414+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1507934/000150793413000037/0001507934-13-000037-index.htm",
+        "file": "CUSIP_85571Q102_0001507934-13-000037_index.htm",
+        "bytes": 12900,
+        "sha256": "211cc80747084856ff7182eb4bc2668512cb052c809c05e70e391023c81ef6e3",
+        "retrieved_at": "2026-11-11T19:57:01.009618+00:00"
+      },
+      "source_company_name": "Starz"
+    },
+    {
+      "security_id": "CUSIP:891027104",
+      "issuer_id": "CIK:0000320335",
+      "formation_ticker": "TMK",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320335/000119312513084290/d424244d10k.htm",
+        "file": "CUSIP_891027104_0001193125-13-084290_primary.htm",
+        "bytes": 3141532,
+        "sha256": "2d4d401fb3b4170d49b6d3f452f233bcd558f4041c9560da1f418e26af05b017",
+        "retrieved_at": "2026-11-11T19:47:07.281846+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320335/000119312513084290/0001193125-13-084290-index.htm",
+        "file": "CUSIP_891027104_0001193125-13-084290_index.htm",
+        "bytes": 19499,
+        "sha256": "24d6c1425bbb70d437281d8bab65ce97ee8f395718b09904b9d6630623b08179",
+        "retrieved_at": "2026-11-11T19:47:06.127119+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320335/000119312513434167/d590980d10q.htm",
+        "file": "CUSIP_891027104_0001193125-13-434167_primary.htm",
+        "bytes": 1237381,
+        "sha256": "a60ac763f2490b881d2ae23e9fb0ffb1d560456a2f0fdcbc2dca77121b6edc11",
+        "retrieved_at": "2026-11-11T19:57:03.337413+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320335/000119312513434167/0001193125-13-434167-index.htm",
+        "file": "CUSIP_891027104_0001193125-13-434167_index.htm",
+        "bytes": 11949,
+        "sha256": "c922b7a074ece5a8dae2ef673e4508b6cba889d9edd1312e04a43a9b43ccda9e",
+        "retrieved_at": "2026-11-11T19:57:02.633314+00:00"
+      },
+      "source_company_name": "TORCHMARK CORP"
+    },
+    {
+      "security_id": "CUSIP:902973304",
+      "issuer_id": "CIK:0000036104",
+      "formation_ticker": "USB",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513071069/d445313d10k.htm",
+        "file": "CUSIP_902973304_0001193125-13-071069_primary.htm",
+        "bytes": 229686,
+        "sha256": "a9365d69c70c36c2d739a5ebb08a3c94f3a817b6d57b14fe447ebace6112bd70",
+        "retrieved_at": "2026-11-11T19:47:09.950040+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513071069/0001193125-13-071069-index.htm",
+        "file": "CUSIP_902973304_0001193125-13-071069_index.htm",
+        "bytes": 13534,
+        "sha256": "baf18331fd6005ed6da6cf2b91b7510ada84a5765d42a817195ce63ab759bd15",
+        "retrieved_at": "2026-11-11T19:47:09.226518+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513422783/d595135d10q.htm",
+        "file": "CUSIP_902973304_0001193125-13-422783_primary.htm",
+        "bytes": 3421326,
+        "sha256": "052f95801e73658dda3a21df85e835d45beffa4107d6d4b7dbbb8b471aa9b143",
+        "retrieved_at": "2026-11-11T19:57:05.199131+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312513422783/0001193125-13-422783-index.htm",
+        "file": "CUSIP_902973304_0001193125-13-422783_index.htm",
+        "bytes": 12350,
+        "sha256": "02612cdd1eeb161a0fffb64e47e84ad6db8a1382fd375f7c0fed6d8b870c4317",
+        "retrieved_at": "2026-11-11T19:57:04.439967+00:00"
+      },
+      "source_company_name": "US BANCORP \\DE\\"
+    },
+    {
+      "security_id": "CUSIP:903293405",
+      "issuer_id": "CIK:0000757011",
+      "formation_ticker": "USG",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/757011/000075701113000023/usg-12312012x10k.htm",
+        "file": "CUSIP_903293405_0000757011-13-000023_primary.htm",
+        "bytes": 3309387,
+        "sha256": "23f6cf21992c5e699982af1f0dce10b2ab43071144e8af7c9866e6899c364f7f",
+        "retrieved_at": "2026-11-11T19:47:11.555732+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/757011/000075701113000023/0000757011-13-000023-index.htm",
+        "file": "CUSIP_903293405_0000757011-13-000023_index.htm",
+        "bytes": 14726,
+        "sha256": "65a7e4998930d67340858184dd74c285e992d0e288b91c60c55f4a5139b99d85",
+        "retrieved_at": "2026-11-11T19:47:10.774043+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/757011/000075701113000059/usg10-q9302013_q3.htm",
+        "file": "CUSIP_903293405_0000757011-13-000059_primary.htm",
+        "bytes": 1589221,
+        "sha256": "94b6518ab8042eb94525cdae0a9f0951188d3f7871fa4310255dd36cca0f66f6",
+        "retrieved_at": "2026-11-11T19:57:07.817378+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/757011/000075701113000059/0000757011-13-000059-index.htm",
+        "file": "CUSIP_903293405_0000757011-13-000059_index.htm",
+        "bytes": 12160,
+        "sha256": "24e277fdf48d3718d7a3bab91c2d8c59892bbc525b9d2c98d7ce79fb202b094e",
+        "retrieved_at": "2026-11-11T19:57:07.122203+00:00"
+      },
+      "source_company_name": "USG CORP"
+    },
+    {
+      "security_id": "CUSIP:911312106",
+      "issuer_id": "CIK:0001090727",
+      "formation_ticker": "UPS",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000005/ups-12312012x10k.htm",
+        "file": "CUSIP_911312106_0001090727-13-000005_primary.htm",
+        "bytes": 4045334,
+        "sha256": "9eb71c295e5786c72147ab64ccf9d4068994d55cc345cbd5dfba49714702e43a",
+        "retrieved_at": "2026-11-11T19:47:14.039938+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000005/0001090727-13-000005-index.htm",
+        "file": "CUSIP_911312106_0001090727-13-000005_index.htm",
+        "bytes": 16152,
+        "sha256": "df76529f3d3f9cfc62c3195775f8782fa0ca15c0e3c26678c36abb2553c126a2",
+        "retrieved_at": "2026-11-11T19:47:13.193494+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000033/ups-9302013x10q.htm",
+        "file": "CUSIP_911312106_0001090727-13-000033_primary.htm",
+        "bytes": 2254749,
+        "sha256": "c0f771ded4fbd39af268e0fd478704a6a4bfd140be7d7fb700572c939c240f58",
+        "retrieved_at": "2026-11-11T19:57:09.529518+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072713000033/0001090727-13-000033-index.htm",
+        "file": "CUSIP_911312106_0001090727-13-000033_index.htm",
+        "bytes": 12293,
+        "sha256": "86825dbb73a31547c4b664ecede1e36faa9c1c40c5994bbe969106c1e92f9148",
+        "retrieved_at": "2026-11-11T19:57:08.808543+00:00"
+      },
+      "source_company_name": "UNITED PARCEL SERVICE INC"
+    },
+    {
+      "security_id": "CUSIP:92343E102",
+      "issuer_id": "CIK:0001014473",
+      "formation_ticker": "VRSN",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447313000006/vrsn-20121231x10k.htm",
+        "file": "CUSIP_92343E102_0001014473-13-000006_primary.htm",
+        "bytes": 2611572,
+        "sha256": "fe25ab5d0fb26cc49814474e3452ff1d9e8546fb751638bcbd58bd51c52a33db",
+        "retrieved_at": "2026-11-11T19:47:16.804905+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447313000006/0001014473-13-000006-index.htm",
+        "file": "CUSIP_92343E102_0001014473-13-000006_index.htm",
+        "bytes": 12659,
+        "sha256": "86bbcc7d858fa9935803b0902640f484c1206cb7a7b9baa1bd67c318b6ed6969",
+        "retrieved_at": "2026-11-11T19:47:15.956706+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447313000060/vrsn-2013930x10q.htm",
+        "file": "CUSIP_92343E102_0001014473-13-000060_primary.htm",
+        "bytes": 1091113,
+        "sha256": "cf6a76b1f0c76d2f49a298f60ccc1c03511ed7c0a011d256fd9c76dd2e4ba4b8",
+        "retrieved_at": "2026-11-11T19:57:11.677146+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1014473/000101447313000060/0001014473-13-000060-index.htm",
+        "file": "CUSIP_92343E102_0001014473-13-000060_index.htm",
+        "bytes": 11961,
+        "sha256": "e9d435de3226072c28855da24a9860b72e6944c18dfe1c07ea3182aaded55d46",
+        "retrieved_at": "2026-11-11T19:57:10.822357+00:00"
+      },
+      "source_company_name": "VERISIGN INC/CA"
+    },
+    {
+      "security_id": "CUSIP:92345Y106",
+      "issuer_id": "CIK:0001442145",
+      "formation_ticker": "VRSK",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312513076934/d448659d10k.htm",
+        "file": "CUSIP_92345Y106_0001193125-13-076934_primary.htm",
+        "bytes": 2368022,
+        "sha256": "0e0c1cb73a15de0b890cbc6ea88d9aa8f389480179d7100ebc0939291125f6cb",
+        "retrieved_at": "2026-11-11T19:47:19.014282+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312513076934/0001193125-13-076934-index.htm",
+        "file": "CUSIP_92345Y106_0001193125-13-076934_index.htm",
+        "bytes": 12370,
+        "sha256": "5d59efa19e1f4930ea3a034f839b4ef0bd0458cdeee09bc8a096027df1950ad9",
+        "retrieved_at": "2026-11-11T19:47:18.210488+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1442145/000144214513000010/vrsk-20130930x10q.htm",
+        "file": "CUSIP_92345Y106_0001442145-13-000010_primary.htm",
+        "bytes": 2716889,
+        "sha256": "43e040cd99a9a8e3391cdca772a7c27fd3c8e94520fac568cd60dbf67155ad38",
+        "retrieved_at": "2026-11-11T19:57:13.368238+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1442145/000144214513000010/0001442145-13-000010-index.htm",
+        "file": "CUSIP_92345Y106_0001442145-13-000010_index.htm",
+        "bytes": 11143,
+        "sha256": "a7a74de04be4893650d4a30c9f7c3d7c3df8059a35f842ddef24008fd49bfdaf",
+        "retrieved_at": "2026-11-11T19:57:12.619204+00:00"
+      },
+      "source_company_name": "Verisk Analytics, Inc."
+    },
+    {
+      "security_id": "CUSIP:92553P201",
+      "issuer_id": "CIK:0001339947",
+      "formation_ticker": "VIAB",
+      "incorporation_state": "Delaware",
+      "venue": "XNAS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1339947/000119312513441356/d622822d10k.htm",
+        "file": "CUSIP_92553P201_0001193125-13-441356_primary.htm",
+        "bytes": 1888406,
+        "sha256": "51155b46abb3568c9fb0a3034846401cbc0aea6193c3c2a8f0f5c0dafe41890d",
+        "retrieved_at": "2026-11-11T19:47:21.462753+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1339947/000119312513441356/0001193125-13-441356-index.htm",
+        "file": "CUSIP_92553P201_0001193125-13-441356_index.htm",
+        "bytes": 24821,
+        "sha256": "3aab65540f0a462b8909eb8d88ea7d394876582c38180198cf58598ebab6d96c",
+        "retrieved_at": "2026-11-11T19:47:20.655783+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1339947/000119312513316354/d568344d10q.htm",
+        "file": "CUSIP_92553P201_0001193125-13-316354_primary.htm",
+        "bytes": 732600,
+        "sha256": "22e848fd7595c707ec7501ee6967041e1ea64ede094b09d519f58e15d4ab616f",
+        "retrieved_at": "2026-11-11T19:57:15.507251+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1339947/000119312513316354/0001193125-13-316354-index.htm",
+        "file": "CUSIP_92553P201_0001193125-13-316354_index.htm",
+        "bytes": 11571,
+        "sha256": "bb5d37b5625a690fcb2c91a54ceb52efd02b16831a0d956e54cfd30d2eb2722a",
+        "retrieved_at": "2026-11-11T19:57:14.836418+00:00"
+      },
+      "source_company_name": "Viacom Inc."
+    },
+    {
+      "security_id": "CUSIP:92826C839",
+      "issuer_id": "CIK:0001403161",
+      "formation_ticker": "V",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000138410812000011/v09301210-k.htm",
+        "file": "CUSIP_92826C839_0001384108-12-000011_primary.htm",
+        "bytes": 3261629,
+        "sha256": "9c61203af7c3ccc0a46a10f3cabdf5e4d9f4d7431f2fa2217b3f6895a778b2f5",
+        "retrieved_at": "2026-11-11T19:47:23.681752+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000138410812000011/0001384108-12-000011-index.htm",
+        "file": "CUSIP_92826C839_0001384108-12-000011_index.htm",
+        "bytes": 12323,
+        "sha256": "f9d215475177a04f32bb37cb8b1f4f8fe634f93f0ac1971a61cf32c309e3510a",
+        "retrieved_at": "2026-11-11T19:47:22.821713+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316113000007/v063013form10q.htm",
+        "file": "CUSIP_92826C839_0001403161-13-000007_primary.htm",
+        "bytes": 1403660,
+        "sha256": "6af5021704469f7a8c386c32ee26e20e3325b64c6789db89a0d35545339300fb",
+        "retrieved_at": "2026-11-11T19:57:17.142726+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316113000007/0001403161-13-000007-index.htm",
+        "file": "CUSIP_92826C839_0001403161-13-000007_index.htm",
+        "bytes": 11589,
+        "sha256": "3e49659c434da8740bdbd7e144522107fb2e6a6f99e50a14e4571c903d9e2af5",
+        "retrieved_at": "2026-11-11T19:57:16.436331+00:00"
+      },
+      "source_company_name": "VISA INC."
+    },
+    {
+      "security_id": "CUSIP:92927K102",
+      "issuer_id": "CIK:0001390844",
+      "formation_ticker": "WBC",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390844/000139084413000005/wbc_10kx12312012.htm",
+        "file": "CUSIP_92927K102_0001390844-13-000005_primary.htm",
+        "bytes": 2383849,
+        "sha256": "5048a0d7e1626b387d7cad2440f21f98d8410dd3f77a38e134bebc47c7d62e50",
+        "retrieved_at": "2026-11-11T19:47:27.639666+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390844/000139084413000005/0001390844-13-000005-index.htm",
+        "file": "CUSIP_92927K102_0001390844-13-000005_index.htm",
+        "bytes": 79173,
+        "sha256": "45256d7e77c1878512579192bc04acb20c33178dbba7a951565943079c759fc0",
+        "retrieved_at": "2026-11-11T19:47:26.531260+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390844/000139084413000016/wbc_10qx9302013.htm",
+        "file": "CUSIP_92927K102_0001390844-13-000016_primary.htm",
+        "bytes": 885982,
+        "sha256": "32af96dcc833eca9a3844406dee8e625818f5b1ee530a6855c16f7229b84c911",
+        "retrieved_at": "2026-11-11T19:57:19.177414+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1390844/000139084413000016/0001390844-13-000016-index.htm",
+        "file": "CUSIP_92927K102_0001390844-13-000016_index.htm",
+        "bytes": 11746,
+        "sha256": "91692a3523fde9101db710b6f563f55ccc1cdb99ca9502d6860ee1741395a20e",
+        "retrieved_at": "2026-11-11T19:57:18.204999+00:00"
+      },
+      "source_company_name": "WABCO Holdings Inc."
+    },
+    {
+      "security_id": "CUSIP:931142103",
+      "issuer_id": "CIK:0000104169",
+      "formation_ticker": "WMT",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416913000011/wmt10-k.htm",
+        "file": "CUSIP_931142103_0000104169-13-000011_primary.htm",
+        "bytes": 809446,
+        "sha256": "ed160c304c0f73a2760b3f761f8e3dd390307884f4f3cad19e31406b946f399a",
+        "retrieved_at": "2026-11-11T19:47:29.679698+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416913000011/0000104169-13-000011-index.htm",
+        "file": "CUSIP_931142103_0000104169-13-000011_index.htm",
+        "bytes": 13642,
+        "sha256": "2d940929f23e7bba39d2624b36532ae9483ba0994c36df6cbbbbe831d294a28d",
+        "retrieved_at": "2026-11-11T19:47:28.964660+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416913000037/wmt7311310-q.htm",
+        "file": "CUSIP_931142103_0000104169-13-000037_primary.htm",
+        "bytes": 1255231,
+        "sha256": "34da541a6cedcdb51a578eb3ddefc4f784da6d9baa05b582f39e58b0ef08a8d6",
+        "retrieved_at": "2026-11-11T19:57:20.819288+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416913000037/0000104169-13-000037-index.htm",
+        "file": "CUSIP_931142103_0000104169-13-000037_index.htm",
+        "bytes": 12109,
+        "sha256": "6a89513513522eb56a7e3272096bcb7bc75156d5448a80136b757cf4c446693a",
+        "retrieved_at": "2026-11-11T19:57:20.015471+00:00"
+      },
+      "source_company_name": "WAL MART STORES INC"
+    },
+    {
+      "security_id": "CUSIP:939640108",
+      "issuer_id": "CIK:0000104889",
+      "formation_ticker": "WPO",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488913000009/d10k.htm",
+        "file": "CUSIP_939640108_0000104889-13-000009_primary.htm",
+        "bytes": 4932390,
+        "sha256": "a4a1d8c98817e40e8c3e9e5c45f98d793f9546929b090ee0b82e206f01dac6e9",
+        "retrieved_at": "2026-11-11T19:47:31.327248+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488913000009/0000104889-13-000009-index.htm",
+        "file": "CUSIP_939640108_0000104889-13-000009_index.htm",
+        "bytes": 12500,
+        "sha256": "78550f239ca1b7daf2939afda95f166481eb46755aef79a3cabc8e8f9955600b",
+        "retrieved_at": "2026-11-11T19:47:30.556637+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488913000045/d10q.htm",
+        "file": "CUSIP_939640108_0000104889-13-000045_primary.htm",
+        "bytes": 2840009,
+        "sha256": "61afbf0aa1fdda055de975dd5f9bf7ee2a6dc93aad52430c555281f75401eae1",
+        "retrieved_at": "2026-11-11T19:57:22.569149+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488913000045/0000104889-13-000045-index.htm",
+        "file": "CUSIP_939640108_0000104889-13-000045_index.htm",
+        "bytes": 10929,
+        "sha256": "3140236859cf9bde26a123b40bb54194ca73b8dc4958ae5d7edcd04262e5adef",
+        "retrieved_at": "2026-11-11T19:57:21.767157+00:00"
+      },
+      "source_company_name": "WASHINGTON POST CO"
+    },
+    {
+      "security_id": "CUSIP:949746101",
+      "issuer_id": "CIK:0000072971",
+      "formation_ticker": "WFC",
+      "incorporation_state": "Delaware",
+      "venue": "XNYS",
+      "currency": "USD",
+      "decision": "eligible",
+      "evidence_scope": "Formation identity/class/domestic listing only; not price qualification",
+      "annual_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/d450230d10k.htm",
+        "file": "CUSIP_949746101_0001193125-13-078820_primary.htm",
+        "bytes": 268420,
+        "sha256": "1990d418be8c6b59fa576ff1bcbd3f679ee9187fe8a1a37a7bb2c29683bee15f",
+        "retrieved_at": "2026-11-11T19:47:33.496837+00:00"
+      },
+      "annual_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/0001193125-13-078820-index.htm",
+        "file": "CUSIP_949746101_0001193125-13-078820_index.htm",
+        "bytes": 15234,
+        "sha256": "956df55c4e1b97da468ee615ad86f87f78ca7ca42021a11aee4e063dba03f3a4",
+        "retrieved_at": "2026-11-11T19:47:32.750746+00:00"
+      },
+      "quarterly_source": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297113000576/wfc10q_20130930.htm",
+        "file": "CUSIP_949746101_0000072971-13-000576_primary.htm",
+        "bytes": 15133761,
+        "sha256": "e37448b2d7231b83f4e4c0be07b193e31a9adae4bc8c01649659a9e6f4ce4a1a",
+        "retrieved_at": "2026-11-11T19:57:24.647054+00:00"
+      },
+      "quarterly_index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297113000576/0000072971-13-000576-index.htm",
+        "file": "CUSIP_949746101_0000072971-13-000576_index.htm",
+        "bytes": 13107,
+        "sha256": "fdc64af07526f2c9b6546a98b3574129a62025975d85a37874c791628356ba9d",
+        "retrieved_at": "2026-11-11T19:57:23.598654+00:00"
+      },
+      "source_company_name": "WELLS FARGO & COMPANY/MN"
+    }
+  ],
+  "supplemental_reviews": {
+    "STRZA": "Annual body documents Jan 11, 2013 rename/spin and STRZA/STRZB trading from Jan 14; November quarterly confirms Series A/B common shares.",
+    "MEG": "Original preformation Berkshire 13D/A confirms voting common CUSIP 584404107 after November 12 reclassification; do not use stale Class A label alone.",
+    "WFC": "Quarterly identifies common stock; annual EX-13 common-share market data cite the NYSE Composite Transaction Reporting System.",
+    "XOM": "Use formation CIK 0000034088; current-master CIK differs and is not used for formation."
+  }
+}

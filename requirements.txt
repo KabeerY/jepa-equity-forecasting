@@ -1,0 +1,3 @@
+# Application and research dependencies are declared by their packages.
+-e ./code/backend
+-e ./code/modeling

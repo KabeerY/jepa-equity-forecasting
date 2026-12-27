@@ -1,0 +1,37 @@
+{
+  "schema_version": "response_v2.1",
+  "run_id": "e0_2026-11-11",
+  "accession": "0000950123-13-009777",
+  "filing_available_at": "2013-11-14T16:17:58-05:00",
+  "formation_session": "2013-11-15",
+  "reserved_years": [2021],
+  "horizons": [1, 5, 20],
+  "history_sessions": 126,
+  "maximum_auxiliary_maturity": 21,
+  "financial_training_authorized_by_data_gate": false,
+  "candidate_tickers_are_unverified_mapping_hints": true,
+  "candidate_tickers": {
+    "025816109": "AXP", "064058100": "BK", "167250109": "CBI",
+    "191216100": "KO", "20825C104": "COP", "22160K105": "COST",
+    "23918K108": "DVA", "244199105": "DE", "25470M109": "DISH",
+    "25490A309": "DTV", "30231G102": "XOM", "369604103": "GE",
+    "37045V100": "GM", "37733W105": "GSK", "459200101": "IBM",
+    "478160104": "JNJ", "50076Q106": "KRFT", "523768109": "LEE",
+    "531229102": "LMCA", "55261F104": "MTB", "57636Q104": "MA",
+    "584404107": "MEG", "609207105": "MDLZ", "615369105": "MCO",
+    "637071101": "NOV", "718546104": "PSX", "740189105": "PCP",
+    "742718109": "PG", "80105N105": "SNY", "85571Q102": "STRZA",
+    "867224107": "SU", "891027104": "TMK", "902973304": "USB",
+    "903293405": "USG", "911312106": "UPS", "92343E102": "VRSN",
+    "92345Y106": "VRSK", "92553P201": "VIAB", "92826C839": "V",
+    "92927K102": "WBC", "931142103": "WMT", "939640108": "WPO",
+    "949746101": "WFC"
+  },
+  "evidence_sources": {
+    "roster": "https://www.sec.gov/Archives/edgar/data/1067983/000095012313009777/form13fInfoTable.xml",
+    "filing_clock": "https://www.sec.gov/Archives/edgar/data/1067983/000095012313009777/0000950123-13-009777-index.htm",
+    "wmt_split": "https://corporate.walmart.com/news/2024/01/30/walmart-announces-3-for-1-stock-split",
+    "dtv_exit": "https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/directv",
+    "pcp_exit": "https://www.berkshirehathaway.com/news/jan2916.pdf"
+  }
+}

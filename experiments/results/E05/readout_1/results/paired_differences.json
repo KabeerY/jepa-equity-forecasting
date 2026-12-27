@@ -1,0 +1,386 @@
+[
+  {
+    "world": "linear",
+    "method": "joint_unrestricted",
+    "baseline": "future_only",
+    "mean_mse_delta": -4.3222838847789544e-05,
+    "seed_sd_delta": 0.00019336192646709287,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "joint_unrestricted",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 1.0076064046205484,
+    "seed_sd_delta": 0.014460015862815732,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "joint_unrestricted",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 1.010391492549651,
+    "seed_sd_delta": 0.013434150194953825,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "joint_restricted_13",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.998244027395649,
+    "seed_sd_delta": 0.014344927166684854,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "joint_restricted_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.009405600063747332,
+    "seed_sd_delta": 0.003145120136549959,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "joint_restricted_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.012190687992849836,
+    "seed_sd_delta": 0.0047521431474117385,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_13",
+    "baseline": "future_only",
+    "mean_mse_delta": -1.0028594326614733,
+    "seed_sd_delta": 0.014138376531015854,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.004790194797922953,
+    "seed_sd_delta": 0.0023107796890978016,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.007575282727025456,
+    "seed_sd_delta": 0.0025424643351836694,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_135",
+    "baseline": "future_only",
+    "mean_mse_delta": -1.0032947971825272,
+    "seed_sd_delta": 0.01448743161043255,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_135",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.0043548302768690594,
+    "seed_sd_delta": 0.0020222006078930987,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "linear",
+    "method": "fixed_interactions_135",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.007139918205971563,
+    "seed_sd_delta": 0.002179391258872576,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_unrestricted",
+    "baseline": "future_only",
+    "mean_mse_delta": 7.330396360303305e-05,
+    "seed_sd_delta": 0.00024556679570579597,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_unrestricted",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 1.0009776839624367,
+    "seed_sd_delta": 0.021659236386882923,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_unrestricted",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 1.0037809568206852,
+    "seed_sd_delta": 0.0204838713199026,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_restricted_13",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.9885414056847657,
+    "seed_sd_delta": 0.01904056933256679,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_restricted_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.012362974314068164,
+    "seed_sd_delta": 0.005777593965251948,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "joint_restricted_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.015166247172316826,
+    "seed_sd_delta": 0.006317896878038299,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_13",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.9921831335624074,
+    "seed_sd_delta": 0.020024503310296662,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.008721246436426577,
+    "seed_sd_delta": 0.0035681470166470703,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.01152451929467524,
+    "seed_sd_delta": 0.003948750686416736,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_135",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.9920700373210167,
+    "seed_sd_delta": 0.019841874781812135,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_135",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.008834342677817209,
+    "seed_sd_delta": 0.0029626928708810815,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "cubic",
+    "method": "fixed_interactions_135",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.011637615536065871,
+    "seed_sd_delta": 0.0030532113821723555,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_unrestricted",
+    "baseline": "future_only",
+    "mean_mse_delta": 8.625606868712943e-05,
+    "seed_sd_delta": 0.0001287934068524917,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_unrestricted",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 1.0047118977930225,
+    "seed_sd_delta": 0.019425153729536866,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_unrestricted",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 1.007013377726358,
+    "seed_sd_delta": 0.01949170763596698,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_restricted_13",
+    "baseline": "future_only",
+    "mean_mse_delta": 0.028110188469435738,
+    "seed_sd_delta": 0.026230529627120983,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_restricted_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 1.032735830193771,
+    "seed_sd_delta": 0.04162785435850103,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "joint_restricted_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 1.0350373101271066,
+    "seed_sd_delta": 0.04150569773840371,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_13",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.03385102050249644,
+    "seed_sd_delta": 0.07074827181732526,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.9707746212218387,
+    "seed_sd_delta": 0.06885881435423859,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.9730761011551745,
+    "seed_sd_delta": 0.06820669627844324,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_135",
+    "baseline": "future_only",
+    "mean_mse_delta": -0.9962858108074288,
+    "seed_sd_delta": 0.018707090572431657,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_135",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.008339830916906387,
+    "seed_sd_delta": 0.0039391372367950815,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "quintic",
+    "method": "fixed_interactions_135",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.010641310850242003,
+    "seed_sd_delta": 0.003382920374904706,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_unrestricted",
+    "baseline": "future_only",
+    "mean_mse_delta": 4.129460607060764e-06,
+    "seed_sd_delta": 3.294292046505801e-05,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_unrestricted",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": -0.028340374253355848,
+    "seed_sd_delta": 0.022029128383052828,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_unrestricted",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": -0.009988970268917319,
+    "seed_sd_delta": 0.004202909740442151,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_restricted_13",
+    "baseline": "future_only",
+    "mean_mse_delta": 0.01675177006323301,
+    "seed_sd_delta": 0.020837257915953675,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_restricted_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": -0.011592733650729903,
+    "seed_sd_delta": 0.030596013469477122,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "joint_restricted_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.006758670333708627,
+    "seed_sd_delta": 0.02490706947892975,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_13",
+    "baseline": "future_only",
+    "mean_mse_delta": 0.030375238753821955,
+    "seed_sd_delta": 0.01693063945910227,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_13",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.002030735039859044,
+    "seed_sd_delta": 0.024650813557041153,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_13",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.020382139024297575,
+    "seed_sd_delta": 0.02046392429974751,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_135",
+    "baseline": "future_only",
+    "mean_mse_delta": 0.03458578974584259,
+    "seed_sd_delta": 0.008589281122401435,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_135",
+    "baseline": "direct_conditional",
+    "mean_mse_delta": 0.006241286031879678,
+    "seed_sd_delta": 0.0211047874025485,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  },
+  {
+    "world": "erased_history",
+    "method": "fixed_interactions_135",
+    "baseline": "raw_history_interactions",
+    "mean_mse_delta": 0.024592690016318208,
+    "seed_sd_delta": 0.011942441773889761,
+    "scope": "Five paired synthetic seeds; descriptive, not market uncertainty."
+  }
+]

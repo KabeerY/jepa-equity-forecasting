@@ -1,0 +1,18 @@
+{
+  "orthogonal_basis_max_error": 5.097305202807509e-15,
+  "linear_update_cubic_response_cross_moment": 2.8553548414578245e-15,
+  "spectral_trap": {
+    "slow_fast_correlations": [
+      0.99,
+      0.3
+    ],
+    "two_slow_harmonic_effective_rank": 2,
+    "two_slow_harmonic_optimal_linear_prediction_mse": 0.059303990000000084,
+    "slow_and_fast_optimal_linear_prediction_mse": 0.9299000000000001,
+    "scope": "Exact covariance-whitened two-view linear-predictor example, not all JEPA losses or exact Gaussian marginal regularization."
+  },
+  "response_noise_variance": 0.25,
+  "bayes_mse_if_history_erased": 1.25,
+  "bayes_mse_if_exposure_retained": 0.25,
+  "nonlinear_worlds": "Odd unit-variance Legendre response makes the entire initial Y marginal identical across C=+1/-1. Cubic/quintic first cross moments vanish."
+}

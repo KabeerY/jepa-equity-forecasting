@@ -1,0 +1,25 @@
+{
+  "fixed_date": "2026-09-22",
+  "status": "extension_fixed_before_inspecting_factor_copula_scores",
+  "purpose": "Explore whether low-rank common statistical factors approximate the full Gaussian copula on the earlier named-ETF probe; not a graph-versus-neural-model experiment",
+  "parent_protocol": "../etf_dependence_protocol.json",
+  "parent_results": "../etf_dependence_results.json",
+  "inherited": "Exact same eight funds, input vintage, 831 origins, five-session targets, marginals, basket weights, scores, volatility filter, seeds and block-bootstrap conventions",
+  "common_factor_ranks": [1, 2, 4],
+  "correlation_estimator": "For normal-score sample correlation C, retain its r largest eigenpairs: B=V_r sqrt(Lambda_r). Set C_r=BB'+diag(1-diag(BB')), then apply the parent's 5% identity shrinkage. No parameter or rank is selected from evaluation scores.",
+  "meaning_of_rank": "Rank of shared component before diagonal idiosyncratic variance, not rank of the full correlation matrix or a count of identified economic forces",
+  "sampling": "Use identical base Gaussian draws for all ranks and the full copula at each origin and seed; reorder the identical empirical marginal samples by generated ranks",
+  "primary_contrasts": "Per-origin mean basket CRPS of each predeclared rank minus the full Gaussian copula, reporting all ranks and all parent periods",
+  "negative_controls": [
+    "Full Gaussian copula scores reproduce the saved parent result",
+    "Single-asset empirical marginals remain identical",
+    "Correlation matrices have unit diagonal and are positive definite after shrinkage",
+    "All original support and source hashes remain unchanged"
+  ],
+  "interpretation": [
+    "Exploratory follow-up motivated by already seen baseline results",
+    "No untouched test or selected winning rank",
+    "A close score does not prove equivalence or absence of higher-order structure",
+    "No causal factor, financial graph, ontology, Mamba, or JEPA validation"
+  ]
+}

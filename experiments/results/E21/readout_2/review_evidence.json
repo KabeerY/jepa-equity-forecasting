@@ -1,0 +1,2440 @@
+{
+  "M6": {
+    "existing_excitation_threshold": 0.1,
+    "fresh_pure_post_shift_covariance_check": {
+      "draws": 2048,
+      "fraction_sample_eigenvalue_at_least_point1": 0.4375,
+      "not_the_old_mixed_pre_post_monitoring_support_rate": true,
+      "observations_per_draw": 126,
+      "seed": 20261117
+    },
+    "frozen_qualification": {
+      "FIXED": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": true,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "MARKET_JEPA": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": true,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "SUP": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": true,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "bayesian_change_point": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": false,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "discounted": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": false,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "rolling": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": false,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      },
+      "shrunk": {
+        "economic_identity_qualified": false,
+        "false_alert_gate": false,
+        "power_gate": false,
+        "support_gate": false,
+        "synthetic_screen_pass": false
+      }
+    },
+    "frozen_test_worlds": {
+      "FIXED": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9376550099206349,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9536830357142857,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9516989087301587,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.2601066468253968,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "any_alert_rate": 0.015625,
+          "detected_within_90_rate": 0.0078125,
+          "detection_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": 88.0,
+          "risk_support_fraction": 0.8892609126984127,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.32493179563492064,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.726624503968254,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9506448412698412,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9468315972222222,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9513578869047619,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "MARKET_JEPA": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9245411706349207,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9540550595238095,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9490947420634921,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "any_alert_rate": 0.0078125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.2523561507936508,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "any_alert_rate": 0.015625,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": 59.5,
+          "risk_support_fraction": 0.8793712797619047,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.3111669146825397,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.7470858134920635,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9498697916666667,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9450644841269842,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.9485677083333334,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "SUP": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.7792038690476191,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.8700396825396826,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.8375496031746031,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.16105530753968256,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "any_alert_rate": 0.0078125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": null,
+          "risk_support_fraction": 0.8354414682539684,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.1935453869047619,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.6711619543650794,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.8573288690476191,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.8037264384920635,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.8389756944444444,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "bayesian_change_point": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            0.02673986088319332,
+            0.10858616671355914
+          ],
+          "any_alert_rate": 0.0546875,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 46.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.7109375,
+          "detected_within_90_rate": 0.515625,
+          "detection_CI95": [
+            0.42986091219393446,
+            0.6004785254342495
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 33.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.09375,
+          "detected_within_90_rate": 0.0234375,
+          "detection_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 42.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            0.021657548893279907,
+            0.09849875988938049
+          ],
+          "any_alert_rate": 0.046875,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 53.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.016798363055950206,
+            0.08818822691261813
+          ],
+          "any_alert_rate": 0.0390625,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.9066840277777777,
+          "median_delay": null,
+          "risk_support_fraction": 0.9066840277777777,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            0.048662628996882715,
+            0.147342273856238
+          ],
+          "any_alert_rate": 0.0859375,
+          "detected_within_90_rate": 0.0078125,
+          "detection_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 77.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.7849082341269842,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            0.021657548893279907,
+            0.09849875988938049
+          ],
+          "any_alert_rate": 0.046875,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0546875,
+          "detected_within_90_rate": 0.046875,
+          "detection_CI95": [
+            0.021657548893279907,
+            0.09849875988938049
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 53.5,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "discounted": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            0.012218067575115642,
+            0.07759880357936064
+          ],
+          "any_alert_rate": 0.03125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.875,
+          "detected_within_90_rate": 0.8125,
+          "detection_CI95": [
+            0.7361492727731167,
+            0.8706394797905659
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 43.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0625,
+          "detected_within_90_rate": 0.03125,
+          "detection_CI95": [
+            0.012218067575115642,
+            0.07759880357936064
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 71.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "any_alert_rate": 0.0078125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.03200654206938657,
+            0.11848920434145796
+          ],
+          "any_alert_rate": 0.0625,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": null,
+          "risk_support_fraction": 0.9066840277777777,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            0.012218067575115642,
+            0.07759880357936064
+          ],
+          "any_alert_rate": 0.03125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.7849082341269842,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 68.5,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "rolling": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 1.0,
+          "detected_within_90_rate": 0.9609375,
+          "detection_CI95": [
+            0.9118117730873819,
+            0.9832016369440498
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 49.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.265625,
+          "detected_within_90_rate": 0.046875,
+          "detection_CI95": [
+            0.021657548893279907,
+            0.09849875988938049
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 71.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "any_alert_rate": 0.015625,
+          "detected_within_90_rate": 0.0078125,
+          "detection_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 75.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": null,
+          "risk_support_fraction": 0.03686135912698413,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            0.09083896111136737,
+            0.2113539734403978
+          ],
+          "any_alert_rate": 0.140625,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 58.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0078125,
+          "detection_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": 15.0,
+          "risk_support_fraction": 0.7849082341269842,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            0.04298691065341302,
+            0.13784827338561562
+          ],
+          "any_alert_rate": 0.078125,
+          "detected_within_90_rate": 0.015625,
+          "detection_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 84.5,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.1171875,
+          "detected_within_90_rate": 0.046875,
+          "detection_CI95": [
+            0.021657548893279907,
+            0.09849875988938049
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 79.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "any_alert_rate": 0.015625,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      },
+      "shrunk": {
+        "common_slope": {
+          "annual_false_alert_CI95": [
+            0.012218067575115642,
+            0.07759880357936064
+          ],
+          "any_alert_rate": 0.03125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_residual_scale": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.875,
+          "detected_within_90_rate": 0.8125,
+          "detection_CI95": [
+            0.7361492727731167,
+            0.8706394797905659
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 43.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "issuer_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.09375,
+          "detected_within_90_rate": 0.0546875,
+          "detection_CI95": [
+            0.02673986088319332,
+            0.10858616671355914
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 74.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "market_volatility": {
+          "annual_false_alert_CI95": [
+            0.0013803963628788857,
+            0.04292731834932121
+          ],
+          "any_alert_rate": 0.0078125,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "missingness": {
+          "annual_false_alert_CI95": [
+            0.02673986088319332,
+            0.10858616671355914
+          ],
+          "any_alert_rate": 0.0546875,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7691592261904763,
+          "median_delay": null,
+          "risk_support_fraction": 0.9066840277777777,
+          "trials": 128
+        },
+        "nonlinear_environment": {
+          "annual_false_alert_CI95": [
+            0.02673986088319332,
+            0.10858616671355914
+          ],
+          "any_alert_rate": 0.0546875,
+          "detected_within_90_rate": 0.0234375,
+          "detection_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 65.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "observed_correlation": {
+          "annual_false_alert_CI95": [
+            0.004295359707748747,
+            0.055182073818543405
+          ],
+          "any_alert_rate": 0.015625,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.7849082341269842,
+          "median_delay": null,
+          "risk_support_fraction": 0.7849082341269842,
+          "trials": 128
+        },
+        "omitted_correlation": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "sector_slope": {
+          "annual_false_alert_CI95": null,
+          "any_alert_rate": 0.0546875,
+          "detected_within_90_rate": 0.0234375,
+          "detection_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": 72.0,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "stable": {
+          "annual_false_alert_CI95": [
+            0.008002271440112167,
+            0.06664488090027204
+          ],
+          "any_alert_rate": 0.0234375,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 1.0,
+          "median_delay": null,
+          "risk_support_fraction": 1.0,
+          "trials": 128
+        },
+        "weak_excitation": {
+          "annual_false_alert_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "any_alert_rate": 0.0,
+          "detected_within_90_rate": 0.0,
+          "detection_CI95": [
+            -1.734723475976807e-18,
+            0.029137995898108032
+          ],
+          "mean_support_fraction": 0.0,
+          "median_delay": null,
+          "risk_support_fraction": 0.0,
+          "trials": 128
+        }
+      }
+    },
+    "illustrative_mean_shift_not_a_replay": {
+      "252_window_expected_fraction_replaced_in_90": 0.35714285714285715,
+      "driver_std": 0.01,
+      "existing_rolling_threshold": 0.25584354834070877,
+      "fully_adapted_normalized_effect": 0.37500000000000006,
+      "idealized_90_day_normalized_effect": 0.13392857142857145,
+      "noise_std": 0.012,
+      "slope_shift": 0.45
+    },
+    "neural_calibration_by_world": {
+      "common_slope": {
+        "mean_median": 0.22693140956082258,
+        "mean_q975": 0.36116127178475893,
+        "risk_median": 0.910530149936676,
+        "risk_q975": 2.6218314170837376
+      },
+      "market_volatility": {
+        "mean_median": 0.24501266484877318,
+        "mean_q975": 0.4114515370642131,
+        "risk_median": 0.7130181789398193,
+        "risk_q975": 2.9822332501411424
+      },
+      "missingness": {
+        "mean_median": 0.9350178967113735,
+        "mean_q975": 1.655417935267134,
+        "risk_median": 0.8256363272666931,
+        "risk_q975": 2.696245574951172
+      },
+      "nonlinear_environment": {
+        "mean_median": 0.2555695780637762,
+        "mean_q975": 0.3760367179191375,
+        "risk_median": 0.7031044363975525,
+        "risk_q975": 2.404707485437393
+      },
+      "observed_correlation": {
+        "mean_median": 0.22816116153349408,
+        "mean_q975": 0.34594387489521733,
+        "risk_median": 0.6938695907592773,
+        "risk_q975": 2.034595811367035
+      },
+      "omitted_correlation": {
+        "mean_median": 0.2447770415859899,
+        "mean_q975": 0.3874593162524579,
+        "risk_median": 0.666413426399231,
+        "risk_q975": 2.1580309510230986
+      },
+      "stable": {
+        "mean_median": 0.22589256586636275,
+        "mean_q975": 0.3287875671650291,
+        "risk_median": 0.6752457022666931,
+        "risk_q975": 2.3195401608943933
+      },
+      "weak_excitation": {
+        "mean_median": 0.0,
+        "mean_q975": 0.0,
+        "risk_median": 0.0,
+        "risk_q975": 0.0
+      }
+    },
+    "observed_correlation_population_min_eigenvalue": 0.09999999999999992,
+    "oracle_residual_counterexamples_standardized_units": [
+      {
+        "beta": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "diagonal_subtraction_residual_variance": 2.8,
+        "full_covariance_subtraction_residual_variance": 1.0,
+        "true_residual_variance": 1.0,
+        "true_total_variance": 4.8
+      },
+      {
+        "beta": [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "diagonal_subtraction_residual_variance": -0.8,
+        "full_covariance_subtraction_residual_variance": 1.0,
+        "true_residual_variance": 1.0,
+        "true_total_variance": 1.2
+      }
+    ],
+    "planted_risk_scale_ratio": 2,
+    "risk_threshold_equivalent_relative_scale_ratio": 11.64610022156028,
+    "thresholds_reproduced": {
+      "FIXED": [
+        1.1211537946926822,
+        2.4697782814502713
+      ],
+      "MARKET_JEPA": [
+        1.1260407505687808,
+        2.454971379041671
+      ],
+      "SUP": [
+        1.1632067807763535,
+        2.6250387191772453
+      ],
+      "bayesian_change_point": [
+        8.659762113237136,
+        0.7926752100651757
+      ],
+      "discounted": [
+        0.8840849263260293,
+        0.6512524743762069
+      ],
+      "rolling": [
+        0.25584354834070877,
+        0.22000909087480858
+      ],
+      "shrunk": [
+        0.4971806180950211,
+        0.6512524743762069
+      ]
+    },
+    "top_13_mean_calibration_worlds": {
+      "missingness": 13
+    }
+  },
+  "admitted_R": {
+    "context": [
+      "equity",
+      "duration",
+      "credit",
+      "equity_std_20",
+      "duration_std_20",
+      "credit_std_20",
+      "log_vix",
+      "log_vix3m_over_vix"
+    ],
+    "dimensions": [
+      12,
+      8,
+      8
+    ],
+    "facts": [
+      "cash_assets",
+      "complete_debt_assets",
+      "operating_margin",
+      "revenue_change",
+      "operating_cash_flow_annual_assets",
+      "operating_cash_flow_quarter_assets",
+      "capex_annual_assets",
+      "capex_quarter_assets"
+    ],
+    "filing_memory": 0,
+    "source_use": "approximate current-constituent, modern-vintage retrospective capital-price panel; known-close issue clock; no trading P&L qualification",
+    "stock": [
+      "capital_return_1",
+      "capital_std_20",
+      "quote_high_low_range",
+      "capital_drawdown_60",
+      "equity_loading_252",
+      "duration_loading_252",
+      "credit_loading_252",
+      "residual_std_252",
+      "log_relative_volume_20",
+      "log_dollar_volume",
+      "log_impact_20",
+      "opening_gap"
+    ]
+  },
+  "input_sha256": {
+    "artifacts/research/worldline_final_2026-11-16_v1/F0/PASS.json": "05e673e17cabfe0a981a5de75cff727691141516fd13940631f5b175b93f7aa5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_0.json": "058f28e32ff175dbc6042d31f2a561962b55a2c83acd8548d6bfd60ad39b0207",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_1.json": "ad5024f117bef896fad780da7059ab7f456f8e1631690bf7d7e553e914fa1f7a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_10.json": "c3454739984759b793d7e38c670b832fd72b893cfdb15a1074bcc6238d4ec970",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_11.json": "a3a86de65341170c5f5c56785edfd3701b5d91a8561be9d201c7bec61788102c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_12.json": "f0fcde80cb8862b4174efcccf2d77a05243c61b74f661c0696e0de833facdf54",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_13.json": "8d3e94ee4958fc44612ffe296ec2e7b832e57631d0ea42b8db3454f514192985",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_14.json": "1b1d311dc52bd2aef76799f4065607d0dc3ea56cccb89cf41b3c27d3f67410e9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_15.json": "cb5819e63b6be419c550d006b78ce9c6304a506a93e931168ccc99dc5caae801",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_16.json": "0af5d16928bf18a50be18ac08e8e0e5d32b3d17ceeab16f01089662accb5d5b6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_17.json": "45b50aabdc21ddb662120434a529872387359442888f3ace71fd5d1354e358a3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_18.json": "af29f625dc8bc4a8e5b31e07a1c2aa00127ed78e80b1dc0fce6f519a7580f670",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_19.json": "6a7c0042a8fb8e9eea1afaf94b29070c4d6d741cf3ed6a2594a6d34db3f7a19b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_2.json": "1ce0a6cee2857cb4257809ad91df66fbab5e3ab8384687aa81b3fc01bed56dce",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_20.json": "550775460520d32ee2a4fcb4aca57d2d0a7d8228423e47ce168931de7cedfca8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_21.json": "1b4db7941adb5395991f356c439beac89914fa88f5ff82dbb578ada06ef8df80",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_22.json": "6c5dae8569c5ebc16ebbb07a9e5e63dc98c7462c89d26e10e5a56864b97220ba",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_23.json": "685c9947ae97ad9ddec48cef6f71cc02f401b730748661c6b9bb5a6d8b279734",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_24.json": "860d2259d3077730d686af7e9a002f047522092d93646c609255804497431a6b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_25.json": "75d49046b9359bbaa3f541b9ab80f6fd050480ab0c92b00798ae51f7252a75a7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_26.json": "4e42acbe4e3a38b8f57aa2618ad6fc8f95d284fdc828d539f9d060091218c85d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_27.json": "ccf5cc037c6cecb5f2bcf6b30450dbae7ea5321ba1ddbcbeabc990b49a5f080e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_28.json": "633c8e7628a52b1b12ebc4b49d8da74b92e0ce66504e6d9f18f92bf6d6da5fcd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_29.json": "9db9c9a192d8b8aa3e1c98a952d3fe41c63b989462c2e5bcc0abca16bb03c8c5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_3.json": "4914995b8a59e46726ef67df241e45a3b9297b58b935da442a22eb9598d19059",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_30.json": "573422b22d144ea1d3474829d410c66a5fe0fe2f123b90dafe74c78a3823060b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_31.json": "62970d5f165876ac135cf9a27e594f53fd1ece380c4c893fe1cef382ac054172",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_32.json": "6a80b693e88778e07326945cc667778393e719b30175607f4f799d2870acc3b7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_33.json": "13b3b6d01074a172665b09e950588804cabfcfbae922c2054261970db0b80778",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_34.json": "55c8c7c6d67c2b3872be3f90d5fa1da01e931acecc2ef252b1a1dc81068de066",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_35.json": "05c36166e45adf3d59a3a19e38e758b6ee994aaeae5ccc3b42e2321c6a9f9bab",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_36.json": "6ce54202fbe2b39527856e3f4aebbd36807e2f9b62e6d7645fc130b8d25d4244",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_37.json": "29c4ac0a89c4017c3a639cabcff45ec0386965db05da8d065814d27574f4b1f5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_38.json": "c1a915b4c4aa75f072aaf34295eba70e6f957617d0684ff3af08e22d087c6998",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_39.json": "875b958b9b8bbb21b27e9756d132565c8470c661f90b0f10b0ec883210cc3b83",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_4.json": "e4c3bdb9b4e39c112413cc7383a6cc4ca8635ada330c7c0a0aff3b6a0a71307c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_40.json": "856fc772ccc07ecb927115360af5b5d207e676d1e4b27fae0ea1f5df1f459b53",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_41.json": "4a59e8b65257d0a1949c5b7b87c14b4dbf8dfc1e5aac6acf08e0cf62ce57197c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_42.json": "f429715381d0f62e03e31399b6ca0f4c2fc9206ad4a676cf7a7841f7fdacd375",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_43.json": "9a03142327e656037bf1bd8d9525b2a8df2e4412270f44dfd1631ab863ec0954",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_44.json": "699916bdda6770a697512ace17dad02c61e5b0989251bf5aadf728954a298325",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_45.json": "cb1d9f9424f9553573386c0ad3c573c63280458c7b6ebd7d0a1a36761a901d13",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_46.json": "74ff61c2fafcf7d8c1459db23516d4d26ec986d9360c1f17eeb0e641b62210ed",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_47.json": "43f864b30e029d55a259149d489a067563ded1501a1c4384b67ec44f2015f10c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_48.json": "f19ec0abfe4cdcc7ba0a02fc67e8e44c21129bbb0afed327a1639180291b48b0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_49.json": "2bcfbbef494294b741226016e35214b09c46789778c6f0486a327d5edbf50cff",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_5.json": "a61bc1fedc6a14150408a4e2906f356b99bb442523c75338427a4751a7ff2804",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_50.json": "659e7d5aa9f4bf29267cecd87062e4a3d4d0f5898fdd92c674f86578519cfa8a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_51.json": "7d8c05c318ce56d13ed5af41924cafb88a2c877b1df85cc924ffd6ccb83855fb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_52.json": "8530afca3d3ebb5ab4bd5e296b643d74310d45bf76b8391c0c3977d205249f64",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_53.json": "fedaa878cdcd320d93948937846a31b3585029a225c9c17b196dfeea3944726a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_54.json": "5177554e837d1ba46b25790840c22a53ee45e75d4e80a6e631a74190692822a6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_55.json": "fa1c6bc200c4df220391512817715b07ed67e3378a774e7ce2e522bcac69d471",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_56.json": "9f7685a7e62df6fa2803a44db1e7e63fd8bdb881e633c653854e3923ee9c4fa3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_57.json": "eeecd0fad7d0a6fceb3dd44d4bed6bd2099db9095316c613c0d04726b7a64121",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_58.json": "9cc6ef94c59dc233ab1aeb441971ed76a88233274f8fa076c77c218fe2d65345",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_59.json": "2b522ec23ce36412f514c397e0f7963268149fa42ec3aae1af975bf06e6a92ac",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_6.json": "5668c8e10c79eeb48d265f9911eb09329cdd926fff8cfd9e617886972430be33",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_60.json": "16f77953d554cace136630e0446f14397768db382fa2b8f5e5391e9640b3d8c6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_61.json": "728b805e4dd6a9d4ab8fa1ee4a5ed826de8e228c7129cd8aee5fc9bc82342e89",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_62.json": "2b4e2d620464f03cd0af725fe3ee6dbb0f72ecff3e1cec2acd5210223571132b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_63.json": "3354a9b6d8489394631864247c1568987e59b8fcfb0eca55e8a66c292e5b99c0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_7.json": "a7876a3ff7dc552f8109ec44a116146e21e1406f45aecb9605a77f6666ac9a90",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_8.json": "a2e2560c293ddb214ac8ad0b601d9e2b6a7dec458d91abe6a4df80785487618d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/common_slope_9.json": "42719ba3cd1342289c40488489eeb6fd4ee5ebbe02f5d076bd04200558f3a2ec",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_0.json": "7c88dd78a076f5644ba43c95aa67569886d09cefb0595b9d11dc85be7ca2a066",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_1.json": "4d7382e0d56074bb681fe489733639ee45d74e14297b485f94a16ef889b47153",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_10.json": "eb5406d73965d200a6d73c0a306e375c432d5adfc181d64cb7f9643abf3506fd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_11.json": "d6cdbed031da2309e1b272d0cf11f2eac29951fef52756c11d8488b1e6c6a165",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_12.json": "7e0c5af7870b9b96f08b4648ae81606902b1bf66a58c6955d8344e4999a7adbe",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_13.json": "35bf1b566db8b1d4dffb0c0cdc0389ab5958dabfc1fa8c8a0166076cef85f4c2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_14.json": "8e3a59297da7cef954f12333c38b7e8ab484e7a8b871c5dad50053d6712cff61",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_15.json": "4fc570eb86cb6943ae7c1f60ceb4721cbb8a064b5902a0becceb4d1bd960d5a9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_16.json": "52394214af83ef4152832647f3765dc0bdc6b9a10f94ba73647c1341de6a585c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_17.json": "2dc101bae712743216d640f117b03b53da089df1147bfc29250a4041cd9b2d9a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_18.json": "961eeebf710f3d87345f2f56c151d328888bcd62110f2cb228c25b0b21478790",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_19.json": "e38ed274a2d67e1f6f4447736671a81edfa30cc9b03327a0436a56f8a3167e17",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_2.json": "9e18fe7cb5cac93ae32491c83df6fdfd0ff7cab7bb20b5c0a4bc64c066c41fed",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_20.json": "aae88ec1f54c8a0179c3ceeab37904cec80bc967378cb87a066b557689c798ad",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_21.json": "3b62d38d4d10d6bd865112815ac26f05ecd1355dd61332dca74f0e86d21e40f1",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_22.json": "ce19a02bdb0643b0d2ec7342c41ab54dcf1ea9234bc976c9c8fcf70b8028ce86",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_23.json": "224ec7bd9a987f31d83acb5c7b97fff1e6c12d010f22046d75f48d528a8ba57f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_24.json": "ed6ae98dab32176771d51eed6abdd8604a872d88295d7915a2d8489882ea2af0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_25.json": "11b9fdc1b6a23ac4507420c53c019910c04b041a9afe2ea5c9ad9c8cd161d776",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_26.json": "16f4b38bf6f22e945da638a65a92f0fe8d8bde6b22f5939061003ff5887726d5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_27.json": "24661f0b0d07e7f1c9ba9b702517f5db6dc4bcee9ceef8bfb8b480a0a9fbae2e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_28.json": "c81160f75f9670aebc5e30a4825182ca83ff4d40d1329d24b90d5492b7ca943d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_29.json": "92bfa216f90d1a4d4e879bb1f0d4b74a8e50853fb54acbf3b99026fe078099b2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_3.json": "14753c42bda5579df4eb708ef99ddc97727724fd2a74e5683cfd2f3846ea6437",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_30.json": "a0a0cb5ee5dd65a44426d1a93f85777f5bfb9c2a74d7f0e28ee9fdcea2d9e187",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_31.json": "ec29cb325e8466f4df3c3016f0293285758633bea849c4a188f88ecca5728372",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_32.json": "e93479330f31d19cf5198ba0139756a46dedcfac637be62523ca1d956ddbed3f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_33.json": "e24d461053f5631b11dd79ad86cd4a6f4f42fb7d2c9bbcede1f5cd6c4431ea27",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_34.json": "5b2cbd832d9ffbb309231b821a7c4286111db11894b01e5d17462d9ea8a46b90",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_35.json": "cb68280f294f8a12b65e84b7f4073e47674c6e0669183954f06ab11af8ca919d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_36.json": "c61dce099f3cc542092ed56aa08f2b6e958578915c2b4c556d09d07c74bcdff2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_37.json": "c4511d5075a0aa1d1cd13e3c2794bf61a25fb2c524f07cc4e2f6f3aa3c17eb9b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_38.json": "b22e105b6645d90fb03b736f3ccdd1cac1d448958ef6f9e103531e7b5c3596b6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_39.json": "c5e34415d746dacb62c858f508738adf28c46683b04eef25d3ce77c56da7f038",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_4.json": "f23832494609d15f9ad16712040d5afd82e120c3f65294ffeeae9215e6ffafed",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_40.json": "dc8005c7e17f44bd440f6b2c62203737dd9b0870b76ca75c7050dd4cb416c766",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_41.json": "3af973b2e1e97a96fb2e62d9d7658325efbcceb9d1f241a8146bb253b3fdf9dd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_42.json": "9e9a593be4012943d5f8fa0b6d1e7c7efe91df17335122d9238160a79a8ee8e9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_43.json": "38ec4de2378d2de47ebac009de74f4c5b84391f42324d83d1276576adb21940e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_44.json": "424bfcf8853995e495f3dacbb143cad813e09bdc89ec7d505f8467a79146750d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_45.json": "90f593cb7f4ac512f3c90753a334d04d59fb4d60c77298c7d43f4c37ca487043",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_46.json": "2def9c980f89b2e052e291d2bd8bd607d6809a4677425bdce41aae7e9dbd731d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_47.json": "a61138934b2b8d4521aac30c5277b2cae4793d8da7aac18a2eca6e1adad554ca",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_48.json": "40a8d07612b6e316fbbd2fc748e6019b37005cb6e452a505a3ebb322b13ee1d8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_49.json": "43df2fd04b08b75afadd32bf2352b9ec86c31f22997cae1a821929b0336e3af7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_5.json": "a74a21a3eef4e59b4c30ce541ee112ecc63433e52f95748aa4f1ad4545e48bf9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_50.json": "33b95b637a126b7c26d927ab0e50ff99ded739914de8865fa0c30e645a0a9935",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_51.json": "9e854e768d1b73ca7be142d56470276637f1e287f3c590be4e45fb7694ea3b33",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_52.json": "d43bfb216654eeda73284683b78f6b2dc422e8c5fe4d713cc7bc0588f3477c54",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_53.json": "139b2f0647ce1cea48b80153630d8a744a08fa2a7df53fc8af750da37ae93250",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_54.json": "24698721249c2b716e386e6528d84cf676e5d5d02910e94343398c1406c90afd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_55.json": "a6267c421bc0a7f5e3b4ddb15972ae4fc4853c49b0c251e47c9a7684daae500c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_56.json": "6e6f0786ad6c62348fda69b8345c54ab5945953bf95c4cdf6a9636fa3fd2e70f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_57.json": "d0f3e812b37d79a2ea683bb17d90d8a978d4752ec5486eabd217fb24b119a262",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_58.json": "08deb4c95b7288e8b780b7f1a1e459d396e0b5cca960d691b78fa15d31134383",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_59.json": "888aaaba7e1cda5d766bd73a77d0cd097396109d547302ef3ebabd3442143c94",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_6.json": "b654917186036c6fc9ce68facaf4c9316eb0d3d4efa3864f185b30c27668d843",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_60.json": "0e8d455dca70922824859e5f0fe48a9f8ee627ed94a9a429b77c5f2101d89ac5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_61.json": "2a64c006215ecaf5ea4ef1e6509236845d5937249f5bf5c3c8f072712ecc16ad",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_62.json": "180969cdbb764ffbd01f064d2ffb1a799b6ae3b75448aecb577d6a00047dbe96",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_63.json": "ca345648d891af982bf8a3bb3125a3a3ea8d09e2b6ab13dd5ddfcec4bf7ffc60",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_7.json": "8b38aed45a2e66cec15ec4417e957a319b53577d7614778181c2e9771cda62c0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_8.json": "8dec2f9eed05a236248f969ef2321f5574212fd9bbc4ff90f989b8ccb8ac7887",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/market_volatility_9.json": "ce7ef74dcb4064aebea74ac6997e45fa0a52f17e86e0a9f2e1a447946dfb26b6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_0.json": "89e7741afb8b7c545e1eb1f8afc6cdd22ec42deccad1da35f5bd945348ffd121",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_1.json": "50661b594d51e594c8566708ae36c08e8e027572e2c4d3044327e2b11cecbb28",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_10.json": "9bb7aba49b919c1c078b680c8a5a6b2d3846d38104ef6c638e13e5fe0d152d13",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_11.json": "865ceb04d30d26ffe37fe8812055a11abcf3344d7609f0a6c6d05ec295d73529",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_12.json": "6d482da48146177ee63fd80303814f35a0bd06c14646c305f0e6f8af68f01b39",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_13.json": "ac9373efb2cafb8f57f28fc5b5b8bc67737cd3fab8e62ed4e58d7e86c174f4b8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_14.json": "570ea186a4b26e06344f1b11768960850b76516606e990e53d26927edac89c75",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_15.json": "4b04784aaf5ef0df69e34ea629269a148ac72d03df09b11b6e43227fd731c277",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_16.json": "5f321fea48204d90de229603aaed373659d698ae807cae94add8a11786c6cec8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_17.json": "0e73a38c325a681848dea58c08a0f912763c07378280fe0258eb93d7b5d9692d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_18.json": "9f8fa5470bad2585f56cea84baf3cb874c303be6294e5a2eb23ff105ac624809",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_19.json": "3722b2f4362e9806f00e2e118f0168ce29a428af8f661f835fef9050373494e1",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_2.json": "a90f242cdcf733c8fb5158286b2edc91dec8afa7f2206000c4353cf4f0b24996",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_20.json": "8d6884921fab79e6e5a05d79bcf6477446ffadbaa57fe48089a10690c49f2a61",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_21.json": "7ee3eb967bd1cc0a3ca76ebd5a866572a8790272ec09a6c1d4efa4dce1df52bf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_22.json": "115a3f6b3f3fcafeefb49282a4cc749110f9b8fac9a7ad818f256f797fef155a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_23.json": "7e6942496c303e096999667332b45487b13a7dc0d86b2e47fdd33f2b0b0e9e64",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_24.json": "b76fb98420aaf3f7d4f8d384de53b4aaf6f4b1837cb68ba5188f51eb1145fd06",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_25.json": "c8de3191f8494651abb35c52ccf8ac93746c1e868e8217745d7dfdc8bdf064d3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_26.json": "010037b00649012ee8e9e25d747f9cb42d085656f908b544d3f662f55230f7ee",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_27.json": "c5dd7fbcf29c2fa5ea94a0dded989865acb531d1ad6ef4d77199bd79546fdeee",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_28.json": "39c05acf57515784773b10cec85ebd2472474f51f8ab18a7affd232d89a5689f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_29.json": "c14b5c4aff5b1dbda994fa3ff54d5f797b42dafa13bc8343f9f2e9418e8fe64c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_3.json": "deb556c5de6122c45e4e2d4ad1b091d7cc708198030e92901114d2d3fa430525",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_30.json": "0d64f89c4f7cf70f9ca43996e9f4987686754d2e46719061696026f0d99cb47f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_31.json": "cd1d92f704095310cf0686af9a11df25c0262d9a5d581d9de63cb701c0f72894",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_32.json": "f807962a3f22b8df0e07b5c8a27d8b53335630b9280eaf952972cf221968fd82",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_33.json": "0cbd5ac6e44b78a4ddd6066b366c986bd72749327aebc4708e11fb97002ae9a0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_34.json": "e1def14a7b4a8650da3c4b87ca7633377cdabb40fee417a7e91da9b5cce5a5e4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_35.json": "dbd280c39943981b51b0e715a56e086ab4989f73d4b6a44b13e5d46aa390d438",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_36.json": "92eb8928a8c64979c3904261cd486c957ee06a4c36180babae333aaf0c11330d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_37.json": "f3145e5b6c8503324349ba6cfe0697cf382f371e8a1d529ef1e98a6cf5088671",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_38.json": "f66d814296ac16fcc9e57469e7ced2ba44618e74f04c61ee55d11e5a81bc6cb6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_39.json": "2d58c4e6476c42ed5142a313b4f6bbc1b3e3b6627f33a119e574db40d2c316e5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_4.json": "443ec91fbe179b969d0be944d839f0c511ccbdb258f7312a7ca096c16bd2fbf7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_40.json": "96dba81bcba8b5e312326856ab58c85a494df70a82e95b57b20169188bd8cc4e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_41.json": "f6940b22973bb62fb6f8ccfb7ee42d3c72c698fab7348381f0b5662a1ada0177",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_42.json": "a0b27a9d960254d7de1b42595180cda6ee7a94dde6f44c4c085d3fe61cd8c8dc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_43.json": "04c1527fb0c6412bf45fa8486e34b883015d2e8b7f573e245e29216aded62afb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_44.json": "1efc4935f7053b5e5a20f81612a28af64993a635c6771c24112a3307fa2b1959",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_45.json": "0f7e4735024b3898b47757337d803952a3fa0ad8a713fa103dcfa5ce9aed8f43",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_46.json": "d8119cfe30fa200e2c64b37fba33f6077f81a0ce73ac06b9c73184fef2631556",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_47.json": "80de0a927b8ee1f7baeedc40b20d13ad3089987aa41952b9c33a58624f44dd2a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_48.json": "d816937da4e4e96728e59d7f835532f2a7aa9671751ecce6a0adb7c05eac3d41",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_49.json": "981cb90071db4e1d6b6c7acf94eda0cc6de94533fbd8a71534a4bec8f4aff9ea",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_5.json": "dc7280df169bae4520c2db0ea4f1aa0d4cc24554d962046bd28440b49745b3fc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_50.json": "33bd615e2f66354a9f6f08a3ca95dfafd51f2c8ed6fe9089665e1e6dda657683",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_51.json": "d2c56dba8e1375899edb8d25984e90b67770bde69773dfb028018e3e86db7257",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_52.json": "9de642b20090ef17b29dfc99cea7b5f3cbf7d52398dc3cae5cb220f2e87dd7ed",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_53.json": "3197d908eee4e4c362a1ba44dcad6b03ca391108c932a17d14e17cc97d7de7f3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_54.json": "5a24989b891d91ffd36770d3637136ef2bac528b26a308f5e4175a67522a9ec9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_55.json": "0b512ba23dcb723d670356bf87f78f021fb2778ce5a3c70d6c16751740420295",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_56.json": "04cb4277249df9c1b5b819df59b67b4bb375368a733a4ec97ea2c1b8ef808eb9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_57.json": "6dc6dad3992e7d905bb3f6db2c22b8f6da1cda32cf64cb3a63cd1c085857d69e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_58.json": "ef19c8b8e4fe89714bcc7dadb5fd4e617759769ae9a11a279af9c62c7977860a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_59.json": "e813c22ad57747efcb18b28ba28fced6721b76333ba520870e4b7051dcae3206",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_6.json": "bf9ae9238c850a874057fec6d458706d62d5825ad14b7b4a3eef126f822ceaf6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_60.json": "59df3fbcdf909130326e536b1afa85265cb9b8b9de4c30b8e7315db57bd2343b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_61.json": "142830e32f57886bdfc5517f6e8c022cff5f0d1ad8298c19c8ccae2282d1f0ee",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_62.json": "0e17f4af1a131474b03c64e3183d573b88a140f7346f5454d816ac496d6a3df2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_63.json": "5085814f6bb6605efb14a66c6fe5fa5117b34e07e98ec46468a1dbe2060451b5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_7.json": "7f973c0b7b3bf3358d347be5ee0242977a3a693b552984aa7940764a0b6aca60",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_8.json": "d352e026ff4314582d5e5070abfb611d52c01364b53867e5ba231959a0ad168d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/missingness_9.json": "6b5f95464bd79283ccdd6005bd7f07abc88435f8a3b2dc802f5518edd0affc7f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_0.json": "6a47ada65e6b735f5634f22760b36019c3448eae66c90daac5cc3ebf45a824ab",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_1.json": "2ebf7a67afcbffa4e558e2bbf069b1474d02a37535106994f3375e25da70989d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_10.json": "d465b360209202962185fc23b67c263434454e4fdbea8f4985af03173c1a9d75",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_11.json": "e21aae9e978a30b0faee319665a36cc5e67f414b7734dd52f75b2396e1c6fcb9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_12.json": "70ee17c9a33ca5dcd84c391b6ffa39a3dcf2eb1ca49e4c831c818740bb8ea7b6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_13.json": "74c971b52403c7ac2843832bf3e6e588b10f8505144da11ae7a8aceafa2f78fe",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_14.json": "527cb968cf8064f3a342b658d095bd07f4c5403c7fd6051870d6bb0638151983",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_15.json": "1fc239f3d4e2324b3651ed776641a9709845f0d2fd3511f5a6b04af53ea75d5c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_16.json": "d243085a17e2d92f95152dc3b82cd751f321ba1a27651c762fcbe080635049ce",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_17.json": "30e501ddad70887a2121e98f7617f53f313c5229af33f9f8329d93bc7e5770ae",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_18.json": "9e1af1cffcc94a13007dde4613c942186879d0aafa2caf0ff9996cf8badeebad",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_19.json": "82cc61ca495f4b360492e30a8ccec9db9a24e4abf94a3c9a034f1ce85a1c510c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_2.json": "c4ea8855d279a84618882294a4cff64dd5cefba265e03d6cd85179a3817ad459",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_20.json": "3fca03dee31365e11456313a94ca46da0de828fcc0929f6d9ccbbbbace11fbf8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_21.json": "164f3767e265a8582801068f0f64236221d40a993a130f4f8b9de8400d76d3dc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_22.json": "b365b6c6fe8355881255008eceae214f7f1645963cc83e066bef6a453c133d3e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_23.json": "ac3d94fba99d6ab77181ec33ce6e5871e9d39e64578bb121289347ee783cbae5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_24.json": "f55a6038a68032beefbc5f53a202a20ebe8a2bb64d15b1190b37df0f22dbb72e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_25.json": "d39a84e5a2ac58bdf5bf170f6724f4c64b8ad7ed5f6c37466bf1f0fc4e91169c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_26.json": "bd96963a36781da6292341c1f82bfdcf28bb86b7e7935f59200a94ed921818b9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_27.json": "689167c6a89d33dd3768be11e5a112764ae023c0433f08d50250190bc2c3ad85",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_28.json": "10538583fda49c847aa13625be21abb6556cc54a06732a45df760bda4ae0b6a0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_29.json": "0c8a2d91799adad61edb34d51b511009295e5cc63d69f5f79e4521f95041d6d4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_3.json": "460de11dfe668ce1925adf1e2084050954d5d6785aab1d7b02713ab8f6ceffa9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_30.json": "a5852460dbd0c19263f655ed59c855ac1e0f024522fbe72d8b11655740a81f5e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_31.json": "33de70db719cf0704059ff09d8a031c0ac5a8b57b18442a54a209cdaa3257e00",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_32.json": "89137e839f7baa18bfafce328d50c07e9b5d4e18d5778151ba98c4e4afaaa321",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_33.json": "5d5920e86ac22f244633c6ecf185ebddeaadc7dd91cc9d8bf2bbb409abd67a62",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_34.json": "a86ca9371ccad0de1f14dfae719d256c0f7d57d804c902ba53146c6fe31dc936",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_35.json": "5e407a2439fd74139c9c7e03630faeb006b8e114163badbf8543ba3734524fcb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_36.json": "f268c2d7fa1bddb6bb8e95c6e098e1f11af27baceaddb226b2f3b3d491f87f7d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_37.json": "5ba28c70050eed75e939343dc462a6bd7284e89e1fba70c3a27253969b5c9877",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_38.json": "0d9dcbdda84ed46dc4330af0ffa073f551be389a841f45c448d08dc3345674b8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_39.json": "a8b60e81288022173b4f66053411666d0ea16d180d4932cac6270aaea63f8992",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_4.json": "3cc45495b593f2a925374b6c681c41507a823c9b16a47848146188eeeef9e2bb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_40.json": "8d1017bbf6c83f089a90cae885245fa84bd681f7c05e0e70c4fe7d8af95aefad",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_41.json": "468bc5da2b7c72849c14c9c35bd5e72441954f37b65d098649cb4001612e3b78",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_42.json": "4702ba20cb694d19081bb4ef08f7d7d2bb955df0bc3ebae1e22408f6eb4ccd42",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_43.json": "59bd0cd76178d54198574cda488e0dccfd1a20364b5e0f0621350699f77ff7a7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_44.json": "ee8d4032512bd92cf8d942896ab27b7e9ef790918404a30dfbdd53b9a507abe0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_45.json": "b33b375b79f719afdbb8a0b9c5f7c1e36c59e716d17a3b352ebfaa06825f239e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_46.json": "5d74febba608d517f6239634827f1ee1c2fb0c7c88e65ebad52ed42f29c2da31",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_47.json": "0503690560f30e7f6e1bae05636ec244cb01caef91f4ac4fa837d24880b4be7d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_48.json": "6c567fb447a120e8be14ce55315bbd3b0806e9fb4e3a4527e8df0a2bce2aa4b3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_49.json": "bd7749ed07ddd3a9bcc93adcc971c305bc07e050462fa81a207f0be618c7b7fb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_5.json": "aab5883f3a2f48c9d5f84af3abd92b46553188a46d878d13c8b7f89a6fa8d789",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_50.json": "c76e1d529ef8330cdbdb1847456f6785fbf00a6c7a4d35beec09b433372b993e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_51.json": "492946b61ef7add64648495f705e63b3dedeecfd094e422e22b3f6f48832623a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_52.json": "000b0db83c0694f6be30465caa812073f14446ab2f968db8e6bc9fca8b4a1a5a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_53.json": "d799e73a96cd511e3a056e2c22dae229ff4c20a44fd11eb71269bb6c6983d37a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_54.json": "3cb34c2b748c011d7657e14b1711ffbd9f028a69a97c55728dc1023ba855c0a4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_55.json": "7fd33550697587c37d8572f21ed098cc99bd96df82667efa1848f092fa45daab",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_56.json": "320d857ff88af00cf39557e4fbf64886bac17e22df71d367277b850c9653f890",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_57.json": "ae57cb46c03663a1c7507f27bac80ce39e09c00655ad0c7a0e3831dcebd52320",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_58.json": "552418ad27d5f69ee63a14b929dbd2be74e764fab343c7f1775e6fc6a8dbe5f5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_59.json": "8c4993b0c26297148bc7d3b7bbce670bdbec92c86b671c4ed5bcad29e3031203",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_6.json": "aa1e699874c831ea42f8977227e1412fb6808fe6cdd9030c16fa2842e8cf565a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_60.json": "c72d09a2a9b383246ea343f037249e1214e6f76c6b8aa451daefec4d8b72dae3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_61.json": "2f6d5fb60119910eb72cae2a58f546d518be9b66f166408e94423c8fe4423aa3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_62.json": "1e1e6c0f49d21a56fb8a5c4622d02f1ee03e62650033d9af5540955a0088b317",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_63.json": "e300c7ada3e0caecc9f54391a635aaf493efdbb5117da1af4a9fae0832597b9c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_7.json": "32e5bba667ac514b7ecf8685f235fd453929f2e04e27c42a55bde02bd9d6d9fa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_8.json": "c6e8a04b65bd123feb76220b3a95c8c0d6270a081955fc7cdaa5ede1fe774202",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/nonlinear_environment_9.json": "62b0f483e57a354bb63f072719d97bccf700d4bd81f64ca4757e5fb4400f39e9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_0.json": "af95393e3493b9a4aaa2a4e149cdb75102184264c86740875fec8a707c783226",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_1.json": "c36c03dfc0660f3e4d91c857fed8bf5954447e4f20851a8093eba2c44c2156d0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_10.json": "85cc4b1b0d9b0a200ea0b2abe0d9a4be31cc6b3981397c449c817506c30dfb45",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_11.json": "5ec7b381f9a5becef9d707bda725838478104386b8642e1c2745e328dc6386b5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_12.json": "81c7acf3b2db6e080b670031a5102740b5d8097ebdafe89815f88c7b6b481bfd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_13.json": "1463215b2c0d45c396cd59d34b86fb903f7acc52810b264df675c09b1c970e2b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_14.json": "b46ce08759cd6c13a26e8fb49fd4336cfd82849de2a371be80fab9e6d5997bd5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_15.json": "03ffc5961ae11a88ad8ded435f076a4c762e0f2c27b478d621c3f18c655346db",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_16.json": "a9673da08199057efa20fe167fea13d1b19172123d8d764d442cd0efb63d5e94",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_17.json": "69f6a6cf3a5fa820e55f42661362bd6d60948a15137c820eac63c7c0363147bf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_18.json": "88e8738440084758fe515abf899162854eb6c7b6e2260fa09b0af154c912cb92",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_19.json": "e7a9e6ff059d952f8d30a278e63cd2a3f2e730b7774fd3ed68f621d8a367b771",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_2.json": "2159331337a63b80fc3a738632e3a3672aa1281dc13483decae2fe813d140d8a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_20.json": "5eccf1073d4385e1105514590165da20ea844405933e2da18869c1e9fad4010a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_21.json": "66b043902c4063a4ac34120bdf9fab886e4ea492e422e0416680692a21e15575",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_22.json": "1edeecc46af83370bfaf1d293cf74afb83886a4e664bf2952561bf39d5b08113",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_23.json": "e47ab1c1a976bd84e5df03f57caf479fe72a388bb78329c93a4f2c9a216f4fa2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_24.json": "51ccffd35183d4ad4b714edf7a686a63b8a9ed75bea173e232c2caa454c094d2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_25.json": "9c0099b050587033e07e50da0b3a0d08536057ae0eddb924d5c2c923491c8b2b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_26.json": "8e58ec9b83133e2036dce8d6459ff0461512c064ba88795c6c175868174d34ec",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_27.json": "78e1aa3df124f3b439a757464667e90d2af55f3b9e6853b2a4379ac2615e5294",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_28.json": "817fed8d6feb1f76384f88fbbcaf229af43c101f6e9782b5d8670246f25e97ef",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_29.json": "f6deab16c246b653a260e032b627e424d3305042d3e0298e410382b2f0d42f76",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_3.json": "53e8304b96f4819cc5ee69bac105f30a0ccf6239c2142e957ef076e6bf74e0f0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_30.json": "f566594449083b0ab261112225b6156a1e73e99077374a7d1abd47f7586bb2d6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_31.json": "200dd99dbf525e414308325734cea03d764f8d4aba3ac28733e5cfa11646dba7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_32.json": "8af5772a221cab2a602d30bdf05380cd356ff9b67bc89a82fecf8c8c084d49ca",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_33.json": "da89a02e0887f121bf049259a27443082732b6ab61a60737e305df682375518b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_34.json": "09cc842771feb4a3bd3ac6209ee122feba8e9e3e7fe53e539fc25440fdbdbd1b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_35.json": "66aa368653fdb2d0d2dd5acf9040f7be67fe99ec2986d69c4e6d24d2c840f0e3",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_36.json": "ae7c6f4301429fd0799e81a3c0610499fabcf170c177a7a3e76fa7a27968761e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_37.json": "7fe7aae7698577c7679b537c5ee5fd3706c6a789d960bac17e248407e70708aa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_38.json": "9d8888245d74f00655e9390d4e22b17f4c8f4aa1d8b922aff069b3195f1e2f8d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_39.json": "7aab5cde1fb722b7628e7b9dbbcc267fd135eecea0fdd5aaaac68a6af6a1bb7e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_4.json": "7eb93dea92731210d6cfc5f3cb10314cdfddd4f0e2e4cd87ec457e74a4ffa404",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_40.json": "41ed037f05fc8945d3c10592ce6620e8d82ad8b45eedabcdc84477a877522945",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_41.json": "b2b99f08fd7a8c7d96794cf39e2cbf3547c3b878643af919646c1d18062464e0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_42.json": "78c789816d4aa02725f6c3a429b4252c08eb990d058fcd0d8c4c1a94d84a0b09",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_43.json": "d7fe03a4eedd49556f85c9c4d4c5e12e49ebe40da93598df4bb396a1d0a36bb9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_44.json": "a39cea8fda2b81fb5b5b7fe4cf0716c6e21fcf171565982723a34a048c363b2d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_45.json": "55673897cc265a29c6e7de68358a403ceab40cb1824ffee45e0ce61761d2fa6a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_46.json": "86232463b6bd994ffa8e6a0307c08544f3fb61b84825e443724142bb44ca812a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_47.json": "b37c737aa67c25150f579a2ad5d3c41613f7c6e4b69d6bb6b2581ea1e83e7371",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_48.json": "423cecadfabd0528b35a6e748eea81133aae841f8fa920f8f8cd3aa175fe5d6c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_49.json": "bc0c4b650d75b53c2644ee1716d81a20840f37a39dfb52863dc34e0a707a5481",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_5.json": "1fdfabd6abd7879ebcdaf19e818e4ff3ab8a0f6fa26696468ae2efdf19766ff0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_50.json": "d6f8463ee00843e93c5151cb4a9356852baccb317ebc4efdbf01a070676aff2d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_51.json": "ea4be7f72c82c205e7fad78f095e9a8370718997db404257d07c5822aeed8a97",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_52.json": "d1ba5ff6e6f3a112dc403e364dda77f488f60bc95b4dc3638afb1e03f6c0d40b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_53.json": "6f9f99c8906ef111de3522c33051faa8e142bbab0e03d8fe775ed57e04b0ed5f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_54.json": "3f9e7c1a65d5fd3a01a7aed43b4acab5454f73d3c9991302e45faca0a908a7d1",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_55.json": "9d88fc13ebd5124300973783eabe1f562a49b682e0a90bab74a263a738c6bc9e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_56.json": "75fe144d0daf1120214ee73a5a781879423a0682a2a47bb1588ecff6fe5e8102",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_57.json": "276035ceea96429ac11de0479bd3e25e1157cb04051ad61624da336f3853000c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_58.json": "88e59be249271baabca93deaec2bd7347f2a757a7f058eab8d3621fa781287dd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_59.json": "2d9da973944aca4a36ecfbe217e76ad789fad4711f51fb460d21cc38e9a98510",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_6.json": "7c7053f6e4e5c38d1230480397d45115a1bb54af3f1347923f4f8c9a1b980c80",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_60.json": "ffbdc95abbeed3535c8d05265401617cf9435aa62d62da15ba257b7138d358aa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_61.json": "fc90661411c34c3593b9bfd2bf4865ef45f75ce8812e792f67a669211d9d3eac",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_62.json": "a5d3bdca6ba08f8f6c8f9b2783542ca4c294671f617070eb79a3fb9f93625c6b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_63.json": "b296ae5179314b4599b7f16be499193f5fb838b2beb9dc82d3a1970dd612fccc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_7.json": "72375a4414989d4973d349f22cb2f41a878c515e9b3b537f0940bf80820eb3e8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_8.json": "1d1d51be83ad52cb298297244af33ef8f7b5b6ed143a01e0d79f617ece6bdf6c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/observed_correlation_9.json": "c8467ab7173b07e234464a04e39f1edbfc4d204eb7683208de933312d712d51e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_0.json": "b1c1951afe06db9e48d4e79377b662fb24aa509a83fbd9458d57ae867a7af9ca",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_1.json": "dc0a8b68095c4ea633cad6385e99ddb2424d285c386098ef034c4c47c3240923",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_10.json": "40d0cdf9577bfac84984beb69030dfb801fdd3d05f95a38fad500d9bee138218",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_11.json": "0a012c47690780332a79fa300b515426aa1eb7ac59d0678e0ba0d571046533fa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_12.json": "40118d8a9a2e1206d18d7857b5e416613b5f74e55e5f60e04d3ca779dd27e2e6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_13.json": "47ec1fccb04e6c3a81d36236c2438521b17206df015163ea602d5165f2093c45",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_14.json": "d2ebd161bd4a14fccba5c14c4f3c6038fb783a137325f22a8d21e4bd2652c324",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_15.json": "f08c42af7011a386e64059eaf8c2371aff28afc599294c04378991d95eec2a96",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_16.json": "bd5fe97d410db98881d76c1a2e73d821faf45d4c19f71d83329bd107df39ea27",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_17.json": "467536cadf2fb398d7fa1bd29d3a78e93f81609bb3f9483d431f9f0b23d4183b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_18.json": "27b2b4708fdcafbe908b09188ad87c9a5101994c980c44258b0634b0d27b9d1d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_19.json": "c9830893b45589cb61ede43667dc2cd3871e6a81fd456e0167afc63e26f5e780",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_2.json": "a21cd848e7f05c27d96db9024d422be3ca6b6071d5c84fa0e859768ec724f8e4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_20.json": "ee1ebb09216fd7716d9c712c651a3a42ee1816ade291f83a3f5fc21abf7c31a0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_21.json": "4e3431f60efea8f98d31a4206bb36d85e82770f14d5b8e13563e055c8a4604f6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_22.json": "f4c8422018c4fc6c892fc473eb60ab92a013043f1730cc578a0e40012cfc3d03",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_23.json": "80248cdd8f2c919248f82eb52403eca9ed9dccc08f46918afbb7dc1e9320e816",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_24.json": "0e9fc4a7a4810a253e2102619c12ce45e63cab50d8db5cc9a8d83e6df122e710",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_25.json": "826d20bbf29d3c6e64d9067a4a840ad5ca3002e512bf0e81439f6a97465c7343",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_26.json": "bcbbdc5fb2efa27036106b2c43db545bf4e3bea4d2282ef4060bb36cd5c7f4ac",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_27.json": "d71ba964087085538669167eb8ef0ec8790c57d0490f2e213f7522a69af9cd8b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_28.json": "c1578890552d6a4ef63aa3014e77442af76629c2811e4e6139579c5990b86d8d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_29.json": "86603b0dc7f9b1b2d8dc5743e17d7f7f31cf49bcf7c7403458613d3d5fc70d61",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_3.json": "2f0d9b2c3ee8ba495e80c5117f8bbb6466ee3b40827d0c62ff3ff91cc6c139a7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_30.json": "d9dfcd3dc7b07c09bb80c0717d44bcc42643156c4c5de17d288c3d26ab52f950",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_31.json": "9106d8695a0d3cda898806d705851fa2015aaf9b71482080597753d226751b93",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_32.json": "61574c04eb7993ff5744c97e101b4d1b38a97d19956d2b93204dba4d33172432",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_33.json": "10e3f9ed4c6b159ca4d325cd60ddf16de2e98abd2a9ced234825d8310ba0185c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_34.json": "c1fb9ddaf56947ab18c3f39b2519754486e5533062a7bd97a1d498618d8b61fe",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_35.json": "46e2e3cda355c7b69ea0dc4f27a78085ca788d1443e99d2c1ba9bb46a5203c32",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_36.json": "6ee4083b5d6a7db658b37ee7f47a37c2c64d35616ec37d84e28124dfded124b9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_37.json": "55bee893a90726719d1689f7f0d093e45ff3732b90ac41e1d063fcc92e93a7d5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_38.json": "06df9fcad936b43bf79190504dad9ade2c93a9175c01791643e50c5c46162f2b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_39.json": "ffa3dfb9f1f9a200c051c92ac5ebb0fb375d32241ca54b6c91d58678a32280a7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_4.json": "55b21c0c09dd41c526ff558362205c7c4d13a6cb9c6b2daa6b7243e099c07cd0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_40.json": "f093eb494662a0b9661b028531cef2fc2bd00f69b9c49ebcd1605d9e78d77069",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_41.json": "4ecb9712cd47379008aaf62f74bf0dae931da23db323ad769fbe9c5157c4b01a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_42.json": "b383bbfad34933efe245b86621acbfcab792dcb018bedb8f013ca66b108524e8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_43.json": "ef3c1347f20b432709b48b6aff99494683112c9cdd3e69b88db1734d70f82bc7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_44.json": "5dc545136368b469a9a03198f57396cd84ccc6b4bc787ef9eaad6bf694ba743d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_45.json": "c357ac44e70bab51b1e159fee46daf6ee6b601ac99b4371fae4becbedccb6cc0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_46.json": "4ff4be6874e31a32f9bf92fd2e6f4b9cb237ed85dc5300aaa27a23f67b7b6ddc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_47.json": "0703c53d28017f6ef1e1bb2158618c1e21a814a2597677fd60c33d4b5fadb7d6",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_48.json": "808581cadab78181b312e0a2270a816b426db15f89fbbdb49a6344c43c326081",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_49.json": "d7b5a98d58354e0f895d60420a17f498d3552fd5f4f8eb30976c8d405ca4c9a8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_5.json": "71459613eb88b92d9beb05ccb4a0097150c1624c3fec407711b064fab93f1dbe",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_50.json": "5f67d96dd64d0e152ad9cff884f8340f054f81a448561529a72293498e01f949",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_51.json": "949264d6de306ce9dd63bcb6792e6cce9fc66d4232db8dc45d9127f0c97bb93d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_52.json": "80b2ce78b8ba520414279b43506120ecc62f01f8db6fff914503d9595ec65d09",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_53.json": "2a7ed44aa9e40d7e87bbb8f657f69073c8b70d234c9d5f4c1f0cceb21d995907",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_54.json": "4a160ba40fdd009c5055475adfb4909a7a68c07dbba4f62fa58ac766964aaf78",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_55.json": "e705044118fb00b9096a887c0b10ba9ea1e2377ee62ef47595b1b7c46e1c4a96",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_56.json": "1399910ff6ec4cad00edb3f5ca5ef53de111c2f79368dc5bc03822e777d3c9d8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_57.json": "eecdb7300b535c5da273d4f530508e9d203b5ddbaa1db9bf93912d83131ceb4f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_58.json": "23c0c6f15ef9015d94ca6e67a3e15723e70a7b59ad48a20d1037009cbda3f942",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_59.json": "334c19c364e3d3976be313d461ae862d0bbe7b6e08ab474d5b8aaf130fa33d4c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_6.json": "856727379c26210710e2afbebf4cfe4ed56ba73b86da3ffa139ef82d7c1d9a66",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_60.json": "389a5b61fac8cf52d173eb67647323beae62b0b7e07a1be432a211826393e24b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_61.json": "56444922b4962ffde366b9bea91bb7a9394f2f7e5ea2f3711a8dc538b1870283",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_62.json": "f9684007a533237c06a9a003d9f5d0530661a744dc8645d36efa7167ec2a1769",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_63.json": "219d0f4cb71663a594948130b0065253f06b0bc474f57797a603d5773ffb30b7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_7.json": "141a160b4b2a06e2577473efe59cbeef9619866efedaa24c41ded636037ef155",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_8.json": "df5c2967083d21724c53bda8ac8d2e46c999f9c4636c3a93ac97f1458757a44c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/omitted_correlation_9.json": "8f239e0e66f11703b3501c32411da132f05531b3710c64cba33decaef6f2aea5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_0.json": "63d1e874058823946ac6e8bb568fecb10ed6afb7edc7163bfeb3a260bc8db235",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_1.json": "aee389f95748899fed0c398c0305ae4de57c802eacc18b25d0909558a4ee01eb",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_10.json": "dbdb49f7097103689ba914d4bb6b39d8eec2da3aaf524ae449656d95d62ffb84",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_11.json": "e1d42f595b4b2960c7cc6e16fe236b8766272dfeb1369df20c875f7465c45cb9",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_12.json": "b903c1b201133cd4b7aece08b273bc85dc1ca24a28fd37cd27baaa7ab8b08b33",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_13.json": "a0767143c586c8d4c8a951f306b53250884cf77441107de3f8b1cf97b72f6c46",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_14.json": "456be1423795b136c6e9854c9f8bafde568196648eb61cb061fa97f69c37bf26",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_15.json": "e4580e1949c234e3d08f01461ea0f47c48e36f8842547cc234fd8e0c69b69c6f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_16.json": "3fdb5eb5acdfc3358d52afc0be203d06ecf95d46f670c161175552330e1e6abc",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_17.json": "8e4c255e8ae7234d7732267eb728048bd9a8ef1f77d080e2f8697e271458f71a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_18.json": "67bb46bbb2075adedb770f34ceac056c3d1e30ac6cd497b829411969fca84ced",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_19.json": "a9b9322fe4ea46c0f4e483957bd985f96e0737f96e7714bf87284c0ba50dffb0",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_2.json": "1a05dc099785826169121b34e420e1d0a41a0e7983d466213e8da247329c7e2a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_20.json": "d000c690e88ad66cd62075b76f8acaf602b4dfe471f6995ae614bbb8eb54e378",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_21.json": "d381fb14658a7aa71e06100dcaf69d726b06786d6addf6bead7a1a61186b86dd",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_22.json": "6337789cd9d8119dd8ebbffef8cff6e1ece159dd26b8bcf075498bec45b08482",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_23.json": "585578e66a838a5fd30f64705df393399f641a9f45b85869502fdbb8ce45fc19",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_24.json": "b7f6a7f3ea3a5bd2f774563d026dee6cf5f2fdb0ae7e7c525e74e6d9cb71bd22",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_25.json": "6c65258008a4f9fab676fd0c45fa960388a7b7984ecef3a0d755ede58815ffff",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_26.json": "3e5be8c02b999ab35e82764a515d9a4eb529aa0c69add1aa6b2702536ffefbdf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_27.json": "c9006a2a0030b23511de8a9ff2ce2bf9d905f344c7407ccdad0008d41ae7092c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_28.json": "da79dd7c6629eecb0ea2d3feeee65005c1f2caccbc859b491bfd45e914ecea68",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_29.json": "fb6ba3630e30a956d4c3000a42266b15d5baef001d774a158b44431a74c484cf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_3.json": "f394c870d2c9e21114a8137a7a560ac891da3e3bc81cb0d091f527f38e3b6a14",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_30.json": "8ea37d152eb1781133384d2661273b8d0697f59553ffdfa39ce081e3bdf6769c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_31.json": "476fc1d726ebc757cf13bdc4f48f1aaca07b4d0086f605a3bbd7dd543f3eff8f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_32.json": "6392c09755a8e85f116979ba6c60206f91196322cd8b1c12e448767e5ff1923a",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_33.json": "0fbb2e2c058ef7b976a61b72c19bc33f95afac5d1b792c769ff8854453ca6848",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_34.json": "04895239900f9633417e75b1df8554e7f9523bd3bf172aedefe12648044a7218",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_35.json": "780fd21f8ca1bf1eb6d3a0d94e2ae842ce9ba1393809ffee66906ed44f9517a7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_36.json": "f2819fbe15e53611998371779db97848e17babc256f1689a8b48f4e929fea1d8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_37.json": "fa9262ae32cf99fd2af37a61e2b78cf08c64f15ab41fa9c8f68f769b1fbc147d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_38.json": "9f766e25fe67a4f8449577599d16465c7a2ba425aad19cbb77d419f32dc17a6c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_39.json": "187b61aabbdbe1eb24156519298cf456039c750d082c9d834485895b35243b5e",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_4.json": "f168560f92c8dc25acf05f2c1bc03a03fa247d5c86d43fc44afa44b1b04161f2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_40.json": "52b14ada136a02adfa56b54626a59fd14f3117e1970e897ffb02779d3718dfc4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_41.json": "9af981d3a47155128ba6675c2303c2553ffdfec7abdb0b6de6a0e30f48ad8794",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_42.json": "a2952638192e9846e14ff7e13914cc38c98e0f40e31473d15c128a2051166718",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_43.json": "c9590be4e48c8f7dc1d4440844e5ce196a4f8af6360c1815e180733f2bbc3cb2",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_44.json": "d8ef4a524e6fe9dc863823d3ee90cd9af28e9d2720464bfd04ba08a15bba4ed4",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_45.json": "8b236fd18841545134f32a00b467b40630efb6aca289425fc2266725eafb7330",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_46.json": "459079bf882e7972b50f8f49355badfa85e0c2b4da6022dd5c5982f3b6015e26",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_47.json": "f7c8eb27b520fcd767a04914a5da8d3cb4cbd17acad4123514679dcdb0edf837",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_48.json": "7d2362438770d045d54a95b483f395537c1eea7a69cb4d56d112c1e66cc3119b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_49.json": "7941805f0018411ff6dc8e2127e0877c3fb4e8b9da06d85e0cd9510f35649e39",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_5.json": "e91c44f9f2878a1ca71b3452991c79d65da36e3bd5fb8ff3456d6de7249dff5f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_50.json": "31923f85c1eefdbe4a0d9401cd3c8b521e23e0e7a68605c2d2bdc6e498e6cdea",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_51.json": "7ff5696fab723ca7096709ed823dde1b5cdc239561f64ad869ec2b5315f86d22",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_52.json": "9d44b996deb348e285eb41929cef34d8ea85dfc67f90e48b139198f2528b703f",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_53.json": "fec0b6b3d8402b5674b1ee87b3eef58b2522511ba163749cb1b603cb07d778a5",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_54.json": "2c1945b95f43e09a6e9fdaf7c953c71b1a4bd3d9d82dea9c3fb8f0e7ff284edf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_55.json": "d2632898a214d5a95ea9309df78ebf3e822399a4fe0e0fdfccfb4f20d771e7c8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_56.json": "2c2b62a6bc10deedfb0fded773021c251988680823b0c34307324a6e6936f28d",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_57.json": "16292dd84c103ab4f3dd51e18c156677c5aef79fcce4b6e4361859f5c183e244",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_58.json": "e00763436fdb5c4e4177dd93c2175372e989b7bc448c09ba2e7af7778b167db7",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_59.json": "f10b01a2410bf0b865e8a55ff05557c4d41e33b8dbb90be4f6298c40a009cb02",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_6.json": "cff189570396df94890d76b0839be37af199e9e5d3311625258efad1b7aedc24",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_60.json": "3adc34af2f58c5dd69cf469e3cb2c279c88c5f8d1d18ced189650730b0f0221c",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_61.json": "469237601912d7982411064f62ca71b587aae606c471bb794fafc9be3ff66b4b",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_62.json": "08490059b4b213a44304db2f2fdf04d5bcb6017ee182ba5512a0a308afdeb940",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_63.json": "ff21c94a3951cacae2f1fa3d61af5cd2a9a564c10472a463527f3e883aef0717",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_7.json": "574e8daa3d467dee732c75d61161e7c9d2e004491237ad11a54606b3a76f45d1",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_8.json": "b45ffbfab416a259915e6ae68de0c15528d2e04aef0de8003d7e0f16f9174bdf",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/stable_9.json": "a35e8b3a30afd6678d3df82beb82864126d258225e327b8bc726682bb9c866b8",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_0.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_1.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_10.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_11.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_12.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_13.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_14.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_15.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_16.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_17.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_18.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_19.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_2.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_20.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_21.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_22.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_23.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_24.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_25.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_26.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_27.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_28.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_29.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_3.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_30.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_31.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_32.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_33.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_34.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_35.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_36.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_37.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_38.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_39.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_4.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_40.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_41.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_42.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_43.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_44.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_45.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_46.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_47.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_48.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_49.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_5.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_50.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_51.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_52.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_53.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_54.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_55.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_56.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_57.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_58.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_59.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_6.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_60.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_61.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_62.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_63.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_7.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_8.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/calibration/weak_excitation_9.json": "e6a2a73dcfaca66f789eec4f8a7c59dfe797944c81bafacb31a9dff9ca187afa",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/results.json": "d1a39069c52ae0a6c8203e189179d06c67d6e823277c50c23c1775bbd4ddce70",
+    "artifacts/research/worldline_final_2026-11-16_v1/M6/thresholds.json": "09478429fcc0ee1e2e416b48d3ee38de619f88708df9727adb5fee0a758a836c",
+    "artifacts/research/worldline_final_2026-11-16_v1/PHASE1_SELECTION_RECORD.json": "acfa83a6662c290be8394930e42e1bf0c82b585a8c4ef461e93cf8ac556b4a46",
+    "artifacts/research/worldline_final_2026-11-16_v1/parent_ledger.json": "8d635dd5dfa5cd2f3daf6e0251b48cecd16b0a7479ec37d755f9a6eea0a62682",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/FIXED_R_attention_161161_b82bd6bc53/status.json": "bdced9c0bdbf5b1628414559e341473cc8e40ce0b41b2b2b26a59b6257fa9c32",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/FIXED_R_attention_161162_999ef09691/status.json": "4cee067fc470e6c176f517d3a446c1f09278a0121e3463516fdd2cc444770972",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/FIXED_R_attention_161163_5d596bacc9/status.json": "18a9ea15c1628d1776131d5b98c0ce27d72c94bae6b69b6faa631e1510b102ad",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/FIXED_R_attention_161164_728b9c3572/status.json": "61bf214613f6c18ed64dc4d4d9ced583a102cce6f7be0cf0ee42b17d507a5ae3",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/FIXED_R_attention_161165_88f806ab90/status.json": "1efc2604aade0312c7b662b2285d73fc528eff258278a589c669cda2c188a4a2",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/MARKET_JEPA_R_attention_161161_940f44c0cd/status.json": "0e4eff99aa8f1407a87f416321ac10f9a88f39a1707bafddf2d859c727da05df",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/MARKET_JEPA_R_attention_161162_74d3fb6f5f/status.json": "0f28dd3673138404933434eb1a5d2db5e53033547c8fe94084c43f1aa843c298",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/MARKET_JEPA_R_attention_161163_fde4c76c08/status.json": "2bb428400def21a4d999af3ca97c0279507b2509b0ac112e6d914d08386e64bc",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/MARKET_JEPA_R_attention_161164_b85dfe85dc/status.json": "872ccfbc6f417975aae9a0e75307831fc80d3365b5fd15f0e03619554b923260",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/MARKET_JEPA_R_attention_161165_67bc5bbdc8/status.json": "86dad27b509ae32411a113f4705f7ea1201998a7677fa41a3181b3b4d37afa28",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/PRIOR_JEPA_R_attention_161161_7a1149fc5c/status.json": "c8be2873e5c99645e81a4f36520e83cf08236d56e85be93551424c3cdcccda84",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/PRIOR_JEPA_R_attention_161162_d2d0bfd543/status.json": "f75d4d3ab3a7043652bb75f5310225d7b1adab46eadccc69b6935fbc0a1f54db",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/PRIOR_JEPA_R_attention_161163_3cd9e845de/status.json": "61769dfbdc685c5db4a5db108463528ef04fadb5c8f1741102dd77d970829105",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_attention_161161_e5020a1e76/status.json": "02d465faf62c5faaa534d99644dfcfc659c1c1c7f54af3b6126e1bc5c0604dca",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_attention_161162_acd6977d17/status.json": "c88fb4e2c367432f60b0397346d6b220a8d4fa7a24a13f3a0b25ce219ce8f493",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_attention_161163_5b0a6a8177/status.json": "015c94577bc56902a66d63c8f0195963c961d325e6b0c80a3a265e2c4075e463",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_attention_161164_3586f98f4b/status.json": "1c50a3aaeff748dcaa118c9fe8bed29ed550bc3804f389cb7b3b2a247df57d4e",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_attention_161165_5b179489a3/status.json": "a97b64f8d06ee6238edbb4c1fdd170a7a2a972521e74a5ede36a89cb0b153901",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_gru_161161_acf97c6237/status.json": "b1065beec34a6ee6ad8a2d1271ff5f43d3d7c8c218815dd38874290adf942465",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_gru_161162_e28c719992/status.json": "43c83b337ba16b958f2dfcd4855747b949cae0f7ee12b9f2d2438330ab7f6889",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_gru_161163_43d2d8f6e3/status.json": "9bb22ac6c75dc34463d5dc2e5973de53caca0812384fef25520bc750b6a8c0ec",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_tcn_161161_7173b84c4c/status.json": "01204720b7cf74e8bc3e86e4272dfbb3cc51996f862441d9d61ac0d692535b66",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_tcn_161162_a9b5e2222e/status.json": "1b5325a8fdac5eb70db14eb7fa187cab236a776504ae85be3119a55e0e44a183",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_R_tcn_161163_6aaef82c8d/status.json": "af2db6dcdcb5fb5e21b6bc7af6d0bb72df89d32eeca60fcf5bf9c3da1c7f0f55",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_X_attention_161161_bd099a17ea/status.json": "19c067be491db52e1634409454b626ed2d96628223d14057c830e8775bac3823",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_X_attention_161162_2afbcbcf33/status.json": "335caa56438b6b39639965dba57c9bec6fdce543346569dcab35ece8896ab5d3",
+    "artifacts/research/worldline_final_2026-11-16_v1/parents/SUP_X_attention_161163_8d000e1c0d/status.json": "2c1ec1ecf5852414f9c9f089afc63d4a8acdc83efa457565827a4392908e61a5",
+    "artifacts/research/worldline_final_2026-11-16_v1/scores/MARKET_JEPA_R_attention_161165_67bc5bbdc8_native_response/complete.json": "e3a49a673b5e98c2b2e80170b8227d245a369bb11cbdafe589b064a8b1b4af01",
+    "artifacts/research/worldline_final_2026-11-16_v1/scores/PCA_RIDGE_2/complete.json": "175bb82bd61aad75d1280f1bd3f69d4941a03781e6ec07d51db16421a002b9d9",
+    "artifacts/research/worldline_final_2026-11-16_v1/scores/ZERO_LOG_EWMA/complete.json": "e3a5dbec11a234b6a5247f19e6a178cdcbe772a79738fd90e42811be86a0cf67",
+    "artifacts/research/worldline_final_source_2026-11-16_v1/manifest.json": "21c68a32347e9c2d08ddf55c43f649f1fa8b5715069349378443d8185ea8ba69"
+  },
+  "new_optimizer_updates": 0,
+  "original_packages_modified": false,
+  "qualified_profile": {
+    "cpu_profile": {
+      "12_pass_parent_hours": 1.1607386187338853,
+      "MPS_allocated_bytes": null,
+      "backbone": "attention",
+      "batch": 256,
+      "device": "cpu",
+      "discarded_updates": 120,
+      "median_batch_build_ms": 14.392166485777125,
+      "median_step_ms": 167.57535400392953,
+      "p90_step_ms": 169.75253369600978,
+      "timed_updates": 100,
+      "trainable_parameters": 706966,
+      "warm_updates": 20
+    },
+    "mps_profile": {
+      "12_pass_parent_hours": 0.5434926780394744,
+      "MPS_allocated_bytes": 11886336,
+      "backbone": "attention",
+      "batch": 256,
+      "device": "mps",
+      "discarded_updates": 120,
+      "median_batch_build_ms": 23.74741701351013,
+      "median_step_ms": 78.46381299896166,
+      "p90_step_ms": 83.31142500101123,
+      "timed_updates": 100,
+      "trainable_parameters": 706966,
+      "warm_updates": 20
+    }
+  },
+  "review_date": "2026-11-17",
+  "scope": "Independent saved-record reductions plus analytic and fresh covariance-only checks",
+  "selected_scorecards": {
+    "MARKET_JEPA_R_attention_161165_67bc5bbdc8_native_response": {
+      "calibrator": {
+        "calibration_year": 2020,
+        "criterion": "equal-date NLL on past matured outcomes, fit/issuer_validation only",
+        "location_unchanged": true,
+        "scale_multipliers": [
+          1.4175943446327397,
+          1.7256905619522058,
+          2.3494770546380637
+        ],
+        "search_bounds": [
+          0.5,
+          3.0
+        ]
+      },
+      "fit_issuer_scores": {
+        "calibrated": {
+          "activity_scaled_mse": 0.7355121464926003,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.3436082171852959,
+          "horizons": {
+            "1": {
+              "CRPS": 0.010624390493665323,
+              "MAE_log_return": 0.014161131135291563,
+              "NLL": -2.5901941677622875,
+              "coverage80": 0.8913130631958718,
+              "direction_Brier": 0.25190244385227173,
+              "direction_accuracy": 0.5048314589723559,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.05779610502085691
+            },
+            "20": {
+              "CRPS": 0.05618050026785824,
+              "MAE_log_return": 0.0704815901906851,
+              "NLL": -0.8283870561327392,
+              "coverage80": 0.9637076840083407,
+              "direction_Brier": 0.2533805616592478,
+              "direction_accuracy": 0.5170059229158476,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.406665688040571
+            },
+            "5": {
+              "CRPS": 0.025394595171755855,
+              "MAE_log_return": 0.03345220678515337,
+              "NLL": -1.6771895874936529,
+              "coverage80": 0.9219461852346186,
+              "direction_Brier": 0.25234770808373286,
+              "direction_accuracy": 0.511095611027675,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.15609540881749998
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 1.0408191001181486,
+          "risk_scaled_mse": 0.8382625810010234,
+          "rows": 263334
+        },
+        "raw": {
+          "activity_scaled_mse": 0.7355121464926003,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.2753480255041822,
+          "horizons": {
+            "1": {
+              "CRPS": 0.010406127636806203,
+              "MAE_log_return": 0.014161075870278303,
+              "NLL": -2.633780921718224,
+              "coverage80": 0.7740325562452818,
+              "direction_Brier": 0.2542227613762987,
+              "direction_accuracy": 0.5048391284191971,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.04078571968988091
+            },
+            "20": {
+              "CRPS": 0.05125966575593322,
+              "MAE_log_return": 0.07049409599838387,
+              "NLL": -0.9755727599303413,
+              "coverage80": 0.6837895693358946,
+              "direction_Brier": 0.2766894466092808,
+              "direction_accuracy": 0.5170604631504364,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.1746884582764137
+            },
+            "5": {
+              "CRPS": 0.024418119339074746,
+              "MAE_log_return": 0.033451406421772856,
+              "NLL": -1.752252165662257,
+              "coverage80": 0.7361129629931622,
+              "direction_Brier": 0.2602823559958503,
+              "direction_accuracy": 0.5110917862131286,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.09068933453838592
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 1.0408191001181486,
+          "risk_scaled_mse": 0.8382625810010234,
+          "rows": 263334
+        }
+      },
+      "scope": "2023-August 2026, already-inspected fit-issuer development cohort"
+    },
+    "PCA_RIDGE_2": {
+      "calibrator": {
+        "calibration_year": 2020,
+        "criterion": "equal-date NLL on past matured outcomes, fit/issuer_validation only",
+        "location_unchanged": true,
+        "scale_multipliers": [
+          1.2646695166115056,
+          1.3385909221375356,
+          1.947864293280926
+        ],
+        "search_bounds": [
+          0.5,
+          3.0
+        ]
+      },
+      "fit_issuer_scores": {
+        "calibrated": {
+          "activity_scaled_mse": 0.7071884469759835,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.2759457788713637,
+          "horizons": {
+            "1": {
+              "CRPS": 0.010402065217179294,
+              "MAE_log_return": 0.013944772156881122,
+              "NLL": -2.5516880447652195,
+              "coverage80": 0.8791770092682596,
+              "direction_Brier": 0.24977898544979515,
+              "direction_accuracy": 0.5138170790733682,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.05373962222953096
+            },
+            "20": {
+              "CRPS": 0.05229993987831338,
+              "MAE_log_return": 0.06615732329288672,
+              "NLL": -0.8918188086802685,
+              "coverage80": 0.9622328814572237,
+              "direction_Brier": 0.24823439318591628,
+              "direction_accuracy": 0.5450346246939934,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.36909811932109704
+            },
+            "5": {
+              "CRPS": 0.023935236141240136,
+              "MAE_log_return": 0.03239564637402074,
+              "NLL": -1.740907074226828,
+              "coverage80": 0.8811842434360473,
+              "direction_Brier": 0.24899425050522125,
+              "direction_accuracy": 0.5284951611952063,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.12712173354546266
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 0.9644104617766378,
+          "risk_scaled_mse": 0.7232970268265504,
+          "rows": 263334
+        },
+        "raw": {
+          "activity_scaled_mse": 0.7071884469759835,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.224161385981508,
+          "horizons": {
+            "1": {
+              "CRPS": 0.01026189728186136,
+              "MAE_log_return": 0.013944772156881122,
+              "NLL": -2.5160748261946067,
+              "coverage80": 0.800058115405299,
+              "direction_Brier": 0.24974460385482877,
+              "direction_accuracy": 0.5138170790733682,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.04249301617905172
+            },
+            "20": {
+              "CRPS": 0.04764446003379281,
+              "MAE_log_return": 0.06615732329288672,
+              "NLL": -1.0448738331432197,
+              "coverage80": 0.7585633681987378,
+              "direction_Brier": 0.24782571626119046,
+              "direction_accuracy": 0.5450346246939934,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.18948862123106336
+            },
+            "5": {
+              "CRPS": 0.02360366993366312,
+              "MAE_log_return": 0.03239564637402074,
+              "NLL": -1.7150916687117685,
+              "coverage80": 0.7770957907046185,
+              "direction_Brier": 0.24878561713460287,
+              "direction_accuracy": 0.5284951611952063,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.09496682776142494
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 0.9644104617766378,
+          "risk_scaled_mse": 0.7232970268265504,
+          "rows": 263334
+        }
+      },
+      "scope": "2023-August 2026, already-inspected fit-issuer development cohort"
+    },
+    "ZERO_LOG_EWMA": {
+      "calibrator": {
+        "calibration_year": 2020,
+        "criterion": "equal-date NLL on past matured outcomes, fit/issuer_validation only",
+        "location_unchanged": true,
+        "scale_multipliers": [
+          1.1241555723186423,
+          1.2162253918636363,
+          1.8490276038724902
+        ],
+        "search_bounds": [
+          0.5,
+          3.0
+        ]
+      },
+      "fit_issuer_scores": {
+        "calibrated": {
+          "activity_scaled_mse": 0.8314411376304713,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.306980405435346,
+          "horizons": {
+            "1": {
+              "CRPS": 0.010505814886849044,
+              "MAE_log_return": 0.013957436531279968,
+              "NLL": -2.5293127812519995,
+              "coverage80": 0.8781146549605241,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5190529210191208,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.0556863246646309
+            },
+            "20": {
+              "CRPS": 0.05467998646603519,
+              "MAE_log_return": 0.0667394796180995,
+              "NLL": -0.8373188519217251,
+              "coverage80": 0.968954492679126,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5481540403659639,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.4075408792442089
+            },
+            "5": {
+              "CRPS": 0.024296579920971614,
+              "MAE_log_return": 0.03253580697987167,
+              "NLL": -1.7176768306700123,
+              "coverage80": 0.8856581662170042,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5331214407399854,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.13458874889875216
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 1.012396502898092,
+          "risk_scaled_mse": 0.8069135278650117,
+          "rows": 263334
+        },
+        "raw": {
+          "activity_scaled_mse": 0.8314411376304713,
+          "dates": 915,
+          "fold": "development",
+          "forecast_score": 1.2365756214037602,
+          "horizons": {
+            "1": {
+              "CRPS": 0.010376733559940989,
+              "MAE_log_return": 0.013957436531279968,
+              "NLL": -2.5243575116406127,
+              "coverage80": 0.8418651528221859,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5190529210191208,
+              "eligible_outcomes": 263332,
+              "interval80_width": 0.04953613720035929
+            },
+            "20": {
+              "CRPS": 0.04811065943462495,
+              "MAE_log_return": 0.0667394796180995,
+              "NLL": -1.0566095310756742,
+              "coverage80": 0.8058066764992634,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5481540403659639,
+              "eligible_outcomes": 257823,
+              "interval80_width": 0.22040821802250882
+            },
+            "5": {
+              "CRPS": 0.02382706874485687,
+              "MAE_log_return": 0.03253580697987168,
+              "NLL": -1.7258024016564701,
+              "coverage80": 0.8218696461374242,
+              "direction_Brier": 0.25,
+              "direction_accuracy": 0.5331214407399854,
+              "eligible_outcomes": 262172,
+              "interval80_width": 0.1106610253268226
+            }
+          },
+          "issuer_role": "fit",
+          "response_score": 1.012396502898092,
+          "risk_scaled_mse": 0.8069135278650117,
+          "rows": 263334
+        }
+      },
+      "scope": "2023-August 2026, already-inspected fit-issuer development cohort"
+    }
+  },
+  "selection": {
+    "main_parent_count": 27,
+    "minimum_validation_score": 0.9621037300486573,
+    "practical_reference_reproduced": "PCA_RIDGE_2",
+    "practical_validation_score": 0.9647649506790765,
+    "relative_tie": 0.005,
+    "research_auxiliary_coefficient": 0.023569619330536272,
+    "research_best": {
+      "response_score": 0.8281027958090261,
+      "response_score_pass": 1,
+      "serving_score": 0.9685832311708921,
+      "serving_score_pass": 1
+    },
+    "research_representative_reproduced": "MARKET_JEPA_R_attention_161165_67bc5bbdc8",
+    "research_spec": {
+      "data_manifest_sha256": "91641157e61b83f1d7f7b19120d958b0d4cb273a90a506dcff305e2b4298f0ac",
+      "implementation_freeze_sha256": "e6ee82e44b5dee7b7673c9b7993587a1a96ef84930db43ea06036a4024c808e0",
+      "objective": "MARKET_JEPA",
+      "optimizer_schedule": "constant AdamW; full fixed-order passes; common 100-step observable warmup",
+      "seed": 161165,
+      "spec": {
+        "attention_heads": 4,
+        "backbone": "attention",
+        "blocks": 2,
+        "context_width": 40,
+        "fact_width": 12,
+        "history": 252,
+        "patch": 6,
+        "prior_width": 13,
+        "stock_width": 13,
+        "width": 128
+      },
+      "view": "R"
+    },
+    "response_checkpoint_pass_counts": {
+      "1": 26,
+      "2": 1
+    },
+    "selected_learning_curve": [
+      {
+        "pass": 1,
+        "pass_seconds": 201.71289343599983,
+        "training_observable": -1.7700231679364737,
+        "validation_forecast": 0.9685832311708921,
+        "validation_response_composite": 0.8281027958090261
+      },
+      {
+        "pass": 2,
+        "pass_seconds": 195.38350625900011,
+        "training_observable": -1.901312457126878,
+        "validation_forecast": 0.9909780633275158,
+        "validation_response_composite": 0.8810937659786795
+      },
+      {
+        "pass": 3,
+        "pass_seconds": 194.58127659399997,
+        "training_observable": -1.9998141145109556,
+        "validation_forecast": 1.0166183300986091,
+        "validation_response_composite": 0.9724063187881132
+      },
+      {
+        "pass": 4,
+        "pass_seconds": 225.09615861500015,
+        "training_observable": -2.0967129510222318,
+        "validation_forecast": 1.040560940109992,
+        "validation_response_composite": 0.986086713653423
+      },
+      {
+        "pass": 5,
+        "pass_seconds": 237.795210215,
+        "training_observable": -2.1776442292564986,
+        "validation_forecast": 1.0970284845546423,
+        "validation_response_composite": 1.1191659927583852
+      },
+      {
+        "pass": 6,
+        "pass_seconds": 237.197217421,
+        "training_observable": -2.2447800280614123,
+        "validation_forecast": 1.146375855010701,
+        "validation_response_composite": 1.1958404664973759
+      },
+      {
+        "pass": 7,
+        "pass_seconds": 240.2329311669996,
+        "training_observable": -2.3006688886473565,
+        "validation_forecast": 1.2106621123086,
+        "validation_response_composite": 1.297675778846993
+      },
+      {
+        "pass": 8,
+        "pass_seconds": 241.68189180499985,
+        "training_observable": -2.347228874715047,
+        "validation_forecast": 1.201349212299094,
+        "validation_response_composite": 1.3236875064905242
+      },
+      {
+        "pass": 9,
+        "pass_seconds": 242.73188129799973,
+        "training_observable": -2.3864319973891464,
+        "validation_forecast": 1.2184078322038492,
+        "validation_response_composite": 1.3156101426322169
+      },
+      {
+        "pass": 10,
+        "pass_seconds": 240.56663146799974,
+        "training_observable": -2.4199335555598873,
+        "validation_forecast": 1.2141325201053685,
+        "validation_response_composite": 1.3343629815653673
+      },
+      {
+        "pass": 11,
+        "pass_seconds": 240.12691430700033,
+        "training_observable": -2.4478615271115785,
+        "validation_forecast": 1.2373722542607302,
+        "validation_response_composite": 1.3819138902654413
+      },
+      {
+        "pass": 12,
+        "pass_seconds": 238.50144082199995,
+        "training_observable": -2.472106495192696,
+        "validation_forecast": 1.2503858944418054,
+        "validation_response_composite": 1.38785043363306
+      }
+    ],
+    "serving_checkpoint_pass_counts": {
+      "1": 26,
+      "2": 1
+    }
+  },
+  "verification_scope": {
+    "fresh_neural_prediction_replay_in_this_review": false,
+    "new_detector_implemented_or_qualified": false,
+    "phase1_postrun_verifier_rerun": "3241 files verified; 1277 duplicate CPU/MPS case records agreed; log-only append documented",
+    "review_reads_Sols_fresh_12_request_replay": true
+  }
+}
